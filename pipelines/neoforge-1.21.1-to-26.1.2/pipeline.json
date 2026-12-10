@@ -35,7 +35,8 @@
     "requested-modporter-tier1-2612-neoform-compile-fasterxml-parent-42bf4ff8ee1d5a4b",
     "requested-modporter-tier1-2612-neoform-compile-jakarta-bom-bc8bad4aeeeb3fba",
     "requested-modporter-tier1-2612-log4j-direct-bom-imports-2a36fe5257132b8b",
-    "requested-modporter-tier1-2612-jakarta-bom-parents-8d5876870ab2e7f2"
+    "requested-modporter-tier1-2612-jakarta-bom-parents-8d5876870ab2e7f2",
+    "requested-modporter-tier1-2612-neoform-runtime-initial-b54430cf2a7dc524"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",
