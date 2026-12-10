@@ -1,31 +1,3 @@
 {
-  "requests": [
-    {
-      "id": "modporter-backport-neo230-compile-classpath",
-      "pipeline": "neoforge-26.1.2-to-forge-1.20.1",
-      "note": "Real NeoForge 21.1.230 Gradle createMinecraftArtifacts replay: neoFormRuntimeDependenciesCompileClasspath could not resolve these files. Use original Maven metadata and bytes; the MixinExtras JAR itself is present inside the official NeoForge universal JAR.",
-      "files": [
-        {
-          "coordinate": "com.mojang:logging:1.1.1",
-          "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.jar",
-          "sha256": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c"
-        },
-        {
-          "coordinate": "com.mojang:logging:1.1.1@pom",
-          "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.pom",
-          "sha256": "2d327888bb173152fa5fdaf7d0de780fa26aaad22a7d6144d21d0e705e526f16"
-        },
-        {
-          "coordinate": "org.apache.logging.log4j:log4j-core:2.8.1",
-          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.8.1/log4j-core-2.8.1.jar",
-          "sha256": "815a73e20e90a413662eefe8594414684df3d5723edcd76070e1a5aee864616e"
-        },
-        {
-          "coordinate": "io.github.llamalad7:mixinextras-neoforge:0.5.3@pom",
-          "url": "https://repo.maven.apache.org/maven2/io/github/llamalad7/mixinextras-neoforge/0.5.3/mixinextras-neoforge-0.5.3.pom",
-          "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
-        }
-      ]
-    }
-  ]
+  "requests": []
 }
