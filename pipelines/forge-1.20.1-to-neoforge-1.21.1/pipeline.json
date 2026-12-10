@@ -12,5 +12,39 @@
     "forge-1.20.1-47.1.33-mdk.zip",
     "forge-1.20.1-47.1.33-installer.jar",
     "gradle-8.14.4-bin.zip"
+  ],
+  "runner_maven": [
+    {
+      "url": "https://libraries.minecraft.net/",
+      "modules": [
+        "com.mojang:logging",
+        "com.mojang:authlib",
+        "com.mojang:blocklist",
+        "com.mojang:brigadier",
+        "com.mojang:datafixerupper",
+        "com.mojang:patchy",
+        "com.mojang:text2speech"
+      ],
+      "files": {
+        "com/mojang/logging/1.2.7/logging-1.2.7.jar": "3dc3190204bac5f4184d8405bfe1f724f73a6a15a0d3f36ec7f69e6872c1a76c",
+        "com/mojang/logging/1.2.7/logging-1.2.7.pom": "4c06f87d39b934a3cda64db22214d83bc0fcc7e420610545a87f3657f0014694",
+        "com/mojang/logging/1.2.7/logging-1.2.7.module": "b3e0fdff2406e4aae6bec3b3367a0c7067f7414983a99745f908166d9f8e98a2",
+        "com/mojang/authlib/6.0.54/authlib-6.0.54.jar": "319ea7b53b5e52f62ad3e2b81e9db7f0751240edac548bd74f5f19e35dc21a3b",
+        "com/mojang/authlib/6.0.54/authlib-6.0.54.pom": "4742fa01750ab85f6756206144d3a1f67ff2bc7438ebc7fe78ace81dae4a2cbb",
+        "com/mojang/authlib/6.0.54/authlib-6.0.54.module": "a3fbfd1695e6ef5307b7a4ce288306859766c1ffd238c85d7eeb60cc945babdf",
+        "com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44",
+        "com/mojang/blocklist/1.0.10/blocklist-1.0.10.pom": "73b4aa393e9df66471acdd43e46d3fd84a3ccfd22b9ca8104588f52df26139d3",
+        "com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar": "c8ee4136e474ac7723ca2b432ec8d1a2bc88ef7d1ec57c314ba9e33cdc83dd75",
+        "com/mojang/brigadier/1.3.10/brigadier-1.3.10.pom": "39bf2bf7d278987faa42f698ba22f7ae65a12c77fa428ca5d23ccc7779563f9d",
+        "com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar": "ffc138bc2596c291781b0d5e211ccac51f0f2345f27fc2742f335cedf7e2870d",
+        "com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.pom": "6c77153dd0b0e8eff8f0bc66aefb1cd8bf66fb77cff46e3854cfa0b9d9bab50c",
+        "com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.module": "1004a7c99d09653f528ed6ac884808a7245264a33d6f3c6a3f8c092c35df20c9",
+        "com/mojang/patchy/2.2.10/patchy-2.2.10.jar": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a",
+        "com/mojang/patchy/2.2.10/patchy-2.2.10.pom": "b0c8a5c15f27ed880083bbe05cfae2d595442831db7a7f088ed93ed0a4d0dd7c",
+        "com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar": "c2a95b499e76fada7dd63e9b0ec797b678d411c2b0ee6f37f4dc674662bfb0af",
+        "com/mojang/text2speech/1.17.9/text2speech-1.17.9.pom": "a12957cb693528b83247898ff3bec9ff293886a47287a8d94b0d9fae3a3a3703",
+        "com/mojang/text2speech/1.17.9/text2speech-1.17.9.module": "da8a76db15384b53736e3e86e0f3edfa0615e30e16a7c6816db9709f6f034373"
+      }
+    }
   ]
 }

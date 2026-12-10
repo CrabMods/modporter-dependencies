@@ -80,7 +80,8 @@
         "com/mojang/patchy/2.2.10/patchy-2.2.10.pom": "b0c8a5c15f27ed880083bbe05cfae2d595442831db7a7f088ed93ed0a4d0dd7c",
         "com/mojang/text2speech/1.18.11/text2speech-1.18.11.jar": "587f08aa316ee4d6a9f39f77d3ba7d8a83425da53aa74938a1f034a4e3fc255f",
         "com/mojang/text2speech/1.18.11/text2speech-1.18.11.pom": "1911d2df33cea0aae866fff9c5c0a4b0de5841f71529ddca455fcd9284705f92",
-        "com/mojang/text2speech/1.18.11/text2speech-1.18.11.module": "ad52b38f8eec283ff31150a54f417bf92ea0597cc2b52c44813282c7cac08ab3"
+        "com/mojang/text2speech/1.18.11/text2speech-1.18.11.module": "ad52b38f8eec283ff31150a54f417bf92ea0597cc2b52c44813282c7cac08ab3",
+        "com/mojang/jtracy/1.0.37/jtracy-1.0.37-natives-linux.jar": "4b22779ea24eecd3e3cf6eb06030ca85b833dd8b7a169bf3b88afd6c1676cc68"
       }
     }
   ],
