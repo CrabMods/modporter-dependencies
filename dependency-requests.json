@@ -26,28 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-h1-foojay-gson-291",
-      "pipeline": "forge-1.20.1-to-neoforge-1.21.1",
-      "note": "Real migrated Extra Golems Forge to NeoForge Gradle 8.14.4 :help stops during settings plugin resolution: Foojay 0.5.0 requires Gson 2.9.1. The genuine Gradle plugin runtime dependencies and Gson publication establish exact versions; hashes are pinned independently in Google's AndroidX Gradle verification metadata. The existing closure already provides oss-parent 9.",
-      "files": [
-        {
-          "coordinate": "com.google.code.gson:gson:2.9.1",
-          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.9.1/gson-2.9.1.jar",
-          "sha256": "378534e339e6e6d50b1736fb3abb76f1c15d1be3f4c13cec6d536412e23da603"
-        },
-        {
-          "coordinate": "com.google.code.gson:gson:2.9.1@pom",
-          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.9.1/gson-2.9.1.pom",
-          "sha256": "e5966323d7142570b37a4be979e21bc2dae848107e4dc416d8f44d9aa3f02903"
-        },
-        {
-          "coordinate": "com.google.code.gson:gson-parent:2.9.1@pom",
-          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.9.1/gson-parent-2.9.1.pom",
-          "sha256": "7ca0845e73685618de3e46bd3434d03a4a373d520fab93a680318ad6c8cb2a79"
-        }
-      ]
     }
   ]
 }

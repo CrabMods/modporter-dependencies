@@ -82,5 +82,10 @@
     "release": "requested-modporter-tier1-2612-neoforge126-sources-5d40c8cb0bf206c7",
     "file": "requested-modporter-tier1-2612-neoforge126-sources-5d40c8cb0bf206c7-maven.zip",
     "sha256": "9db925139456a38a65421b6533296a40d9e9d64e43a859893df361f92d99bbb1"
+  },
+  "requested-modporter-h1-foojay-gson-291-57d6c5f9b86f246e": {
+    "release": "requested-modporter-h1-foojay-gson-291-57d6c5f9b86f246e",
+    "file": "requested-modporter-h1-foojay-gson-291-57d6c5f9b86f246e-maven.zip",
+    "sha256": "a7ff99fd51a6b5a06c61fd4a5926e2dccfde5c360730ca6019a1530ae8f87184"
   }
 }
