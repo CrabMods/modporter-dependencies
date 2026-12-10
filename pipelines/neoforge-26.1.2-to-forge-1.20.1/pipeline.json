@@ -3,7 +3,12 @@
   "source": "neoforge@26.1.2",
   "via": "neoforge@1.21.1",
   "target": "forge@1.20.1",
-  "maven_bundles": ["neoform-runtime-2.0.18", "neoforge-moddev-2.0.140", "neoforge-21.1.230"],
+  "maven_bundles": [
+    "neoform-runtime-2.0.18",
+    "neoforge-moddev-2.0.140",
+    "neoforge-21.1.230",
+    "requested-modporter-backport-neo230-compile-classpath-2aa45aaf236a32fc"
+  ],
   "archives": [
     "gradle-9.2.1-bin.zip",
     "gradle-8.14.4-bin.zip",

@@ -47,5 +47,15 @@
     "file": "algocraft-1.21.1-build-inputs-maven.zip",
     "sha256": "5ceb2cd7cd3fb35b54338793a6b95fa83a27957aa0c8884e6fddf6efaf8abb36",
     "coverage_case": "algocraft-1.21.1-build-inputs"
+  },
+  "requested-modporter-backport-neo230-compile-classpath-2aa45aaf236a32fc": {
+    "release": "requested-modporter-backport-neo230-compile-classpath-2aa45aaf236a32fc",
+    "file": "requested-modporter-backport-neo230-compile-classpath-2aa45aaf236a32fc-maven.zip",
+    "sha256": "3617ef0fc1af6388e4850b4b157033473d45f7b22d1512ccacabac5e29dfbe93"
+  },
+  "requested-modporter-tier1-neoforge-2612-target-bootstrap-5ce0d302dea8971c": {
+    "release": "requested-modporter-tier1-neoforge-2612-target-bootstrap-5ce0d302dea8971c",
+    "file": "requested-modporter-tier1-neoforge-2612-target-bootstrap-5ce0d302dea8971c-maven.zip",
+    "sha256": "19c48e90619788feb579e3b7a32a27d17d3c9c49fe5939238e95388d99b9af35"
   }
 }

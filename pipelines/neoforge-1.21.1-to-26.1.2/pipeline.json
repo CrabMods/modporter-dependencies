@@ -1,7 +1,12 @@
 {
   "source": "neoforge@1.21.1",
   "target": "neoforge@26.1.2",
-  "maven_bundles": ["algocraft-1.21.1-build-inputs", "neoforge-moddev-2.0.140", "neoforge-21.1.230"],
+  "maven_bundles": [
+    "algocraft-1.21.1-build-inputs",
+    "neoforge-moddev-2.0.140",
+    "neoforge-21.1.230",
+    "requested-modporter-tier1-neoforge-2612-target-bootstrap-5ce0d302dea8971c"
+  ],
   "archives": [
     "gradle-9.2.0-bin.zip",
     "gradle-9.2.1-bin.zip"
