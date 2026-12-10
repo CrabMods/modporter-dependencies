@@ -37,12 +37,40 @@
     {
       "url": "https://libraries.minecraft.net/",
       "modules": [
-        "com.mojang:logging"
+        "com.mojang:logging",
+        "com.mojang:authlib",
+        "com.mojang:brigadier",
+        "com.mojang:datafixerupper",
+        "com.mojang:jtracy",
+        "com.mojang:blocklist",
+        "com.mojang:patchy",
+        "com.mojang:text2speech"
       ],
       "files": {
         "com/mojang/logging/1.1.1/logging-1.1.1.jar": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c",
         "com/mojang/logging/1.1.1/logging-1.1.1.pom": "2d327888bb173152fa5fdaf7d0de780fa26aaad22a7d6144d21d0e705e526f16",
-        "com/mojang/logging/1.1.1/logging-1.1.1.module": "d24d0f25ce70e7187c4d63dfe5ae36261e06420449c023137c97a4f2cbb2a440"
+        "com/mojang/logging/1.1.1/logging-1.1.1.module": "d24d0f25ce70e7187c4d63dfe5ae36261e06420449c023137c97a4f2cbb2a440",
+        "com/mojang/logging/1.6.11/logging-1.6.11.jar": "5d803eb7348a27468c6172daef2f0d77260dd63cde377ebfa73e36789ae8fcee",
+        "com/mojang/logging/1.6.11/logging-1.6.11.pom": "232796610bc2adb63808e1819c754d1053be2fc64feb8a5f79f61b3139f5868d",
+        "com/mojang/logging/1.6.11/logging-1.6.11.module": "00bee3d4feaf26faecec1ae7974e119e8e06a7bd3f593b75b52a1eaca7f50e32",
+        "com/mojang/authlib/7.0.63/authlib-7.0.63.jar": "44de93d9df077fa1d4829ada260efe9d126476b9b7abdfba30cfbb5db145cb2f",
+        "com/mojang/authlib/7.0.63/authlib-7.0.63.pom": "725cee07f9f187fd55a0545fbd7224770d0080429748335a15246c9079be30ce",
+        "com/mojang/authlib/7.0.63/authlib-7.0.63.module": "d3c110f8ca7d1652733779a1bb2ff5b45d14e750f8516a5888c73bbe1a429d24",
+        "com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar": "c8ee4136e474ac7723ca2b432ec8d1a2bc88ef7d1ec57c314ba9e33cdc83dd75",
+        "com/mojang/brigadier/1.3.10/brigadier-1.3.10.pom": "39bf2bf7d278987faa42f698ba22f7ae65a12c77fa428ca5d23ccc7779563f9d",
+        "com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar": "9653a39cf5c4853cc98628d902dcb23ffeb2755122ecc563bde38c8f60c0b61e",
+        "com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.pom": "7072dbcfe1af52a328bfc512db598bd83e4522d8959714f3d3a6bcaba7cd2e2f",
+        "com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.module": "9fe950b2a6ab8bc830173f746fbaf577777bb33718effa63bb121c8bf8cd1a15",
+        "com/mojang/jtracy/1.0.37/jtracy-1.0.37.jar": "8bb68d0b65e8eceb92de2bd1d9e1443a8c9a9dd1b5818a5e54870b0f8253672a",
+        "com/mojang/jtracy/1.0.37/jtracy-1.0.37.pom": "00b68823ab3c18a018f9c5f110cec1603bb47b5498e1e7763c3ba823b598d9f1",
+        "com/mojang/jtracy/1.0.37/jtracy-1.0.37.module": "788cd9ce35434ea7a72d8874589597ecbcacbd1dd76449a40d2fef356eca49ce",
+        "com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44",
+        "com/mojang/blocklist/1.0.10/blocklist-1.0.10.pom": "73b4aa393e9df66471acdd43e46d3fd84a3ccfd22b9ca8104588f52df26139d3",
+        "com/mojang/patchy/2.2.10/patchy-2.2.10.jar": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a",
+        "com/mojang/patchy/2.2.10/patchy-2.2.10.pom": "b0c8a5c15f27ed880083bbe05cfae2d595442831db7a7f088ed93ed0a4d0dd7c",
+        "com/mojang/text2speech/1.18.11/text2speech-1.18.11.jar": "587f08aa316ee4d6a9f39f77d3ba7d8a83425da53aa74938a1f034a4e3fc255f",
+        "com/mojang/text2speech/1.18.11/text2speech-1.18.11.pom": "1911d2df33cea0aae866fff9c5c0a4b0de5841f71529ddca455fcd9284705f92",
+        "com/mojang/text2speech/1.18.11/text2speech-1.18.11.module": "ad52b38f8eec283ff31150a54f417bf92ea0597cc2b52c44813282c7cac08ab3"
       }
     }
   ],
