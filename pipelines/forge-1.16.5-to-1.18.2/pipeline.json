@@ -9,6 +9,7 @@
   ],
   "maven_bundles": [
     "requested-forge-1.18.2-40.3.0-modules-userdev-resolver-0d65a0668d3eecdb",
-    "forgegradle-4.1.7"
+    "forgegradle-4.1.7",
+    "requested-forge-1.18.2-40.3.0-compile-classpath-3d910855e8013e3c"
   ]
 }

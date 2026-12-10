@@ -137,5 +137,10 @@
     "release": "upstream-forge-gradle-history-4.1.7-eb1b954623",
     "file": "upstream-forge-gradle-history-4.1.7-eb1b954623-maven.zip",
     "sha256": "05e86f1e83d7e8240e8e3083311d3131897280f1e641f401e790691d3434e546"
+  },
+  "requested-forge-1.18.2-40.3.0-compile-classpath-3d910855e8013e3c": {
+    "release": "requested-forge-1.18.2-40.3.0-compile-classpath-3d910855e8013e3c",
+    "file": "requested-forge-1.18.2-40.3.0-compile-classpath-3d910855e8013e3c-maven.zip",
+    "sha256": "59d84bbf8bebd6050420b2b5ff63fa9bf82fad881d3256b974cabd21d3273075"
   }
 }
