@@ -1,3 +1,35 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-tier1-2612-neoform-compile-bom-parents",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Linux :createMinecraftArtifacts after applying dependency pin 6558686 reports these six new Central POM roots missing from 27 selected archives. POM only; verify original Central checksums.",
+      "files": [
+        {
+          "coordinate": "org.apache.groovy:groovy-bom:4.0.27@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-bom/4.0.27/groovy-bom-4.0.27.pom"
+        },
+        {
+          "coordinate": "org.junit:junit-bom:5.13.4@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.4/junit-bom-5.13.4.pom"
+        },
+        {
+          "coordinate": "org.junit:junit-bom:5.13.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.1/junit-bom-5.13.1.pom"
+        },
+        {
+          "coordinate": "org.jline:jline-parent:3.20.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jline/jline-parent/3.20.0/jline-parent-3.20.0.pom"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_parent:2.41.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.41.0/error_prone_parent-2.41.0.pom"
+        },
+        {
+          "coordinate": "com.google.guava:guava-parent:26.0-android@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom"
+        }
+      ]
+    }
+  ]
 }
