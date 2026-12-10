@@ -29,7 +29,8 @@
     "requested-modporter-tier1-2612-neoform-compile-libraries-8ea80e3e97df6b29",
     "requested-modporter-tier1-2612-declared-compile-parents-5c765f4a23c7fb94",
     "requested-modporter-tier1-2612-neoform-compile-closure-next-5ab550ab8836f992",
-    "requested-modporter-tier1-2612-neoform-compile-bom-parents-e1326ce1ba4c5d68"
+    "requested-modporter-tier1-2612-neoform-compile-bom-parents-e1326ce1ba4c5d68",
+    "requested-modporter-tier1-2612-neoform-compile-jackson-jline-cb6a0345189490c7"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",

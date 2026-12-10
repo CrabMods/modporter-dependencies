@@ -207,5 +207,10 @@
     "release": "requested-modporter-tier1-2612-neoform-compile-bom-parents-e1326ce1ba4c5d68",
     "file": "requested-modporter-tier1-2612-neoform-compile-bom-parents-e1326ce1ba4c5d68-maven.zip",
     "sha256": "2fae71a5b0250bb2c487826cb6ca9a14c285e847476b8129072c125ed8da9cfa"
+  },
+  "requested-modporter-tier1-2612-neoform-compile-jackson-jline-cb6a0345189490c7": {
+    "release": "requested-modporter-tier1-2612-neoform-compile-jackson-jline-cb6a0345189490c7",
+    "file": "requested-modporter-tier1-2612-neoform-compile-jackson-jline-cb6a0345189490c7-maven.zip",
+    "sha256": "006eac2ba887cc49a4ddcbb5b681ad1c55b8802b646e32c5aceb053f3326ad46"
   }
 }
