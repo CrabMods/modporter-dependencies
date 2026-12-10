@@ -20,7 +20,7 @@ on:
           - kotlin-gradle-plugin
           - forge-userdev
       versions:
-        description: Exact comma-separated versions, or history
+        description: Exact comma-separated versions, batch:<versions>, or history
         required: true
         type: string
       games:

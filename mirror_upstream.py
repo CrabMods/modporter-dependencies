@@ -2,6 +2,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from functools import lru_cache
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -9,6 +10,7 @@ import re
 import shutil
 import subprocess
 from tempfile import TemporaryDirectory
+from threading import Lock
 from time import sleep
 from urllib.error import HTTPError
 from urllib.parse import quote, urlsplit
@@ -28,11 +30,14 @@ STABLE = re.compile(r"[0-9]+(?:\.[0-9]+){1,3}(?:\+build\.[0-9]+)?")
 FILENAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._+-]*")
 ALLOWED_HOSTS = {
     "api.github.com", "downloads.gradle.org", "services.gradle.org", "github.com",
-    "release-assets.githubusercontent.com", "objects.githubusercontent.com", "raw.githubusercontent.com",
+    "release-assets.githubusercontent.com", "objects.githubusercontent.com", "raw.githubusercontent.com", "codeload.github.com",
     "maven.fabricmc.net", "plugins.gradle.org", "plugins-artifacts.gradle.org", "maven.minecraftforge.net",
     "files.minecraftforge.net", "maven.neoforged.net", "repo.maven.apache.org",
 }
 MAX_ASSET_BYTES = 1_900_000_000
+FORGEGRADLE_SOURCE_LOCK = Lock()
+FORGEGRADLE_3_HEAD = "cd440ffd8d70b5a74bf9070c07364e2910273d88"
+FORGEGRADLE_3_TAG = "52f4e4767a62cec453ee80c02135c1ad92b8fc23"
 
 
 class MirrorRedirects(HTTPRedirectHandler):
@@ -116,7 +121,8 @@ def plan(tool, selection, games):
     if tool not in CATALOG:
         raise ValueError(f"Unknown upstream tool {tool}")
     history = selection == "history"
-    values = published_versions(tool, games) if history else selection.split(",")
+    batch = selection.startswith("batch:")
+    values = published_versions(tool, games) if history else selection.removeprefix("batch:").split(",")
     versions = sorted({exact_version(v.strip()) for v in values if v.strip()}, key=version_key)
     if not versions:
         raise ValueError(f"No upstream releases matched {tool}")
@@ -124,7 +130,9 @@ def plan(tool, selection, games):
         catalog = json.loads((ROOT / "dependency-release-plans.json").read_text(encoding="utf-8"))
         mirrored = {asset for release in catalog.values() for asset in release}
         versions = [v for v in versions if not {f"gradle-{v}-bin.zip", f"gradle-{v}-all.zip"} <= mirrored]
-    group_size = {"gradle": 5, "kotlin-gradle-plugin": 6}.get(tool, 24) if history else 1
+    group_size = {"gradle": 5, "kotlin-gradle-plugin": 6, "fabric-api": 6}.get(tool, 24) if batch else (
+        {"gradle": 5, "kotlin-gradle-plugin": 6}.get(tool, 24) if history else 1
+    )
     groups = [versions[i:i + group_size] for i in range(0, len(versions), group_size)]
     if len(groups) > 256:
         raise ValueError("Selection exceeds the GitHub Actions matrix size; narrow the version list")
@@ -176,6 +184,36 @@ def receive(url, target, expected=None, required=True):
     return {"sha256": actual, "upstream_url": url, **evidence}
 
 
+@lru_cache(maxsize=1)
+def forgegradle_3_source_catalog():
+    # Git runs only in the temporary GitHub runner. The published build uses
+    # exactly the tag and offset from grgit.describe(longDescr: true, tags: true).
+    with TemporaryDirectory(prefix="forgegradle-source-graph-") as directory:
+        command = ["git", "-C", directory]
+        subprocess.run([*command, "init", "--quiet"], check=True)
+        subprocess.run([*command, "fetch", "--quiet", "--tags",
+                        "https://github.com/MinecraftForge/ForgeGradle.git", FORGEGRADLE_3_HEAD],
+                       check=True, timeout=180)
+        resolved_tag = subprocess.check_output([*command, "rev-parse", "refs/tags/3.0^{commit}"], text=True).strip()
+        if resolved_tag != FORGEGRADLE_3_TAG:
+            raise ValueError("ForgeGradle's upstream 3.0 tag no longer matches the pinned source graph")
+        commits = subprocess.check_output(
+            [*command, "rev-list", "--first-parent", f"{FORGEGRADLE_3_TAG}..{FORGEGRADLE_3_HEAD}"],
+            text=True,
+        ).splitlines()
+        descriptions = subprocess.check_output([*command, "describe", "--tags", "--long", *commits],
+                                               text=True).splitlines()
+        result = {}
+        for commit, description in zip(commits, descriptions, strict=True):
+            matched = re.fullmatch(r"3\.0-(\d+)-g([a-f0-9]+)", description)
+            if not matched or not commit.startswith(matched.group(2)):
+                continue
+            build = subprocess.check_output([*command, "show", f"{commit}:build.gradle"], encoding="utf-8")
+            if "grgit.describe(longDescr: true, tags: true)" in build and 'return "${tag}.${offset}"' in build:
+                result[f"3.0.{matched.group(1)}"] = commit
+        return result
+
+
 def forgegradle_source(version, binary, folder):
     with ZipFile(binary) as jar:
         try:
@@ -184,17 +222,25 @@ def forgegradle_source(version, binary, folder):
             manifest = ""
     match = re.search(rf"^Implementation-Version: {re.escape(version)}-g([a-f0-9]{{7,40}})\r?$",
                       manifest, re.MULTILINE)
-    if not match:
-        raise ValueError(f"ForgeGradle {version} has no published sources JAR or source commit in its manifest")
-    revision = match.group(1)
-    commit = json.loads(small_response(
-        f"https://api.github.com/repos/MinecraftForge/ForgeGradle/commits/{revision}"
-    ))["sha"]
-    if not re.fullmatch(r"[a-f0-9]{40}", commit) or not commit.startswith(revision):
-        raise ValueError(f"ForgeGradle source commit did not resolve exactly: {revision}")
+    if match:
+        revision = match.group(1)
+        commit = json.loads(small_response(
+            f"https://api.github.com/repos/MinecraftForge/ForgeGradle/commits/{revision}"
+        ))["sha"]
+        if not re.fullmatch(r"[a-f0-9]{40}", commit) or not commit.startswith(revision):
+            raise ValueError(f"ForgeGradle source commit did not resolve exactly: {revision}")
+        method = "upstream-binary-manifest"
+    else:
+        commit = None
+        if version.startswith("3.0."):
+            with FORGEGRADLE_SOURCE_LOCK:
+                commit = forgegradle_3_source_catalog().get(version)
+        if not commit:
+            raise ValueError(f"ForgeGradle {version} has no traceable corresponding source")
+        method = "upstream-git-describe"
     relative = f"sources/ForgeGradle-{version}-{commit}.zip"
     record = receive(f"https://codeload.github.com/MinecraftForge/ForgeGradle/zip/{commit}", folder / relative)
-    return relative, {**record, "upstream_source_commit": commit}
+    return relative, {**record, "upstream_source_commit": commit, "source_version_method": method}
 
 
 def verified_maven_version(tool, version, folder):
