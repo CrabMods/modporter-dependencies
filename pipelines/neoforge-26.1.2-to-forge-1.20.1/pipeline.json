@@ -1,0 +1,13 @@
+{
+  "description": "Shared dependency inputs for the backport from NeoForge 26.1.2 through NeoForge 1.21.1 to Forge 1.20.1.",
+  "source": "neoforge@26.1.2",
+  "via": "neoforge@1.21.1",
+  "target": "forge@1.20.1",
+  "archives": [
+    "gradle-9.2.1-bin.zip",
+    "gradle-8.14.4-bin.zip",
+    "gradle-8.1.1-bin.zip",
+    "forge-1.20.1-47.1.33-mdk.zip",
+    "forge-1.20.1-47.1.33-installer.jar"
+  ]
+}
