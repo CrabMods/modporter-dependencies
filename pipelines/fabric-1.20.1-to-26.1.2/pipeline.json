@@ -6,7 +6,8 @@
   "maven_bundles": [
     "fabric-loom-1.8.13",
     "fabric-loom-1.14.4",
-    "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8"
+    "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8",
+    "requested-modporter-fabric-h1-typed-mapping-v2-100f39b47c661b00"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",

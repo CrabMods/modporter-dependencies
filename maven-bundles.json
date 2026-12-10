@@ -317,5 +317,20 @@
     "release": "requested-modporter-ci-root-runtime-kotlin-module-metadata-7eba7a2d63a111c2",
     "file": "requested-modporter-ci-root-runtime-kotlin-module-metadata-7eba7a2d63a111c2-maven.zip",
     "sha256": "6d0f49fdfc59d048df2f3d89f93182176b43ed491a5a31b102723609b56f2299"
+  },
+  "requested-modporter-ci-root-runtime-followup-normal-d2036e3d57981f1e": {
+    "release": "requested-modporter-ci-root-runtime-followup-normal-d2036e3d57981f1e",
+    "file": "requested-modporter-ci-root-runtime-followup-normal-d2036e3d57981f1e-maven.zip",
+    "sha256": "3a005204b208484c91ad7b46519ef9e6da9be8a8e6613a15c49df67bc73c5098"
+  },
+  "requested-modporter-ci-root-runtime-followup-metadata-6c1cff7fd16cd930": {
+    "release": "requested-modporter-ci-root-runtime-followup-metadata-6c1cff7fd16cd930",
+    "file": "requested-modporter-ci-root-runtime-followup-metadata-6c1cff7fd16cd930-maven.zip",
+    "sha256": "332bd649973d281791023e162b0ad47deb1606b00f501c1d73d8797fc9ac5be9"
+  },
+  "requested-modporter-fabric-h1-typed-mapping-v2-100f39b47c661b00": {
+    "release": "requested-modporter-fabric-h1-typed-mapping-v2-100f39b47c661b00",
+    "file": "requested-modporter-fabric-h1-typed-mapping-v2-100f39b47c661b00-maven.zip",
+    "sha256": "5b69829935a545415ded184b08f7849f252617a416befb71b482599926fc73af"
   }
 }
