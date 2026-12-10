@@ -1,3 +1,103 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "forge-1.18.2-40.3.0-compile-classpath",
+      "pipeline": "forge-1.16.5-to-1.18.2",
+      "note": "The previous :modules_userdev_resolver bundle was verified and the pristine ForgeGradle 6.0.54 replay now reaches :_compileJava_1. These are the remaining exact Forge Maven inputs seen in that replay after local verified reuse. Use original publisher Maven metadata and artifact bytes. The MCP version-only coordinate is separate from the already staged timestamped 1.18.2-20220404.173914: ForgeGradle MinecraftRepo.findMcp requests de.oceanlabs.mcp:mcp_config:1.18.2@zip when generating the client extra artifact. Mergetool api is named in MCP config libraries and fatjar is named by its merge tool. Official Minecraft files are already fetched locally and are not requested. Other Central metadata is being checked separately.",
+      "files": [
+        {
+          "coordinate": "net.minecraftforge:fmlcore:1.18.2-40.3.0@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.18.2-40.3.0/fmlcore-1.18.2-40.3.0.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:fmlcore:1.18.2-40.3.0",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.18.2-40.3.0/fmlcore-1.18.2-40.3.0.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:fmlloader:1.18.2-40.3.0@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.18.2-40.3.0/fmlloader-1.18.2-40.3.0.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:fmlloader:1.18.2-40.3.0",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.18.2-40.3.0/fmlloader-1.18.2-40.3.0.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:javafmllanguage:1.18.2-40.3.0@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.18.2-40.3.0/javafmllanguage-1.18.2-40.3.0.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:javafmllanguage:1.18.2-40.3.0",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.18.2-40.3.0/javafmllanguage-1.18.2-40.3.0.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:lowcodelanguage:1.18.2-40.3.0@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.18.2-40.3.0/lowcodelanguage-1.18.2-40.3.0.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:lowcodelanguage:1.18.2-40.3.0",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.18.2-40.3.0/lowcodelanguage-1.18.2-40.3.0.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:mclanguage:1.18.2-40.3.0@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.18.2-40.3.0/mclanguage-1.18.2-40.3.0.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:mclanguage:1.18.2-40.3.0",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.18.2-40.3.0/mclanguage-1.18.2-40.3.0.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:eventbus:5.0.3@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/eventbus/5.0.3/eventbus-5.0.3.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:eventbus:5.0.3",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/eventbus/5.0.3/eventbus-5.0.3.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:forgespi:4.0.15-4.x@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/forgespi/4.0.15-4.x/forgespi-4.0.15-4.x.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:forgespi:4.0.15-4.x",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/forgespi/4.0.15-4.x/forgespi-4.0.15-4.x.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:coremods:5.2.5@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/coremods/5.2.5/coremods-5.2.5.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:coremods:5.2.5",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/coremods/5.2.5/coremods-5.2.5.jar"
+        },
+        {
+          "coordinate": "cpw.mods:modlauncher:9.1.3@pom",
+          "url": "https://maven.minecraftforge.net/cpw/mods/modlauncher/9.1.3/modlauncher-9.1.3.pom"
+        },
+        {
+          "coordinate": "cpw.mods:modlauncher:9.1.3",
+          "url": "https://maven.minecraftforge.net/cpw/mods/modlauncher/9.1.3/modlauncher-9.1.3.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:mergetool:1.1.3@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.1.3/mergetool-1.1.3.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:mergetool:1.1.3:api@jar",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.1.3/mergetool-1.1.3-api.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:mergetool:1.1.3:fatjar@jar",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.1.3/mergetool-1.1.3-fatjar.jar"
+        },
+        {
+          "coordinate": "de.oceanlabs.mcp:mcp_config:1.18.2@pom",
+          "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_config/1.18.2/mcp_config-1.18.2.pom"
+        },
+        {
+          "coordinate": "de.oceanlabs.mcp:mcp_config:1.18.2@zip",
+          "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_config/1.18.2/mcp_config-1.18.2.zip"
+        }
+      ]
+    }
+  ]
 }
