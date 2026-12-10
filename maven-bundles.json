@@ -30,10 +30,10 @@
     "sha256": "6a2de161a05d175438567be59f23261f74734988235c11d4e5cbfcb2b9a08964"
   },
   "neoform-runtime-2.0.18": {
-    "release": "neoform-runtime-2.0.18",
-    "file": "neoform-runtime-2.0.18-maven.zip",
-    "sha256": "418b7db55a67c8e76b30c265041735a39acafaa360aed32c669c8fa70bcf601a",
-    "coverage_case": "neoform-runtime-2.0.18"
+    "release": "neoform-runtime-2.0.18-build-tools",
+    "file": "neoform-runtime-2.0.18-build-tools-maven.zip",
+    "sha256": "71f8979776d36fb3a4c9a8edd7111981d37e7bc83c1552bf6341227eb52638f3",
+    "coverage_case": "neoform-runtime-2.0.18-build-tools"
   },
   "leaf-userdev-7.1.4": {
     "release": "leaf-userdev-7.1.4",

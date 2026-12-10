@@ -205,7 +205,7 @@ def stage_route_maven(directory, repositories):
     return [{"url": root.as_uri(), "modules": sorted({module for repo in repositories for module in repo["modules"]})}]
 
 
-def stage_maven_bundle(directory, bundle_name):
+def stage_maven_bundle(directory, bundle_name, shared_repository=None):
     bundle = MAVEN_BUNDLES[bundle_name]
     destination = (directory / "maven-bundles" / bundle_name).resolve()
     archive = destination / bundle["file"]
@@ -232,14 +232,28 @@ def stage_maven_bundle(directory, bundle_name):
                 continue
             if ".." in relative.parts or ":" in name or "\\" in name:
                 raise ValueError(f"Invalid Maven bundle path: {name}")
-            path = destination.joinpath(*relative.parts)
+            path = (shared_repository or destination).joinpath(*relative.parts)
+            if shared_repository and path.exists() and not valid_archive(path, expected):
+                raise ValueError(f"Conflicting Maven bundle contents at {name} in {bundle_name}")
             if not valid_archive(path, expected):
                 def extract(stream):
                     with package.open(name) as source:
                         shutil.copyfileobj(source, stream, length=256 * 1024)
 
                 install_file(path, extract, expected)
-    return (destination / "maven").as_uri()
+    return ((shared_repository or destination) / "maven").as_uri()
+
+
+def stage_maven_repository(directory, bundle_names):
+    names = sorted(bundle_names)
+    if len(names) < 2:
+        return [stage_maven_bundle(directory, name) for name in names]
+    pins = [MAVEN_BUNDLES[name]["sha256"] for name in names]
+    key = hashlib.sha256("\n".join(pins).encode()).hexdigest()
+    repository = (directory / "maven-bundles" / key).resolve()
+    for name in names:
+        stage_maven_bundle(directory, name, shared_repository=repository)
+    return [(repository / "maven").as_uri()]
 
 
 def wrapper_cache_key(url):
@@ -346,7 +360,7 @@ def main():
         elif args.command == "init":
             inputs = args.output.parent / "modporter-inputs"
             local_maven = stage_route_maven(inputs, route_maven) if route_maven else ()
-            plugin_repos = [stage_maven_bundle(inputs, name) for name in bundle_names]
+            plugin_repos = stage_maven_repository(inputs, bundle_names)
             write_init(args.output, args.central, args.portal, local_maven, plugin_repos)
         else:
             wrappers = args.wrapper
@@ -366,7 +380,7 @@ def main():
                     fetch(name, args.inputs_dir, args.archive_base)
             inputs = args.inputs_dir or gradle_home / "modporter-inputs"
             local_maven = stage_route_maven(inputs, route_maven) if route_maven else ()
-            plugin_repos = [stage_maven_bundle(inputs, name) for name in bundle_names]
+            plugin_repos = stage_maven_repository(inputs, bundle_names)
             write_init(gradle_home / "init.d" / "modporter-dependencies.gradle",
                        args.central, args.portal, local_maven, plugin_repos)
     except (OSError, ValueError, KeyError, RuntimeError, subprocess.CalledProcessError) as error:

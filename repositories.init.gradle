@@ -7,7 +7,15 @@ def pluginRepositories = new groovy.json.JsonSlurper().parseText(@PLUGIN_REPOSIT
 def version = GradleVersion.current()
 def projectRepositories = true
 def addPluginRepositories = { repositories ->
-    pluginRepositories.each { localUrl -> repositories.maven { url = localUrl } }
+    pluginRepositories.each { localUrl ->
+        repositories.maven {
+            url = localUrl
+            metadataSources {
+                gradleMetadata()
+                mavenPom()
+            }
+        }
+    }
 }
 def addRouteRepositories = { repositories ->
     routeRepositories.each { route ->

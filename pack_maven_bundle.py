@@ -9,13 +9,12 @@ from xml.etree import ElementTree
 from zipfile import ZipFile, ZipInfo, ZIP_STORED
 
 ROOT = Path(__file__).resolve().parent
-ARTIFACT_EXTENSIONS = {".jar", ".pom", ".module", ".zip", ".aar", ".json"}
 
 
 def mvn_files(cache):
     entries = {}
     for artifact in sorted(cache.glob("*/*/*/*/*")):
-        if not artifact.is_file() or artifact.suffix not in ARTIFACT_EXTENSIONS:
+        if not artifact.is_file():
             continue
         group, module, version, recorded_hash, name = artifact.relative_to(cache).parts
         relative = PurePosixPath("maven", *group.split("."), module, version, name).as_posix()

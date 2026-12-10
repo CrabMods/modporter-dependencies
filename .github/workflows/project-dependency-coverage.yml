@@ -4,10 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       case:
-        description: Dependency fixture and project pins to verify
+        description: Dependency fixture or pinned source project to verify
         type: choice
-        options: [all, project-closures, neoform-runtime-2.0.18, neoform-runtime-2.0.18-build-tools, leaf-userdev-7.1.4, algocraft-1.21.1-build-inputs, leaf-1.21.1-source-closure, algocraft-1.21.1-source-closure]
+        options: [all, project-closures, neoforge-21.1.230-loader-variants, neoform-runtime-2.0.18, neoform-runtime-2.0.18-build-tools, leaf-userdev-7.1.4, algocraft-1.21.1-build-inputs, leaf-1.21.1-source-closure, algocraft-1.21.1-source-closure]
         default: all
+      publish:
+        description: Publish verified candidates to GitHub Releases
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -59,7 +63,7 @@ jobs:
         with:
           gradle-version: ${{ matrix.gradle }}
           cache-disabled: true
-      - name: Check project pins and reproduce dependency resolution offline
+      - name: Capture dependencies and replay the candidate ZIP offline
         env:
           CASE: ${{ matrix.case }}
         run: |
@@ -85,7 +89,7 @@ jobs:
           if-no-files-found: ignore
   publish:
     needs: [plan, resolve]
-    if: needs.plan.result == 'success' && !cancelled()
+    if: inputs.publish && needs.resolve.result == 'success'
     runs-on: ubuntu-latest
     permissions:
       contents: write

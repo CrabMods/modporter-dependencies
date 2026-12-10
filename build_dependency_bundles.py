@@ -2,18 +2,18 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from hashlib import sha1, sha256
+from hashlib import file_digest, sha1, sha256
 import json
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import shutil
 import subprocess
 from urllib.error import URLError
 from urllib.request import build_opener
-from zipfile import ZipFile
+from zipfile import ZipFile, ZipInfo
 
 from dependency_intake import coordinate_path, github, render_verification_files, upstream_checksum, verify_readback
-from mirror_upstream import MirrorRedirects, open_upstream, receive, small_response
+from mirror_upstream import FILENAME, MirrorRedirects, open_upstream, receive, small_response
 from modporter_dependencies import MAVEN_BUNDLES, ROOT, stage_maven_bundle, write_init
 from pack_maven_bundle import license_inventory, mvn_files, write_bundle
 
@@ -30,6 +30,9 @@ PORTAL = "https://plugins.gradle.org/m2/"
 NEOFORGE = "https://maven.neoforged.net/releases/"
 FABRIC = "https://maven.fabricmc.net/"
 FORGE = "https://maven.minecraftforge.net/"
+MOJANG_META = "https://maven.neoforged.net/mojang-meta/"
+GAME_MAVEN_PREFIXES = ("maven/net/minecraft/", "maven/com/mojang/")
+PROJECT_TASKS = ("prefetchModPorterDependencies", "compileJava")
 
 
 def check_pins(case, source):
@@ -109,6 +112,8 @@ def check_required(case, paths):
 
 
 def upstreams(path):
+    if path.startswith("net/neoforged/minecraft-dependencies/"):
+        return [MOJANG_META]
     if path.startswith("org/parchmentmc/data/"):
         return [NEOFORGE]
     if path.startswith(("net/neoforged/", "net/neoforged/gradle/")):
@@ -151,58 +156,107 @@ def verify_origin(entry):
     raise ValueError(f"Could not verify the original published bytes for {path}")
 
 
+def project_tasks(root):
+    return [*PROJECT_TASKS, "--init-script", str(ROOT / "prefetch-project.init.gradle"),
+            f"-Dmodporter.prefetch.buildRoot={root}"]
+
+
+def collect_loader_variants(case, entries, root):
+    records = {}
+    for coordinate in case.get("complete_loader_variants", ()):
+        metadata = PurePosixPath("maven", coordinate_path(coordinate + "@module"))
+        origin = upstreams(metadata.as_posix().removeprefix("maven/"))[0]
+        document = json.loads(entries[metadata.as_posix()])
+        for variant in document["variants"]:
+            for artifact in variant.get("files", ()):
+                filename = artifact["url"]
+                if not FILENAME.fullmatch(filename) or not filename.startswith(metadata.stem + "-"):
+                    raise ValueError(f"Unexpected loader variant in {metadata}: {filename}")
+                name = metadata.with_name(filename).as_posix()
+                expected = artifact["sha256"]
+                if name not in entries:
+                    file = root / "loader-variants" / name
+                    records[name] = receive(origin + name.removeprefix("maven/"), file, expected)
+                    entries[name] = file.read_bytes()
+                if sha256(entries[name]).hexdigest() != expected:
+                    raise ValueError(f"Loader variant differs from its Gradle module metadata: {name}")
+    return records
+
+
+def read_candidate(archive, expected):
+    names = [name for name in archive.namelist() if name.startswith("maven/") and not name.endswith("/")]
+    if len(names) != len(set(names)):
+        raise ValueError("Duplicate Maven file paths in dependency ZIP")
+    missing = sorted(expected.keys() - set(names))
+    if missing:
+        raise ValueError("Missing Maven files from the original resolution:\n" + "\n".join(missing))
+    for name in names:
+        path = PurePosixPath(name)
+        if (path.as_posix() != name or ".." in path.parts or ":" in name or "\\" in name
+                or name.startswith(GAME_MAVEN_PREFIXES)):
+            raise ValueError(f"Unexpected Maven path in dependency ZIP: {name}")
+        with archive.open(name) as file:
+            digest = file_digest(file, "sha256").hexdigest()
+        if digest != expected.get(name):
+            raise ValueError(f"Maven file differs from the original resolution: {name}")
+    return names
+
+
+def replay_candidate(zip_path, expected, restricted, root, gradle, source, tasks, game_cache):
+    home = root / "offline-home"
+    home.mkdir()
+    repo = root / "replay-repository"
+    repo.mkdir()
+    with ZipFile(zip_path) as archive:
+        for name in read_candidate(archive, expected):
+            archive.extract(name, repo)
+    for name, data in restricted.items():
+        path = repo / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+    # NeoGradle reads the Mojang launcher and version manifests even in offline mode.
+    # Carry only these game inputs across, with no Gradle Maven files or resolution state.
+    if game_cache.is_dir():
+        for metadata in (game_cache / "launcher_metadata.json", *game_cache.glob("versions/*/metadata.json")):
+            if metadata.is_file():
+                path = home / "caches/minecraft" / metadata.relative_to(game_cache)
+                path.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(metadata, path)
+    write_init(home / "init.d" / "bundle.gradle", "official", "official",
+               plugin_repositories=[(repo / "maven").resolve().as_uri()])
+    return run_gradle(gradle, source, home, root / "offline.log", tasks, offline=True)
+
+
 def make_bundle(case_name, source, root, gradle):
     case = CASES[case_name]
     check_pins(case, source)
     root.mkdir(parents=True, exist_ok=True)
     fixture = root / "fixture"
     online_cache = root / "download-home"
-    compile_status = "not-run"
-    project_tasks = [
-        "--init-script", str(ROOT / "prefetch-project.init.gradle"),
-        f"-Dmodporter.prefetch.buildRoot={root / 'real-build'}",
-    ]
+    online_cache.mkdir()
     if case.get("project_closure"):
         if run_gradle(gradle, source, online_cache, root / "online.log",
-                      ["prefetchModPorterDependencies", *project_tasks]):
-            raise ValueError(f"Actual project dependency resolution failed for {case_name}")
-        compiled = run_gradle(gradle, source, online_cache, root / "compile.log", ["compileJava", *project_tasks])
-        compile_status = "success" if compiled == 0 else f"exit-{compiled}"
+                      project_tasks(root.resolve() / "online-build")):
+            raise ValueError(f"Actual project dependency resolution or compilation failed for {case_name}")
+        replay = source
+        tasks = project_tasks(root.resolve() / "offline-build")
     else:
         write_fixture(fixture, case)
         if run_gradle(gradle, fixture, online_cache, root / "online.log", ["verifyDependencyInputs"]):
             raise ValueError(f"Online dependency resolution failed for {case_name}")
-    resolved = mvn_files(online_cache / "caches/modules-2/files-2.1")
-    blocked = ("maven/net/minecraft/", "maven/com/mojang/")
-    entries = {name: data for name, data in resolved.items() if not name.startswith(blocked)}
-    restricted = sorted(set(resolved) - set(entries))
-    check_required(case, entries)
-
-    local_maven = root / "repo"
-    for relative, data in resolved.items():
-        target = local_maven / relative.removeprefix("maven/")
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(data)
-    offline = root / "offline-home"
-    # Use a new build tree as well as an empty dependency cache.
-    if case.get("project_closure"):
-        # Preserve Gradle's repository provenance and the tool's private
-        # launcher metadata. Only verified Maven files are released below.
-        shutil.copytree(online_cache / "caches", offline / "caches",
-                        ignore=shutil.ignore_patterns("*.lock", "gc.properties", "journal-1"))
-        replay = source
-        tasks = ["prefetchModPorterDependencies", *project_tasks]
-    else:
-        write_init(offline / "init.d" / "bundle.gradle", "official", "official",
-                   plugin_repositories=[local_maven.resolve().as_uri()])
         replay = root / "offline-fixture"
         write_fixture(replay, case)
         tasks = ["verifyDependencyInputs"]
-    if run_gradle(gradle, replay, offline, root / "offline.log", tasks, offline=True):
-        raise ValueError(f"Released Maven layout did not resolve offline for {case_name}")
+    resolved = mvn_files(online_cache / "caches/modules-2/files-2.1")
+    entries = {name: data for name, data in resolved.items() if not name.startswith(GAME_MAVEN_PREFIXES)}
+    restricted = {name: data for name, data in resolved.items() if name.startswith(GAME_MAVEN_PREFIXES)}
+    variants = collect_loader_variants(case, entries, root)
+    observed = {name: sha256(data).hexdigest() for name, data in sorted(entries.items())}
+    check_required(case, entries)
 
     with ThreadPoolExecutor(max_workers=12) as pool:
-        records = dict(pool.map(verify_origin, sorted(entries.items())))
+        records = dict(pool.map(verify_origin, sorted((name, data) for name, data in entries.items() if name not in variants)))
+    records.update(variants)
     for item in case.get("sources", ()):
         relative = f'sources/{item["filename"]}'
         file = root / relative
@@ -212,30 +266,37 @@ def make_bundle(case_name, source, root, gradle):
     notices = (ROOT / "LICENSE").read_bytes()
     entries["licenses/Apache-2.0.txt"] = notices
     entries["licenses/component-licenses.json"] = (json.dumps(license_inventory(entries), indent=2) + "\n").encode()
-    receipt = {
-        "case": case_name, "project": case.get("project"), "gradle": case["gradle"], "java": case["java"],
-        "required_maven_files": case["required"], "verified_offline_fresh_cache": True,
-        "actual_project_compilation": compile_status, "maven_files": len(records),
-    }
-    if case.get("project_closure"):
-        receipt["official_game_files_kept_in_the_runner"] = restricted
-        receipt["offline_resolution_source"] = "captured original repository metadata and authorized runner cache"
-    entries["COVERAGE.json"] = (json.dumps(receipt, indent=2) + "\n").encode()
     manifest = {name: sha256(data).hexdigest() for name, data in sorted(entries.items())}
     entries["SHA256SUMS.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
     output = root / f"{case_name}-maven.zip"
     write_bundle(output, entries)
+    if replay_candidate(output, observed, restricted, root, gradle, replay, tasks, online_cache / "caches/minecraft"):
+        raise ValueError(f"Candidate ZIP failed the empty-cache offline replay for {case_name}")
+
+    receipt = {
+        "case": case_name, "project": case.get("project"), "gradle": case["gradle"], "java": case["java"],
+        "required_maven_files": case["required"], "verified_offline_fresh_cache": True,
+        "replay_source": "candidate-zip", "maven_files": len(observed),
+        "expected_maven_sha256": observed,
+    }
+    if case.get("project_closure"):
+        receipt["actual_project_tasks"] = list(PROJECT_TASKS)
+        receipt["official_game_files_kept_in_the_runner"] = sorted(restricted)
+    with ZipFile(output, "a") as archive:
+        archive.writestr(ZipInfo("COVERAGE.json"), json.dumps(receipt, indent=2) + "\n")
     asset = {
-        "sha256": sha256(output.read_bytes()).hexdigest(), "evidence": "generated-maven-bundle",
+        "sha256": file_hash(output), "evidence": "generated-maven-bundle",
         "components": records, "coverage": receipt,
     }
-    render_verification_files(case_name, {output.name: asset["sha256"]}, {output.name: asset}, root)
-    print(json.dumps(receipt, indent=2))
+    render_verification_files(case.get("release", case_name), {output.name: asset["sha256"]}, {output.name: asset}, root)
+    print(f"{case_name}: {len(observed)} Maven files verified from the candidate ZIP with an empty Gradle cache")
 
 
 def publish(case_name, folder, repository, ref):
+    case = CASES[case_name]
+    release = case.get("release", case_name)
     assets = json.loads((folder / "PROVENANCE.json").read_text(encoding="utf-8"))
-    if assets["release"] != case_name:
+    if assets["release"] != release:
         raise ValueError("Artifact receipt is from a different coverage case")
     name = f"{case_name}-maven.zip"
     file = folder / name
@@ -245,21 +306,32 @@ def publish(case_name, folder, repository, ref):
         raise ValueError(f"Bundle checksum mismatch {file}")
     with ZipFile(file) as archive:
         receipt = json.loads(archive.read("COVERAGE.json"))
-        if receipt["case"] != case_name or not receipt["verified_offline_fresh_cache"]:
-            raise ValueError("No offline proof for the expected dependency case")
-        check_required(CASES[case_name], archive.namelist())
-    verification = render_verification_files(case_name, {name: actual}, assets["assets"], folder)
-    existing = subprocess.run(["gh", "api", f"repos/{repository}/releases/tags/{case_name}"],
+        if (receipt["case"] != case_name or receipt["verified_offline_fresh_cache"] is not True
+                or receipt.get("replay_source") != "candidate-zip"
+                or receipt["project"] != case.get("project") or receipt["gradle"] != case["gradle"]
+                or receipt["java"] != case["java"] or assets["assets"][name]["coverage"] != receipt):
+            raise ValueError("No candidate ZIP replay receipt for the expected dependency case")
+        if case.get("project_closure") and receipt.get("actual_project_tasks") != list(PROJECT_TASKS):
+            raise ValueError("The pinned source project did not pass the required Gradle tasks")
+        observed = receipt["expected_maven_sha256"]
+        manifest = json.loads(archive.read("SHA256SUMS.json"))
+        components = assets["assets"][name]["components"]
+        if ({path: digest for path, digest in manifest.items() if path.startswith("maven/")} != observed
+                or any(components.get(path, {}).get("sha256") != digest for path, digest in observed.items())):
+            raise ValueError("The release manifest or provenance differs from the resolved Maven graph")
+        check_required(case, read_candidate(archive, observed))
+    verification = render_verification_files(release, {name: actual}, assets["assets"], folder)
+    existing = subprocess.run(["gh", "api", f"repos/{repository}/releases/tags/{release}"],
                               capture_output=True, encoding="utf-8")
     if existing.returncode and "HTTP 404" in existing.stderr:
-        github("release", "create", case_name, str(file), *[str(path) for path in verification.values()],
-               "--repo", repository, "--title", case_name, "--latest=false",
+        github("release", "create", release, str(file), *[str(path) for path in verification.values()],
+               "--repo", repository, "--target", ref, "--title", release, "--latest=false",
                "--notes", f"Verified exact toolchain inputs from an empty Gradle cache using the package's Maven layout."
                           f"\n\nProducer workflow commit: {ref}.\n\n"
                           "The coverage receipt identifies the source pins, exact Gradle version, and checks performed.")
     else:
         existing.check_returncode()
-    verify_readback(repository, case_name, {name: actual, **{n: file_hash(p) for n, p in verification.items()}})
+    verify_readback(repository, release, {name: actual, **{n: file_hash(p) for n, p in verification.items()}})
 
 
 def verify_project(case_name, source, root, gradle):
@@ -267,48 +339,47 @@ def verify_project(case_name, source, root, gradle):
     check_pins(case, source)
     root.mkdir(parents=True, exist_ok=True)
     name = f"{case_name}-maven.zip"
-    release = f"https://github.com/CrabMods/modporter-dependencies/releases/download/{case_name}/"
-    published = json.loads(small_response(release + "PROVENANCE.json"))["assets"][name]
-    MAVEN_BUNDLES[case_name] = {"file": name, "release": case_name, "sha256": published["sha256"]}
+    release = case.get("release", case_name)
+    release_url = f"https://github.com/CrabMods/modporter-dependencies/releases/download/{release}/"
+    published = json.loads(small_response(release_url + "PROVENANCE.json"))["assets"][name]
+    MAVEN_BUNDLES[case_name] = {"file": name, "release": release, "sha256": published["sha256"]}
     home = root / "actual-gradle-home"
+    home.mkdir()
     inputs = root / "download"
-    local = stage_maven_bundle(inputs, case_name)
-    write_init(home / "init.d" / "coverage-replay.gradle", "official", "official", plugin_repositories=[local])
-
-    archive = inputs / "maven-bundles" / case_name / name
-    with ZipFile(archive) as bundle:
+    stage_maven_bundle(inputs, case_name)
+    zip_path = inputs / "maven-bundles" / case_name / name
+    with ZipFile(zip_path) as bundle:
         expected = json.loads(bundle.read("SHA256SUMS.json"))
     check_required(case, expected)
-    tasks = [
-        "prefetchModPorterDependencies", "compileJava",
-        "--init-script", str(ROOT / "prefetch-project.init.gradle"),
-        f"-Dmodporter.prefetch.buildRoot={root / 'build'}",
-    ]
-    result = run_gradle(gradle, source, home, root / "real-project.log", tasks)
+    result = run_gradle(gradle, source, home, root / "real-project.log", project_tasks(root.resolve() / "online-build"))
     cache = home / "caches/modules-2/files-2.1"
     captured = mvn_files(cache) if any(cache.glob("*/*/*/*/*")) else {}
     observed = {
         name: sha256(data).hexdigest()
         for name, data in captured.items()
     }
-    game = {name: value for name, value in observed.items()
-            if name.startswith(("maven/com/mojang/", "maven/net/minecraft/"))}
-    gaps = {name: value for name, value in observed.items() if name not in game and expected.get(name) != value}
+    game = {name: data for name, data in captured.items() if name.startswith(GAME_MAVEN_PREFIXES)}
+    observed = {name: value for name, value in observed.items() if name not in game}
+    gaps = {name: value for name, value in observed.items() if expected.get(name) != value}
+    offline_result = None
+    if not result and not gaps:
+        hashes = {name: value for name, value in expected.items() if name.startswith("maven/")}
+        offline_result = replay_candidate(zip_path, hashes, game, root, gradle, source,
+                                          project_tasks(root.resolve() / "offline-build"), home / "caches/minecraft")
     report = {
         "case": case_name, "project": case["project"], "gradle": case["gradle"],
-        "tasks": ["prefetchModPorterDependencies", "compileJava"], "exit_code": result,
-        "covered": len(observed) - len(gaps) - len(game),
+        "tasks": list(PROJECT_TASKS), "exit_code": result, "offline_replay_exit_code": offline_result,
+        "covered": len(observed) - len(gaps),
         "additional_maven_files": gaps, "official_game_files": sorted(game),
     }
     (root / "PROJECT-COVERAGE.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(f"Actual project {case_name}: Gradle exit {result}, {len(gaps)} additional Maven files, "
           f"{len(game)} upstream game files")
-    if result or gaps:
+    if result or gaps or offline_result != 0:
         raise ValueError("Actual project is not covered by this bundle; see PROJECT-COVERAGE.json and real-project.log")
 
 
 def file_hash(path):
-    from hashlib import file_digest
     with path.open("rb") as file:
         return file_digest(file, "sha256").hexdigest()
 
@@ -328,10 +399,11 @@ def main():
                  if args.case == "project-closures" else CASES if args.case == "all" else [args.case])
         print(json.dumps([{"case": name, "java": CASES[name]["java"], "gradle": CASES[name]["gradle"],
                            "repository": CASES[name].get("project", {}).get("repository", ""),
-                           "ref": CASES[name].get("project", {}).get("ref", "")}
+                           "ref": CASES[name].get("project", {}).get("ref", ""),
+                           "project_closure": CASES[name].get("project_closure", False)}
                           for name in names]))
     elif args.action == "build":
-        make_bundle(args.case, args.source, args.directory, args.gradle)
+        make_bundle(args.case, args.source, args.directory.resolve(), args.gradle)
     elif args.action == "verify-project":
         verify_project(args.case, args.source, args.directory, args.gradle)
     else:

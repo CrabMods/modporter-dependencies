@@ -29,7 +29,8 @@ jobs:
         env:
           CASE: ${{ inputs.case }}
         run: |
-          matrix=$(python -B build_dependency_bundles.py plan --case "$CASE" | jq -c 'map(select(.repository != ""))')
+          matrix=$(python -B build_dependency_bundles.py plan --case "$CASE" |
+            jq -c --arg case "$CASE" 'map(select(.repository != "" and ($case != "all" or .project_closure)))')
           echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
   verify:
     needs: plan
@@ -61,7 +62,7 @@ jobs:
         with:
           gradle-version: ${{ matrix.gradle }}
           cache-disabled: true
-      - name: Replay the actual source build and compare resolved Maven files
+      - name: Compare the released ZIP to the original build and replay it offline
         env:
           CASE: ${{ matrix.case }}
         run: |
@@ -74,4 +75,5 @@ jobs:
           path: |
             ${{ runner.temp }}/project-report/PROJECT-COVERAGE.json
             ${{ runner.temp }}/project-report/real-project.log
+            ${{ runner.temp }}/project-report/offline.log
           if-no-files-found: ignore
