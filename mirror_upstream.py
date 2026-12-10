@@ -32,7 +32,7 @@ ALLOWED_HOSTS = {
     "api.github.com", "downloads.gradle.org", "services.gradle.org", "github.com",
     "release-assets.githubusercontent.com", "objects.githubusercontent.com", "raw.githubusercontent.com", "codeload.github.com",
     "maven.fabricmc.net", "plugins.gradle.org", "plugins-artifacts.gradle.org", "maven.minecraftforge.net",
-    "files.minecraftforge.net", "maven.neoforged.net", "repo.maven.apache.org",
+    "files.minecraftforge.net", "maven.neoforged.net", "repo.maven.apache.org", "repo.openmods.info",
 }
 MAX_ASSET_BYTES = 1_900_000_000
 FORGEGRADLE_SOURCE_LOCK = Lock()

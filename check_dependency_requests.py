@@ -47,9 +47,11 @@ def read_requests(path):
             raise ValueError(f"Invalid note in {identifier}")
         for item in request["files"]:
             if (not isinstance(item, dict) or not all(isinstance(value, str) for value in item.values())
-                    or item.keys() - {"coordinate", "asset", "release", "sha256"}
+                    or item.keys() - {"coordinate", "asset", "release", "sha256", "url"}
                     or len({"coordinate", "asset"} & item.keys()) != 1):
                 raise ValueError(f"Specify one exact coordinate or asset per file in {identifier}")
+            if "url" in item and ("release" in item or not item["url"]):
+                raise ValueError(f"Use url for an upstream download or release for an existing tag in {identifier}")
             if "coordinate" in item:
                 maven_member(item["coordinate"])
             elif not ASSET.fullmatch(item["asset"]) or item["asset"] in VERIFICATION_ASSETS:

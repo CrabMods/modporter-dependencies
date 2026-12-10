@@ -5,6 +5,7 @@ on:
     paths:
       - dependency-requests.json
       - check_dependency_requests.py
+      - publish_dependency_requests.py
       - .github/workflows/check-dependency-requests.yml
       - archives.json
       - maven-bundles.json
@@ -39,6 +40,15 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Publish verified upstream files and pin their downloads
+        id: publish
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          python -B publish_dependency_requests.py --publish-ref "$(git rev-parse HEAD)" \
+            --report "$RUNNER_TEMP/dependency-publication-report.json" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Verify requested files and keep unresolved requests
         id: audit
         continue-on-error: true
@@ -52,19 +62,21 @@ jobs:
         if: steps.audit.outputs.changed != ''
         with:
           name: dependency-requests-report
-          path: ${{ runner.temp }}/dependency-requests-report.json
+          path: |
+            ${{ runner.temp }}/dependency-requests-report.json
+            ${{ runner.temp }}/dependency-publication-report.json
           if-no-files-found: error
-      - name: Commit completed requests
-        if: steps.audit.outputs.changed == 'true'
+      - name: Commit published dependency pins and completed requests
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          git add -- dependency-requests.json
+          git add -- dependency-requests.json maven-bundles.json archives.json pipelines
+          if git diff --cached --quiet; then exit 0; fi
           author=$(git log -1 --format='%an <%ae>' -- .github/workflows/check-dependency-requests.yml)
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit --author "$author" -m 'Clear verified dependency requests'
           git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
       - name: Fail if a request is still pending or the audit could not run
-        if: always() && steps.audit.outcome == 'failure'
+        if: always() && (steps.audit.outcome == 'failure' || steps.publish.outcome == 'failure')
         run: exit 1

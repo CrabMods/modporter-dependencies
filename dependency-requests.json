@@ -6,16 +6,24 @@
       "note": "Real NeoForge 21.1.230 Gradle createMinecraftArtifacts replay: neoFormRuntimeDependenciesCompileClasspath could not resolve these files. Use original Maven metadata and bytes; the MixinExtras JAR itself is present inside the official NeoForge universal JAR.",
       "files": [
         {
-          "coordinate": "com.mojang:logging:1.1.1"
+          "coordinate": "com.mojang:logging:1.1.1",
+          "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.jar",
+          "sha256": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c"
         },
         {
-          "coordinate": "com.mojang:logging:1.1.1@pom"
+          "coordinate": "com.mojang:logging:1.1.1@pom",
+          "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.pom",
+          "sha256": "2d327888bb173152fa5fdaf7d0de780fa26aaad22a7d6144d21d0e705e526f16"
         },
         {
-          "coordinate": "org.apache.logging.log4j:log4j-core:2.8.1"
+          "coordinate": "org.apache.logging.log4j:log4j-core:2.8.1",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.8.1/log4j-core-2.8.1.jar",
+          "sha256": "815a73e20e90a413662eefe8594414684df3d5723edcd76070e1a5aee864616e"
         },
         {
-          "coordinate": "io.github.llamalad7:mixinextras-neoforge:0.5.3@pom"
+          "coordinate": "io.github.llamalad7:mixinextras-neoforge:0.5.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/github/llamalad7/mixinextras-neoforge/0.5.3/mixinextras-neoforge-0.5.3.pom",
+          "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
     },
@@ -25,34 +33,54 @@
       "note": "Pinned target inputs for the production 1.21.1 to 26.1.2 migration profile and validation Gradle project. ModDevGradle 2.0.148 defaults to NeoForm Runtime 2.0.31; older source-side packages are not substitutes.",
       "files": [
         {
-          "coordinate": "net.neoforged.moddev:net.neoforged.moddev.gradle.plugin:2.0.148@pom"
+          "coordinate": "net.neoforged.moddev:net.neoforged.moddev.gradle.plugin:2.0.148@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/moddev/net.neoforged.moddev.gradle.plugin/2.0.148/net.neoforged.moddev.gradle.plugin-2.0.148.pom",
+          "sha256": "d57ef48bbfe0d0bcf86ad92eba7f767c45862dd73d047cb2812a467bfcb96aca"
         },
         {
-          "coordinate": "net.neoforged:moddev-gradle:2.0.148"
+          "coordinate": "net.neoforged:moddev-gradle:2.0.148",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.148/moddev-gradle-2.0.148.jar",
+          "sha256": "e4cab1e28fcede52101ffc5bb5052fe8a4dd41b699992c52c8ec1c267e306017"
         },
         {
-          "coordinate": "net.neoforged:moddev-gradle:2.0.148@pom"
+          "coordinate": "net.neoforged:moddev-gradle:2.0.148@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.148/moddev-gradle-2.0.148.pom",
+          "sha256": "b2228abd991274be33af9624249e2a1d53d60e9ed89d48b68a505404c9f5b78e"
         },
         {
-          "coordinate": "net.neoforged:neoforge:26.1.2.126@module"
+          "coordinate": "net.neoforged:neoforge:26.1.2.126@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.126/neoforge-26.1.2.126.module",
+          "sha256": "27b42eac3293282a832a1b2fd93cf366efa9051ce28bdd1e25a1d552f16aabfb"
         },
         {
-          "coordinate": "net.neoforged:neoforge:26.1.2.126@pom"
+          "coordinate": "net.neoforged:neoforge:26.1.2.126@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.126/neoforge-26.1.2.126.pom",
+          "sha256": "2bf3d7d139d11e72a2f60694380a1eff072f4573dc91625a47811956e4a31c74"
         },
         {
-          "coordinate": "net.neoforged:neoforge:26.1.2.126:universal"
+          "coordinate": "net.neoforged:neoforge:26.1.2.126:universal",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.126/neoforge-26.1.2.126-universal.jar",
+          "sha256": "6d480a6b83d279b85b8e8069a05528c4f69e9bee6b67e72358efa035ee47cedf"
         },
         {
-          "coordinate": "net.neoforged:neoforge:26.1.2.126:userdev"
+          "coordinate": "net.neoforged:neoforge:26.1.2.126:userdev",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.126/neoforge-26.1.2.126-userdev.jar",
+          "sha256": "ae6641ecfde175ebc31fa9193309c90223eca65119af9d8b6d889cd7d824f43e"
         },
         {
-          "coordinate": "net.neoforged:neoform-runtime:2.0.31@module"
+          "coordinate": "net.neoforged:neoform-runtime:2.0.31@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoform-runtime/2.0.31/neoform-runtime-2.0.31.module",
+          "sha256": "9eba955203d8762243150bf95cfd5cc0c49197b337fe66d4a9e3d823dfa007d3"
         },
         {
-          "coordinate": "net.neoforged:neoform-runtime:2.0.31@pom"
+          "coordinate": "net.neoforged:neoform-runtime:2.0.31@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoform-runtime/2.0.31/neoform-runtime-2.0.31.pom",
+          "sha256": "dd173deaa010517adba05e8f5b124c380a26767e05df6f86b88d4e494d377041"
         },
         {
-          "coordinate": "net.neoforged:neoform-runtime:2.0.31:all"
+          "coordinate": "net.neoforged:neoform-runtime:2.0.31:all",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoform-runtime/2.0.31/neoform-runtime-2.0.31-all.jar",
+          "sha256": "6f5b0aae7e423efeea21cb848c5096e76fc4eec40256cbefdcfaa1583b197c07"
         }
       ]
     }

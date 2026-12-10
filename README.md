@@ -76,7 +76,7 @@ Pass `inputs-directory: dependency-inputs` to the composite Action to reuse the 
 
 ## Track missing dependencies
 
-Append a request with a unique `id` to [dependency-requests.json](dependency-requests.json). List every exact file the build needs. Use `coordinate` for a Maven file and `asset` for a standalone Release attachment. Add `sha256` when the expected digest is known and `release` when a specific tag is required.
+Append a request with a unique `id` to [dependency-requests.json](dependency-requests.json). Use `coordinate` for a Maven file or `asset` for a standalone Release attachment. Add the exact official `url` to download and publish it automatically. Add `sha256` if you have an independently verified SHA-256. Use `release` instead of `url` to check an existing Release tag.
 
 ```json
 {
@@ -84,7 +84,11 @@ Append a request with a unique `id` to [dependency-requests.json](dependency-req
   "pipeline": "neoforge-26.1.2-to-forge-1.20.1",
   "note": "createMinecraftArtifacts needs the configuration and sources",
   "files": [
-    {"coordinate": "net.neoforged:neoforge:21.1.230:moddev-config@json"},
+    {
+      "coordinate": "net.neoforged:neoforge:21.1.230:moddev-config@json",
+      "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-moddev-config.json",
+      "sha256": "56bf4c2eef04f6afd41b9349d35c6fa5a8914755dc53a147f6d01871e79b0ef2"
+    },
     {"coordinate": "net.neoforged:neoforge:21.1.230:sources"}
   ]
 }
@@ -92,7 +96,9 @@ Append a request with a unique `id` to [dependency-requests.json](dependency-req
 
 With `pipeline`, Maven files must be available through a bundle or hosted Maven file pinned by that pipeline, and standalone archives must appear in its archive list. Omit `pipeline` to check all shared Releases for an exact file. Record POMs, Gradle module metadata, classifiers and transitive files as separate entries when the build requests them.
 
-[Check dependency requests](.github/workflows/check-dependency-requests.yml) runs after queue changes and dependency publishing workflows. You can also run it manually. It checks the public Release, downloads the matching asset and checks its SHA-256. For a Maven ZIP it also checks the exact file inside. It removes a request after every file in it passes. Remaining requests stay in the JSON and make the Action fail. The `dependency-requests-report` artifact records each file's status and download link when verified. Use the existing preparation and publishing workflows to fill an outstanding request.
+[Check dependency requests](.github/workflows/check-dependency-requests.yml) runs after queue changes and dependency publishing workflows. It accepts exact Maven URLs under the configured upstream repositories and standalone Gradle or Forge archives with repository pins. It verifies the supplied SHA-256 and any upstream checksum sidecar. With no supplied SHA-256, an upstream SHA-256 or SHA-1 is required. The Release includes the original files, `SHA256SUMS` and `PROVENANCE.json`, including the official upstream checksum when available. Minecraft game inputs continue to come from official sources into runner-local caches.
+
+After publishing and verifying the Release, the Action pins the checksum and download in the named pipeline. It downloads the public assets again and checks every requested file. A request is removed when all its files pass. Remaining requests stay in the JSON and make the Action fail. The `dependency-requests-report` artifact includes verification results and publication errors. The current pipeline manifest takes effect in a ModPorter checkout once its composite Action reference is updated to that revision of this repository.
 
 ## Verify a Release download
 

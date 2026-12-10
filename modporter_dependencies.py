@@ -98,6 +98,8 @@ def fetch(name, directory, additional_source=None, wrapper_url=None, wrapper_has
     else:
         raise ValueError(f"No verified archive for {name}. Pin its official SHA-256 first.")
 
+    if release := ARCHIVES.get("request_releases", {}).get(name):
+        sources.insert(0, urljoin(CRABMODS_RELEASES, f"{release}/{name}"))
     if additional_source:
         parsed = urlsplit(additional_source)
         if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.query or parsed.fragment:
