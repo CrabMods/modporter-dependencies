@@ -64,18 +64,21 @@ def write_fixture(work, case):
         + "rootProject.name = 'dependency-coverage-fixture'\n", encoding="utf-8")
     runtime = case.get("maven", ())
     files = case.get("direct", ())
+    capabilities = case.get("capabilities", {})
     (work / "build.gradle").write_text(
         plugin_block({"java": "", **case.get("build_plugins", {})}, False)
         .replace("    id 'java' version '' apply false\n", "    id 'java'\n")
         + "repositories {\n" + repos + "}\n"
-        + "configurations { directFiles { transitive = false } }\n"
+        + "configurations { directFiles { transitive = false }; runtimeTools }\n"
         + "dependencies {\n"
         + "".join(f"    runtimeOnly '{coordinate}'\n" for coordinate in runtime)
         + "".join(f"    directFiles '{coordinate}'\n" for coordinate in files)
+        + "".join(f"    runtimeTools('{coordinate}') {{ capabilities {{ requireCapability('{capability}') }} }}\n"
+                  for coordinate, capability in capabilities.items())
         + "}\n"
         + "tasks.register('verifyDependencyInputs') {\n"
         + "    doLast {\n"
-        + "        def artifacts = configurations.runtimeClasspath.files + configurations.directFiles.files\n"
+        + "        def artifacts = configurations.runtimeClasspath.files + configurations.directFiles.files + configurations.runtimeTools.files\n"
         + "        artifacts.sort().each { println('RESOLVED_INPUT ' + it.name) }\n"
         + "    }\n}\n", encoding="utf-8")
 

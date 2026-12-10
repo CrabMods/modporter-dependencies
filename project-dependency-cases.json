@@ -149,5 +149,18 @@
       "net.neoforged:neoforge:21.1.216:sources",
       "net.neoforged:neoforge:21.1.216:moddev-config@json"
     ]
+  },
+  "neoform-runtime-2.0.18-build-tools": {
+    "extends": "neoform-runtime-2.0.18",
+    "capabilities": {
+      "net.neoforged:neoform-runtime:2.0.18": "net.neoforged:neoform-runtime-external-tools"
+    },
+    "required": [
+      "io.codechicken:DiffPatch:2.0.0.36:all",
+      "net.neoforged:AutoRenamingTool:2.0.17:all",
+      "net.neoforged.jst:jst-cli-bundle:2.0.6",
+      "net.minecraftforge:mergetool:1.1.7:fatjar",
+      "net.neoforged.installertools:installertools:4.0.12:fatjar"
+    ]
   }
 }
