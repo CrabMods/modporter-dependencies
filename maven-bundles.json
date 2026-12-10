@@ -112,5 +112,10 @@
     "release": "requested-modporter-tier1-2612-junit-bom-5-10-3-0763fbbcfa414e92",
     "file": "requested-modporter-tier1-2612-junit-bom-5-10-3-0763fbbcfa414e92-maven.zip",
     "sha256": "ce1a89c7d037fbcdf0f7fe13972840df1967dca98196b0540935e541144ae7ba"
+  },
+  "requested-modporter-tier1-2612-plexus-utils-3-5-1-9df9d76cb7ab7b4a": {
+    "release": "requested-modporter-tier1-2612-plexus-utils-3-5-1-9df9d76cb7ab7b4a",
+    "file": "requested-modporter-tier1-2612-plexus-utils-3-5-1-9df9d76cb7ab7b4a-maven.zip",
+    "sha256": "0be46951df497d84ff467a54a004b111126f4c616114545fa66c4c34d11c59aa"
   }
 }

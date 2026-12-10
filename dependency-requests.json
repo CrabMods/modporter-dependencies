@@ -26,21 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-plexus-utils-3-5-1",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Exact latest real target :compileJava report after JUnit BOM is blocked on this Maven 3.9.9 transitively required library. Jetty BOM is already present in a verified artifact. No Mojang contents are requested.",
-      "files": [
-        {
-          "coordinate": "org.codehaus.plexus:plexus-utils:3.5.1",
-          "url": "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar"
-        },
-        {
-          "coordinate": "org.codehaus.plexus:plexus-utils:3.5.1@pom",
-          "url": "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.pom"
-        }
-      ]
     }
   ]
 }
