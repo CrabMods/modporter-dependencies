@@ -19,7 +19,8 @@
     "requested-modporter-tier1-2612-plexus-utils-3-5-1-9df9d76cb7ab7b4a",
     "requested-modporter-tier1-2612-plexus-parent10-d732b1df85a97def",
     "requested-neoforge-26.1.2-minecraft-metadata-and-logging-c65a9e62f6ce7a1b",
-    "requested-modporter-tier1-2612-neoform-external-tools-b7e78fde16965ba1"
+    "requested-modporter-tier1-2612-neoform-external-tools-b7e78fde16965ba1",
+    "requested-modporter-tier1-2612-neoform-external-tool-metadata-1288221125bfeda0"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",

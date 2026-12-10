@@ -9,29 +9,6 @@
           "coordinate": "com.mojang:logging:1.2.7"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-neoform-external-tool-metadata",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "After staging the four exact JAR/POM pairs, the fresh :createMinecraftArtifacts failed on transitives of neoFormRuntimeExternalTools. All four pristine POMs advertise Gradle module metadata and none is staged. Obtain the genuine metadata to resolve publisher variant semantics before mirroring the 19 printed POM fallback transitives. Verify publisher checksums; no synthetic metadata.",
-      "files": [
-        {
-          "coordinate": "io.codechicken:DiffPatch:2.0.0.36@module",
-          "url": "https://repo.maven.apache.org/maven2/io/codechicken/DiffPatch/2.0.0.36/DiffPatch-2.0.0.36.module"
-        },
-        {
-          "coordinate": "net.neoforged:AutoRenamingTool:2.0.17@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.17/AutoRenamingTool-2.0.17.module"
-        },
-        {
-          "coordinate": "net.minecraftforge:mergetool:1.1.7@module",
-          "url": "https://maven.neoforged.net/releases/net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7.module"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:installertools:4.0.12@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/installertools/4.0.12/installertools-4.0.12.module"
-        }
-      ]
     }
   ]
 }
