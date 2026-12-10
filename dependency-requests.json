@@ -116,6 +116,25 @@
           "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar"
         }
       ]
+    },
+    {
+      "id": "modporter-ci-guava-runtime-parents",
+      "pipeline": "modporter-ci",
+      "note": "Exact Guava Java runtime dependency POMs: failureaccess imports Guava parent 33.4.0-android, listenablefuture imports historic parent 26.0-android, error-prone annotations inherits version 2.47.0 parent. Only parent POMs, no Android binaries; verify original checksums or reuse canonical public package.",
+      "files": [
+        {
+          "coordinate": "com.google.guava:guava-parent:33.4.0-android@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.0-android/guava-parent-33.4.0-android.pom"
+        },
+        {
+          "coordinate": "com.google.guava:guava-parent:26.0-android@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_parent:2.47.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.47.0/error_prone_parent-2.47.0.pom"
+        }
+      ]
     }
   ]
 }
