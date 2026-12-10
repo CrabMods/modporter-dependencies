@@ -117,5 +117,10 @@
     "release": "requested-modporter-tier1-2612-plexus-utils-3-5-1-9df9d76cb7ab7b4a",
     "file": "requested-modporter-tier1-2612-plexus-utils-3-5-1-9df9d76cb7ab7b4a-maven.zip",
     "sha256": "0be46951df497d84ff467a54a004b111126f4c616114545fa66c4c34d11c59aa"
+  },
+  "requested-modporter-tier1-2612-plexus-parent10-d732b1df85a97def": {
+    "release": "requested-modporter-tier1-2612-plexus-parent10-d732b1df85a97def",
+    "file": "requested-modporter-tier1-2612-plexus-parent10-d732b1df85a97def-maven.zip",
+    "sha256": "7061576fa6761b21f3f753fe48be264032695cbe98639bd9d9e114c96fc60fb9"
   }
 }

@@ -26,17 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-plexus-parent10",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Real target :compileJava now reads exact Plexus Utils 3.5.1 POM and rejects only its unstaged Plexus parent 10 metadata; the JUnit 5.10.1 BOM in the same log is already verified locally. No game inputs.",
-      "files": [
-        {
-          "coordinate": "org.codehaus.plexus:plexus:10@pom",
-          "url": "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/10/plexus-10.pom"
-        }
-      ]
     }
   ]
 }
