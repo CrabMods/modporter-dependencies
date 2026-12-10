@@ -85,6 +85,21 @@
           "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/mordant/mordant-jvm/2.2.0/mordant-jvm-2.2.0.module"
         }
       ]
+    },
+    {
+      "id": "modporter-fabric-h1-typed-mapping-v2",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Actual current Fabric provider on original AppleSkin refuses unverified Yarn mappings. First scoped declaration projector requires exact author Yarn and target Intermediary v2 mapping archives. Both are ordinary CC0 Fabric Maven artifacts; verify original publisher sidecars. No Mojang data or artifact publication authorized by this entry.",
+      "files": [
+        {
+          "coordinate": "net.fabricmc:yarn:1.20.1+build.10:v2",
+          "url": "https://maven.fabricmc.net/net/fabricmc/yarn/1.20.1%2Bbuild.10/yarn-1.20.1%2Bbuild.10-v2.jar"
+        },
+        {
+          "coordinate": "net.fabricmc:intermediary:1.21.1:v2",
+          "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1-v2.jar"
+        }
+      ]
     }
   ]
 }
