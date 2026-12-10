@@ -133,5 +133,21 @@
         "filename": "neoforge-21.1.216-sources.jar"
       }
     ]
+  },
+  "leaf-1.21.1-source-closure": {
+    "extends": "leaf-userdev-7.1.4",
+    "project_closure": true,
+    "required": [
+      "net.neoforged:neoforge:21.1.214:sources",
+      "net.neoforged:neoforge:21.1.214@pom"
+    ]
+  },
+  "algocraft-1.21.1-source-closure": {
+    "extends": "algocraft-1.21.1-build-inputs",
+    "project_closure": true,
+    "required": [
+      "net.neoforged:neoforge:21.1.216:sources",
+      "net.neoforged:neoforge:21.1.216:moddev-config@json"
+    ]
   }
 }

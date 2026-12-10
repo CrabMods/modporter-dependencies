@@ -9,7 +9,7 @@ on:
     inputs:
       case:
         type: choice
-        options: [all, leaf-userdev-7.1.4, algocraft-1.21.1-build-inputs]
+        options: [all, project-closures, leaf-userdev-7.1.4, algocraft-1.21.1-build-inputs, leaf-1.21.1-source-closure, algocraft-1.21.1-source-closure]
         default: all
 permissions:
   contents: read

@@ -17,6 +17,13 @@ from modporter_dependencies import MAVEN_BUNDLES, ROOT, stage_maven_bundle, writ
 from pack_maven_bundle import license_inventory, mvn_files, write_bundle
 
 CASES = json.loads((ROOT / "project-dependency-cases.json").read_text(encoding="utf-8"))
+for case in list(CASES.values()):
+    if parent := case.get("extends"):
+        inherited = CASES[parent]
+        required = [*inherited["required"], *case.get("required", [])]
+        for key, value in inherited.items():
+            case.setdefault(key, value)
+        case["required"] = required
 CENTRAL = "https://repo.maven.apache.org/maven2/"
 PORTAL = "https://plugins.gradle.org/m2/"
 NEOFORGE = "https://maven.neoforged.net/releases/"
@@ -144,18 +151,30 @@ def make_bundle(case_name, source, root, gradle):
     check_pins(case, source)
     root.mkdir(parents=True, exist_ok=True)
     fixture = root / "fixture"
-    write_fixture(fixture, case)
     online_cache = root / "download-home"
-    if run_gradle(gradle, fixture, online_cache, root / "online.log", ["verifyDependencyInputs"]):
-        raise ValueError(f"Online dependency resolution failed for {case_name}")
-    entries = mvn_files(online_cache / "caches/modules-2/files-2.1")
+    compile_status = "not-run"
+    project_tasks = [
+        "--init-script", str(ROOT / "prefetch-project.init.gradle"),
+        f"-Dmodporter.prefetch.buildRoot={root / 'real-build'}",
+    ]
+    if case.get("project_closure"):
+        if run_gradle(gradle, source, online_cache, root / "online.log",
+                      ["prefetchModPorterDependencies", *project_tasks]):
+            raise ValueError(f"Actual project dependency resolution failed for {case_name}")
+        compiled = run_gradle(gradle, source, online_cache, root / "compile.log", ["compileJava", *project_tasks])
+        compile_status = "success" if compiled == 0 else f"exit-{compiled}"
+    else:
+        write_fixture(fixture, case)
+        if run_gradle(gradle, fixture, online_cache, root / "online.log", ["verifyDependencyInputs"]):
+            raise ValueError(f"Online dependency resolution failed for {case_name}")
+    resolved = mvn_files(online_cache / "caches/modules-2/files-2.1")
     blocked = ("maven/net/minecraft/", "maven/com/mojang/")
-    if restricted := [name for name in entries if name.startswith(blocked)]:
-        raise ValueError(f"Fixture needs game artifacts; keep them outside the public bundle: {restricted}")
+    entries = {name: data for name, data in resolved.items() if not name.startswith(blocked)}
+    restricted = sorted(set(resolved) - set(entries))
     check_required(case, entries)
 
     local_maven = root / "repo"
-    for relative, data in entries.items():
+    for relative, data in resolved.items():
         target = local_maven / relative.removeprefix("maven/")
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
@@ -163,9 +182,14 @@ def make_bundle(case_name, source, root, gradle):
     write_init(offline / "init.d" / "bundle.gradle", "official", "official",
                plugin_repositories=[local_maven.resolve().as_uri()])
     # Use a new build tree as well as an empty dependency cache.
-    replay = root / "offline-fixture"
-    write_fixture(replay, case)
-    if run_gradle(gradle, replay, offline, root / "offline.log", ["verifyDependencyInputs"], offline=True):
+    if case.get("project_closure"):
+        replay = source
+        tasks = ["prefetchModPorterDependencies", *project_tasks]
+    else:
+        replay = root / "offline-fixture"
+        write_fixture(replay, case)
+        tasks = ["verifyDependencyInputs"]
+    if run_gradle(gradle, replay, offline, root / "offline.log", tasks, offline=True):
         raise ValueError(f"Released Maven layout did not resolve offline for {case_name}")
 
     with ThreadPoolExecutor(max_workers=12) as pool:
@@ -182,8 +206,10 @@ def make_bundle(case_name, source, root, gradle):
     receipt = {
         "case": case_name, "project": case.get("project"), "gradle": case["gradle"], "java": case["java"],
         "required_maven_files": case["required"], "verified_offline_fresh_cache": True,
-        "actual_project_compilation": "not-run", "maven_files": len(records),
+        "actual_project_compilation": compile_status, "maven_files": len(records),
     }
+    if case.get("project_closure"):
+        receipt["official_game_files_kept_in_the_runner"] = restricted
     entries["COVERAGE.json"] = (json.dumps(receipt, indent=2) + "\n").encode()
     manifest = {name: sha256(data).hexdigest() for name, data in sorted(entries.items())}
     entries["SHA256SUMS.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
@@ -288,7 +314,8 @@ def main():
     parser.add_argument("--ref")
     args = parser.parse_args()
     if args.action == "plan":
-        names = CASES if args.case == "all" else [args.case]
+        names = ([name for name, case in CASES.items() if case.get("project_closure")]
+                 if args.case == "project-closures" else CASES if args.case == "all" else [args.case])
         print(json.dumps([{"case": name, "java": CASES[name]["java"], "gradle": CASES[name]["gradle"],
                            "repository": CASES[name].get("project", {}).get("repository", ""),
                            "ref": CASES[name].get("project", {}).get("ref", "")}

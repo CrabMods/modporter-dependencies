@@ -9,7 +9,7 @@ from xml.etree import ElementTree
 from zipfile import ZipFile, ZipInfo, ZIP_STORED
 
 ROOT = Path(__file__).resolve().parent
-ARTIFACT_EXTENSIONS = {".jar", ".pom", ".module", ".zip", ".aar"}
+ARTIFACT_EXTENSIONS = {".jar", ".pom", ".module", ".zip", ".aar", ".json"}
 
 
 def mvn_files(cache):
