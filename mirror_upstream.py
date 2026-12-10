@@ -423,18 +423,21 @@ def publish_mirror(tool, versions, release, repository, ref):
         else:
             name = f"{release}-maven.zip"
             proof = write_maven_zip(directory / name, directory, tool, versions)
+        for record in proof.values():
+            record["mirror_workflow_commit"] = ref
         expected = {name: record["sha256"] for name, record in proof.items()}
         checksums = render_verification_files(release, expected, proof, directory)
         paths = [str(directory / name) for name in proof] + [str(path) for path in checksums.values()]
         notes = (f"Requested {tool} versions: {', '.join(versions)}.\n\n"
-                 "Original files and upstream verification records. Maven ZIPs unpack into a local Maven repository.")
+                 "Original files and upstream verification records. Maven ZIPs unpack into a local Maven repository."
+                 f"\n\nMirror workflow commit: {ref}.")
         if tool != "gradle":
             available = proof[f"{release}-maven.zip"]["available_versions"]
             missing = proof[f"{release}-maven.zip"]["unavailable_versions"]
             notes += f"\n\nVerified versions: **{len(available)}/{len(versions)}**."
             if missing:
                 notes += " The unavailable versions and errors are recorded in PROVENANCE.json."
-        github("release", "create", release, *paths, "--repo", repository, "--target", ref,
+        github("release", "create", release, *paths, "--repo", repository,
                "--title", f"{tool} {', '.join(versions) if len(versions) <= 4 else versions[0] + ' through ' + versions[-1]}",
                "--latest=false", "--notes", notes)
         expected.update({name: sha256(path) for name, path in checksums.items()})

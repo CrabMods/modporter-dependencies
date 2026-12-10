@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -191,9 +192,10 @@ def publish(release, directory, repository, source_ref):
         checksums = {name: hashlib.sha256(path.read_bytes()).hexdigest() for name, path in verification.items()}
         expected_assets = {**assets, **checksums}
         if not any(row["tagName"] == release for row in known):
+            target = [] if os.environ.get("GITHUB_ACTIONS") == "true" else ["--target", source_ref]
             github("release", "create", release, *[str(path) for path in tagged.values()],
-                   "--repo", repository, "--target", source_ref, "--title", release, "--latest=false",
-                   "--notes", "Verify asset bytes with SHA256SUMS. The upstream evidence is in PROVENANCE.json.")
+                   "--repo", repository, *target, "--title", release, "--latest=false",
+                   "--notes", f"Verify asset bytes with SHA256SUMS. The upstream evidence is in PROVENANCE.json.\n\nRelease workflow commit: {source_ref}.")
         else:
             _, current = release_readback(repository, release)
             upload_missing(release, repository, current, tagged, expected_assets)
