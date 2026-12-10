@@ -92,3 +92,9 @@ gh workflow run mirror-upstream-dependencies.yml -R CrabMods/modporter-dependenc
 ```
 
 The workflow summary lists the resulting Release tags. Exact version requests have predictable tags such as `upstream-forge-userdev-1.18.2-40.3.0`. History requests enumerate official published versions and group them into batches. Fabric API, Yarn and Intermediary history follow the provided Minecraft versions. Use `python -B mirror_upstream.py locate --tool fabric-loader --version 0.16.14` to find the Release and checksum links for an exact version. The Maven ZIPs open into a `maven/` directory with original Maven paths, POMs and available published variants. Fabric API releases include the component versions declared by their POMs. A mirror release records dependency file availability. Build compatibility and runtime validation each require their own run.
+
+## Check project dependency coverage
+
+[Project dependency coverage](.github/workflows/project-dependency-coverage.yml) checks the exact project pins recorded in [project-dependency-cases.json](project-dependency-cases.json), including the source revision, Gradle Wrapper version, plugin markers, loader versions, mapping versions and required artifact variants. The project closure cases run Gradle on the original source checkout, capture the resolved Maven files, and recheck the dependency tasks with an empty Gradle cache. Official game files stay in the runner.
+
+Every case bundle carries a `COVERAGE.json` receipt. [Replay source project dependencies](.github/workflows/replay-project-dependencies.yml) runs `compileJava` on the pinned source and compares the Maven files Gradle resolved with the release. Its `PROJECT-COVERAGE.json` and Gradle log report any extra files and task failures. A successful toolchain fixture and a successful source replay are recorded independently.
