@@ -8,6 +8,7 @@ import os
 from pathlib import Path, PurePosixPath
 import shutil
 import subprocess
+import sys
 from urllib.error import URLError
 from urllib.request import build_opener
 from zipfile import ZipFile, ZipInfo
@@ -49,6 +50,8 @@ def check_pins(case, source):
         for literal in pins:
             if literal not in content:
                 raise ValueError(f"Project dependency pin changed in {relative}: {literal}")
+    if preflight := project.get("preflight"):
+        subprocess.run([sys.executable, preflight], cwd=source, check=True)
 
 
 def plugin_block(plugins, apply):
@@ -156,9 +159,12 @@ def verify_origin(entry):
     raise ValueError(f"Could not verify the original published bytes for {path}")
 
 
-def project_tasks(root):
-    return [*PROJECT_TASKS, "--init-script", str(ROOT / "prefetch-project.init.gradle"),
-            f"-Dmodporter.prefetch.buildRoot={root}"]
+def project_tasks(root, case, offline=False):
+    tasks = [*PROJECT_TASKS, "--init-script", str(ROOT / "prefetch-project.init.gradle"),
+             f"-Dmodporter.prefetch.buildRoot={root}"]
+    if offline and case.get("neogradle_game_downloads"):
+        tasks.append("-Dmodporter.prefetch.neogradleGameDownloads=true")
+    return tasks
 
 
 def collect_loader_variants(case, entries, root):
@@ -236,10 +242,10 @@ def make_bundle(case_name, source, root, gradle):
     online_cache.mkdir()
     if case.get("project_closure"):
         if run_gradle(gradle, source, online_cache, root / "online.log",
-                      project_tasks(root.resolve() / "online-build")):
+                      project_tasks(root.resolve() / "online-build", case)):
             raise ValueError(f"Actual project dependency resolution or compilation failed for {case_name}")
         replay = source
-        tasks = project_tasks(root.resolve() / "offline-build")
+        tasks = project_tasks(root.resolve() / "offline-build", case, offline=True)
     else:
         write_fixture(fixture, case)
         if run_gradle(gradle, fixture, online_cache, root / "online.log", ["verifyDependencyInputs"]):
@@ -351,7 +357,7 @@ def verify_project(case_name, source, root, gradle):
     with ZipFile(zip_path) as bundle:
         expected = json.loads(bundle.read("SHA256SUMS.json"))
     check_required(case, expected)
-    result = run_gradle(gradle, source, home, root / "real-project.log", project_tasks(root.resolve() / "online-build"))
+    result = run_gradle(gradle, source, home, root / "real-project.log", project_tasks(root.resolve() / "online-build", case))
     cache = home / "caches/modules-2/files-2.1"
     captured = mvn_files(cache) if any(cache.glob("*/*/*/*/*")) else {}
     observed = {
@@ -365,7 +371,8 @@ def verify_project(case_name, source, root, gradle):
     if not result and not gaps:
         hashes = {name: value for name, value in expected.items() if name.startswith("maven/")}
         offline_result = replay_candidate(zip_path, hashes, game, root, gradle, source,
-                                          project_tasks(root.resolve() / "offline-build"), home / "caches/minecraft")
+                                          project_tasks(root.resolve() / "offline-build", case, offline=True),
+                                          home / "caches/minecraft")
     report = {
         "case": case_name, "project": case["project"], "gradle": case["gradle"],
         "tasks": list(PROJECT_TASKS), "exit_code": result, "offline_replay_exit_code": offline_result,

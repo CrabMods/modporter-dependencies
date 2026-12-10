@@ -5,9 +5,9 @@
     "sha256": "b04089915e44c4303b7785236f75bfd87d2bc60f4802f464f9f97be6598429c2"
   },
   "foojay-1.0.0": {
-    "release": "foojay-1.0.0",
-    "file": "foojay-1.0.0-maven.zip",
-    "sha256": "2db11507c2915045bd48871557e540f905bf9f0f364566391905202c0c2c8be0"
+    "release": "upstream-foojay-history-0.1-28c9d8f9ac",
+    "file": "upstream-foojay-history-0.1-28c9d8f9ac-maven.zip",
+    "sha256": "086895a73cca186ebd96be314faed827f2d54c6597f2c73203ef360d6d2e6cad"
   },
   "fabric-loom-1.8.13": {
     "release": "fabric-loom-1.8.13",
@@ -25,9 +25,10 @@
     "sha256": "bdb7220847c2466ffc18d0377a7d24051a370228e8266c8c85ae8f8aec001d1d"
   },
   "neoforge-21.1.230": {
-    "release": "neoforge-21.1.230",
-    "file": "neoforge-21.1.230-maven.zip",
-    "sha256": "6a2de161a05d175438567be59f23261f74734988235c11d4e5cbfcb2b9a08964"
+    "release": "neoforge-21.1.230-loader-variants",
+    "file": "neoforge-21.1.230-loader-variants-maven.zip",
+    "sha256": "0f32b0858b1036c3cc1dfab54b99ff457bbe4be9811368f3068850640e0ab27b",
+    "coverage_case": "neoforge-21.1.230-loader-variants"
   },
   "neoform-runtime-2.0.18": {
     "release": "neoform-runtime-2.0.18-build-tools",

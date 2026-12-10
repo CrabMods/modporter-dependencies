@@ -86,6 +86,7 @@
     "project": {
       "repository": "CrabMods/AlgoCraft",
       "ref": "75b194846fa6aa28f9400e765aec047df85571aa",
+      "preflight": "scripts/check_public_tree.py",
       "pins": {
         "build.gradle": [
           "id 'net.neoforged.moddev' version '2.0.121'"
@@ -138,6 +139,7 @@
     "extends": "leaf-userdev-7.1.4",
     "project_closure": true,
     "release": "leaf-1.21.1-source-closure-v2",
+    "neogradle_game_downloads": true,
     "complete_loader_variants": ["net.neoforged:neoforge:21.1.214"],
     "required": [
       "net.neoforged:neoforge:21.1.214:sources",

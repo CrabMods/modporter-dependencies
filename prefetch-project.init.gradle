@@ -5,6 +5,16 @@ def exclusiveModules = System.getProperty('modporter.prefetch.mavenModules', '')
 gradle.beforeProject { project ->
     def subdirectory = project.path == ':' ? 'root' : project.path.substring(1).replace(':', '/')
     project.layout.buildDirectory.set(new File(outputRoot, subdirectory))
+    if (gradle.startParameter.offline && Boolean.getBoolean('modporter.prefetch.neogradleGameDownloads')) {
+        project.tasks.configureEach { task ->
+            def provider = 'net.neoforged.gradle.common.tasks.MinecraftArtifactFileCacheProvider'
+            if (task.class.name == provider || task.class.superclass.name == provider) {
+                // NeoGradle recreates these outputs even when the official files were downloaded online.
+                // Permit its version-manifest downloads while Gradle Maven resolution stays offline.
+                task.getIsOffline().set(false)
+            }
+        }
+    }
     if (mavenCachePath) {
         project.repositories.maven {
             url = new File(mavenCachePath).toURI()
