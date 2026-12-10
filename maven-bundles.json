@@ -97,5 +97,10 @@
     "release": "requested-modporter-tier1-2612-compile-parents-ec0ad984f3fb12b4",
     "file": "requested-modporter-tier1-2612-compile-parents-ec0ad984f3fb12b4-maven.zip",
     "sha256": "1f27c1d425b47dc38f81338ea0adccde391626d609eb8f97ceb6b668aff5902b"
+  },
+  "requested-modporter-tier1-2612-maven-parent43-a6f21ae38dbbe326": {
+    "release": "requested-modporter-tier1-2612-maven-parent43-a6f21ae38dbbe326",
+    "file": "requested-modporter-tier1-2612-maven-parent43-a6f21ae38dbbe326-maven.zip",
+    "sha256": "393b427c25c74835287113d360f8ee28d0a5287d7d533827f8f796737a03f792"
   }
 }

@@ -26,17 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-maven-parent43",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Real :compileJava :createMinecraftArtifacts fails to parse published Maven 3.9.9 metadata without its Maven Parent 43 POM. Other ordinary families from this step are available in authenticated local bundles. No binary Maven parent or Mojang files requested.",
-      "files": [
-        {
-          "coordinate": "org.apache.maven:maven-parent:43@pom",
-          "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-parent/43/maven-parent-43.pom"
-        }
-      ]
     }
   ]
 }
