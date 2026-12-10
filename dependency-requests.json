@@ -26,6 +26,149 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
+    },
+    {
+      "id": "modporter-tier1-2612-compile-classpath-standard",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Actual exact NeoForge 26.1.2.126 validation :compileJava after verified sources and applicable reuse from the AlgoCraft source closure now fails in :neoFormRuntimeDependenciesCompileClasspath. This request includes only the observed standard Maven families not available from previously authenticated bundles. It does not request official game binaries or Mojang metadata.",
+      "files": [
+        {
+          "coordinate": "org.ow2.asm:asm-util:9.9.1",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-util:9.9.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-analysis:9.9.1",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-analysis:9.9.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.pom"
+        },
+        {
+          "coordinate": "net.neoforged.fancymodloader:loader:11.0.15",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/11.0.15/loader-11.0.15.jar"
+        },
+        {
+          "coordinate": "net.neoforged.fancymodloader:loader:11.0.15@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/11.0.15/loader-11.0.15.pom"
+        },
+        {
+          "coordinate": "net.neoforged.fancymodloader:loader:11.0.15@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/11.0.15/loader-11.0.15.module"
+        },
+        {
+          "coordinate": "net.neoforged.fancymodloader:earlydisplay:11.0.15",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/11.0.15/earlydisplay-11.0.15.jar"
+        },
+        {
+          "coordinate": "net.neoforged.fancymodloader:earlydisplay:11.0.15@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/11.0.15/earlydisplay-11.0.15.pom"
+        },
+        {
+          "coordinate": "net.neoforged.fancymodloader:earlydisplay:11.0.15@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/11.0.15/earlydisplay-11.0.15.module"
+        },
+        {
+          "coordinate": "net.neoforged:accesstransformers:11.0.2",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/11.0.2/accesstransformers-11.0.2.jar"
+        },
+        {
+          "coordinate": "net.neoforged:accesstransformers:11.0.2@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/11.0.2/accesstransformers-11.0.2.pom"
+        },
+        {
+          "coordinate": "net.neoforged:accesstransformers:11.0.2@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/11.0.2/accesstransformers-11.0.2.module"
+        },
+        {
+          "coordinate": "net.neoforged:mergetool:2.0.7",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.7/mergetool-2.0.7.jar"
+        },
+        {
+          "coordinate": "net.neoforged:mergetool:2.0.7:api",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.7/mergetool-2.0.7-api.jar"
+        },
+        {
+          "coordinate": "net.neoforged:mergetool:2.0.7@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.7/mergetool-2.0.7.pom"
+        },
+        {
+          "coordinate": "net.neoforged:mergetool:2.0.7@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.7/mergetool-2.0.7.module"
+        },
+        {
+          "coordinate": "org.apache.maven:maven-artifact:3.9.9",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.9.9/maven-artifact-3.9.9.jar"
+        },
+        {
+          "coordinate": "org.apache.maven:maven-artifact:3.9.9@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.9.9/maven-artifact-3.9.9.pom"
+        },
+        {
+          "coordinate": "net.fabricmc:sponge-mixin:0.17.4+mixin.0.8.7",
+          "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar"
+        },
+        {
+          "coordinate": "net.fabricmc:sponge-mixin:0.17.4+mixin.0.8.7@pom",
+          "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.pom"
+        },
+        {
+          "coordinate": "net.neoforged:JarJarSelector:0.5.0",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarSelector/0.5.0/JarJarSelector-0.5.0.jar"
+        },
+        {
+          "coordinate": "net.neoforged:JarJarSelector:0.5.0@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarSelector/0.5.0/JarJarSelector-0.5.0.pom"
+        },
+        {
+          "coordinate": "net.neoforged:JarJarSelector:0.5.0@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarSelector/0.5.0/JarJarSelector-0.5.0.module"
+        },
+        {
+          "coordinate": "net.neoforged:JarJarMetadata:0.5.0",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarMetadata/0.5.0/JarJarMetadata-0.5.0.jar"
+        },
+        {
+          "coordinate": "net.neoforged:JarJarMetadata:0.5.0@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarMetadata/0.5.0/JarJarMetadata-0.5.0.pom"
+        },
+        {
+          "coordinate": "net.neoforged:JarJarMetadata:0.5.0@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/JarJarMetadata/0.5.0/JarJarMetadata-0.5.0.module"
+        },
+        {
+          "coordinate": "io.github.llamalad7:mixinextras-neoforge:0.5.5",
+          "url": "https://repo.maven.apache.org/maven2/io/github/llamalad7/mixinextras-neoforge/0.5.5/mixinextras-neoforge-0.5.5.jar"
+        },
+        {
+          "coordinate": "io.github.llamalad7:mixinextras-neoforge:0.5.5@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/github/llamalad7/mixinextras-neoforge/0.5.5/mixinextras-neoforge-0.5.5.pom"
+        },
+        {
+          "coordinate": "org.jetbrains:annotations:26.0.2-1",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/26.0.2-1/annotations-26.0.2-1.jar"
+        },
+        {
+          "coordinate": "org.jetbrains:annotations:26.0.2-1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/26.0.2-1/annotations-26.0.2-1.pom"
+        },
+        {
+          "coordinate": "org.jetbrains:annotations:26.0.2-1@module",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/26.0.2-1/annotations-26.0.2-1.module"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna:5.10.0",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.10.0/jna-5.10.0.jar"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna:5.10.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.10.0/jna-5.10.0.pom"
+        }
+      ]
     }
   ]
 }
