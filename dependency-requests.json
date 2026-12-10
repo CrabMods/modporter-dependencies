@@ -1,3 +1,15 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-commons-io-junit-bom-5.7.2",
+      "pipeline": "modporter-ci",
+      "note": "Actual e6733d8 at e74d5e5 resolves the earlier parents and fails for this imported Commons IO 2.11.0 BOM. Original Commons IO POM confirms 5.7.2 not 5.9.1; verify original Central checksum.",
+      "files": [
+        {
+          "coordinate": "org.junit:junit-bom:5.7.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.2/junit-bom-5.7.2.pom"
+        }
+      ]
+    }
+  ]
 }
