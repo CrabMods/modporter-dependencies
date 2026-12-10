@@ -1,0 +1,137 @@
+{
+  "neoform-runtime-2.0.18": {
+    "java": 21,
+    "gradle": "8.14.4",
+    "repositories": [
+      "https://maven.neoforged.net/releases/",
+      "https://libraries.minecraft.net/",
+      "https://maven.fabricmc.net/",
+      "https://maven.minecraftforge.net/"
+    ],
+    "maven": [
+      "net.neoforged:neoform-runtime:2.0.18",
+      "net.neoforged:neoform-runtime:2.0.18:all@jar"
+    ],
+    "required": [
+      "net.neoforged:neoform-runtime:2.0.18@pom",
+      "net.neoforged:neoform-runtime:2.0.18",
+      "net.neoforged:neoform-runtime:2.0.18:all",
+      "info.picocli:picocli:4.7.6"
+    ],
+    "sources": [
+      {
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoform-runtime/2.0.18/neoform-runtime-2.0.18-sources.jar",
+        "filename": "neoform-runtime-2.0.18-sources.jar"
+      }
+    ]
+  },
+  "leaf-userdev-7.1.4": {
+    "java": 21,
+    "gradle": "9.2.0",
+    "repositories": [
+      "https://maven.neoforged.net/releases/",
+      "https://maven.parchmentmc.org/"
+    ],
+    "project": {
+      "repository": "CrabMods/leaf_decay_stopper",
+      "ref": "306a1a55c5ae344c649f45d0f74143a82f66f6b5",
+      "pins": {
+        "build.gradle": [
+          "id 'net.neoforged.gradle.userdev' version '7.1.4'"
+        ],
+        "settings.gradle": [
+          "id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'"
+        ],
+        "gradle.properties": [
+          "neo_version=21.1.214"
+        ],
+        "gradle/wrapper/gradle-wrapper.properties": [
+          "gradle-9.2.0-bin.zip"
+        ]
+      }
+    },
+    "settings_plugins": {
+      "org.gradle.toolchains.foojay-resolver-convention": "1.0.0"
+    },
+    "build_plugins": {
+      "net.neoforged.gradle.userdev": "7.1.4"
+    },
+    "direct": [
+      "net.neoforged:neoforge:21.1.214:userdev@jar"
+    ],
+    "required": [
+      "net.neoforged.gradle.userdev:net.neoforged.gradle.userdev.gradle.plugin:7.1.4@pom",
+      "net.neoforged.gradle:userdev:7.1.4",
+      "net.neoforged.gradle:userdev:7.1.4@module",
+      "net.neoforged:neoforge:21.1.214:userdev"
+    ],
+    "sources": [
+      {
+        "url": "https://maven.neoforged.net/releases/net/neoforged/gradle/userdev/7.1.4/userdev-7.1.4-sources.jar",
+        "filename": "neogradle-userdev-7.1.4-sources.jar"
+      },
+      {
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.214/neoforge-21.1.214-sources.jar",
+        "filename": "neoforge-21.1.214-sources.jar"
+      }
+    ]
+  },
+  "algocraft-1.21.1-build-inputs": {
+    "java": 21,
+    "gradle": "9.2.0",
+    "repositories": [
+      "https://maven.neoforged.net/releases/",
+      "https://maven.parchmentmc.org/"
+    ],
+    "project": {
+      "repository": "CrabMods/AlgoCraft",
+      "ref": "75b194846fa6aa28f9400e765aec047df85571aa",
+      "pins": {
+        "build.gradle": [
+          "id 'net.neoforged.moddev' version '2.0.121'"
+        ],
+        "settings.gradle": [
+          "id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'"
+        ],
+        "gradle.properties": [
+          "neo_version=21.1.216",
+          "parchment_minecraft_version=1.21.1",
+          "parchment_mappings_version=2024.11.17"
+        ],
+        "gradle/wrapper/gradle-wrapper.properties": [
+          "gradle-9.2.0-bin.zip"
+        ]
+      }
+    },
+    "settings_plugins": {
+      "org.gradle.toolchains.foojay-resolver-convention": "1.0.0"
+    },
+    "build_plugins": {
+      "net.neoforged.moddev": "2.0.121"
+    },
+    "direct": [
+      "net.neoforged:neoforge:21.1.216:userdev@jar",
+      "net.neoforged:neoforge:21.1.216:universal@jar",
+      "net.neoforged:neoforge:21.1.216@module",
+      "net.neoforged:neoforge:21.1.216@pom",
+      "org.parchmentmc.data:parchment-1.21.1:2024.11.17@zip"
+    ],
+    "required": [
+      "net.neoforged.moddev:net.neoforged.moddev.gradle.plugin:2.0.121@pom",
+      "net.neoforged:moddev-gradle:2.0.121",
+      "net.neoforged:neoforge:21.1.216:userdev",
+      "net.neoforged:neoforge:21.1.216:universal",
+      "org.parchmentmc.data:parchment-1.21.1:2024.11.17@zip"
+    ],
+    "sources": [
+      {
+        "url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.121/moddev-gradle-2.0.121-sources.jar",
+        "filename": "moddev-gradle-2.0.121-sources.jar"
+      },
+      {
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.216/neoforge-21.1.216-sources.jar",
+        "filename": "neoforge-21.1.216-sources.jar"
+      }
+    ]
+  }
+}
