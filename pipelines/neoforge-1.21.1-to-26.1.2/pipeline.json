@@ -22,7 +22,8 @@
     "requested-modporter-tier1-2612-neoform-external-tools-b7e78fde16965ba1",
     "requested-modporter-tier1-2612-neoform-external-tool-metadata-1288221125bfeda0",
     "requested-modporter-tier1-2612-neoform-external-runtime-d6ab1740ffa607fa",
-    "requested-modporter-tier1-2612-neoform-external-runtime-60c80ef1817c7aad"
+    "requested-modporter-tier1-2612-neoform-external-runtime-60c80ef1817c7aad",
+    "requested-modporter-tier1-2612-neoform-runtime-closure-next-9da3d1aed7ddcedf"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",
