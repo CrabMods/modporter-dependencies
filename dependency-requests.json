@@ -1,3 +1,60 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-backport-neo230-compile-classpath",
+      "pipeline": "neoforge-26.1.2-to-forge-1.20.1",
+      "note": "Real NeoForge 21.1.230 Gradle createMinecraftArtifacts replay: neoFormRuntimeDependenciesCompileClasspath could not resolve these files. Use original Maven metadata and bytes; the MixinExtras JAR itself is present inside the official NeoForge universal JAR.",
+      "files": [
+        {
+          "coordinate": "com.mojang:logging:1.1.1"
+        },
+        {
+          "coordinate": "com.mojang:logging:1.1.1@pom"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-core:2.8.1"
+        },
+        {
+          "coordinate": "io.github.llamalad7:mixinextras-neoforge:0.5.3@pom"
+        }
+      ]
+    },
+    {
+      "id": "modporter-tier1-neoforge-2612-target-bootstrap",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Pinned target inputs for the production 1.21.1 to 26.1.2 migration profile and validation Gradle project. ModDevGradle 2.0.148 defaults to NeoForm Runtime 2.0.31; older source-side packages are not substitutes.",
+      "files": [
+        {
+          "coordinate": "net.neoforged.moddev:net.neoforged.moddev.gradle.plugin:2.0.148@pom"
+        },
+        {
+          "coordinate": "net.neoforged:moddev-gradle:2.0.148"
+        },
+        {
+          "coordinate": "net.neoforged:moddev-gradle:2.0.148@pom"
+        },
+        {
+          "coordinate": "net.neoforged:neoforge:26.1.2.126@module"
+        },
+        {
+          "coordinate": "net.neoforged:neoforge:26.1.2.126@pom"
+        },
+        {
+          "coordinate": "net.neoforged:neoforge:26.1.2.126:universal"
+        },
+        {
+          "coordinate": "net.neoforged:neoforge:26.1.2.126:userdev"
+        },
+        {
+          "coordinate": "net.neoforged:neoform-runtime:2.0.31@module"
+        },
+        {
+          "coordinate": "net.neoforged:neoform-runtime:2.0.31@pom"
+        },
+        {
+          "coordinate": "net.neoforged:neoform-runtime:2.0.31:all"
+        }
+      ]
+    }
+  ]
 }
