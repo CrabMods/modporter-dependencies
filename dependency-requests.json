@@ -13,7 +13,7 @@
     {
       "id": "modporter-tier1-2612-neoform-external-runtime",
       "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Exact Linux :createMinecraftArtifacts --stacktrace; neoFormRuntimeExternalTools reports 23 cause lines, 19 distinct coordinates absent after all 18 verified bundles and all four genuine publisher tool modules were staged. Keep publisher runtime graph; Quack publisher origin needs verification, so Quack is coordinate-only. Verify upstream checksums, no substitutions.",
+      "note": "Exact Linux :createMinecraftArtifacts --stacktrace; neoFormRuntimeExternalTools reports 23 cause lines, 19 distinct coordinates absent after all 18 verified bundles and all four genuine publisher tool modules were staged. Keep publisher runtime graph; Try Quack from the NeoForge Maven origin used by Gradle and verify the upstream checksums. Verify upstream checksums, no substitutions.",
       "files": [
         {
           "coordinate": "it.unimi.dsi:fastutil:8.3.1",
@@ -172,10 +172,12 @@
           "url": "https://maven.minecraftforge.net/net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.pom"
         },
         {
-          "coordinate": "net.covers1624:Quack:0.4.10.101"
+          "coordinate": "net.covers1624:Quack:0.4.10.101",
+          "url": "https://maven.neoforged.net/releases/net/covers1624/Quack/0.4.10.101/Quack-0.4.10.101.jar"
         },
         {
-          "coordinate": "net.covers1624:Quack:0.4.10.101@pom"
+          "coordinate": "net.covers1624:Quack:0.4.10.101@pom",
+          "url": "https://maven.neoforged.net/releases/net/covers1624/Quack/0.4.10.101/Quack-0.4.10.101.pom"
         }
       ]
     }
