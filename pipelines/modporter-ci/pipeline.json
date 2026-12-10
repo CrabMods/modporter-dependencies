@@ -5,7 +5,8 @@
   ],
   "maven_bundles": [
     "kotlin-1.9.22",
-    "requested-modporter-ci-shadow-8.1.1-plugin-016eca6dbc70cb82"
+    "requested-modporter-ci-shadow-8.1.1-plugin-016eca6dbc70cb82",
+    "requested-modporter-ci-shadow-8.1.1-runtime-4434673dc0a39d56"
   ],
   "archives": [
     "gradle-8.14.4-bin.zip"
