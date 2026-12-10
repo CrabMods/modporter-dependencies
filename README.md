@@ -74,6 +74,26 @@ For a missing Maven coordinate, run **Prepare dependencies** with its origin and
 
 Pass `inputs-directory: dependency-inputs` to the composite Action to reuse the downloaded artifact. With the Python CLI, use `--inputs-dir dependency-inputs --archive-cache dependency-inputs` with the project's Wrapper and Gradle home. Reproduce the exact Wrapper, settings plugins and build plugins on an empty cache when adding a coverage claim. Offline execution also requires the project's full build and game input graph.
 
+## Track missing dependencies
+
+Append a request with a unique `id` to [dependency-requests.json](dependency-requests.json). List every exact file the build needs. Use `coordinate` for a Maven file and `asset` for a standalone Release attachment. Add `sha256` when the expected digest is known and `release` when a specific tag is required.
+
+```json
+{
+  "id": "backport-missing-moddev-inputs",
+  "pipeline": "neoforge-26.1.2-to-forge-1.20.1",
+  "note": "createMinecraftArtifacts needs the configuration and sources",
+  "files": [
+    {"coordinate": "net.neoforged:neoforge:21.1.230:moddev-config@json"},
+    {"coordinate": "net.neoforged:neoforge:21.1.230:sources"}
+  ]
+}
+```
+
+With `pipeline`, Maven files must be available through a bundle or hosted Maven file pinned by that pipeline, and standalone archives must appear in its archive list. Omit `pipeline` to check all shared Releases for an exact file. Record POMs, Gradle module metadata, classifiers and transitive files as separate entries when the build requests them.
+
+[Check dependency requests](.github/workflows/check-dependency-requests.yml) runs after queue changes and dependency publishing workflows. You can also run it manually. It checks the public Release, downloads the matching asset and checks its SHA-256. For a Maven ZIP it also checks the exact file inside. It removes a request after every file in it passes. Remaining requests stay in the JSON and make the Action fail. The `dependency-requests-report` artifact records each file's status and download link when verified. Use the existing preparation and publishing workflows to fill an outstanding request.
+
 ## Verify a Release download
 
 Every dependency release includes `SHA256SUMS` for its published files and `PROVENANCE.json` for their upstream sources and checksums. Download the asset and these verification files from the same Release page. On a system with GNU coreutils, run `sha256sum --ignore-missing -c SHA256SUMS` in the download directory.

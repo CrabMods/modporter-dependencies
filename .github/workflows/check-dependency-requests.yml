@@ -1,0 +1,70 @@
+name: Check dependency requests
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - dependency-requests.json
+      - check_dependency_requests.py
+      - .github/workflows/check-dependency-requests.yml
+      - archives.json
+      - maven-bundles.json
+      - pipelines/**
+  release:
+    types: [published]
+  workflow_run:
+    workflows: [Mirror upstream dependencies, Release approved dependencies, Project dependency coverage]
+    types: [completed]
+
+concurrency:
+  group: dependency-request-queue
+  cancel-in-progress: false
+
+permissions: {}
+jobs:
+  check:
+    if: >-
+      (github.event_name == 'release' || github.ref_name == github.event.repository.default_branch) &&
+      (github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.head_branch == github.event.repository.default_branch &&
+      github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Verify requested files and keep unresolved requests
+        id: audit
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          python -B check_dependency_requests.py --apply --report "$RUNNER_TEMP/dependency-requests-report.json" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: steps.audit.outputs.changed != ''
+        with:
+          name: dependency-requests-report
+          path: ${{ runner.temp }}/dependency-requests-report.json
+          if-no-files-found: error
+      - name: Commit completed requests
+        if: steps.audit.outputs.changed == 'true'
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- dependency-requests.json
+          author=$(git log -1 --format='%an <%ae>' -- .github/workflows/check-dependency-requests.yml)
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit --author "$author" -m 'Clear verified dependency requests'
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+      - name: Fail if a request is still pending or the audit could not run
+        if: always() && steps.audit.outcome == 'failure'
+        run: exit 1
