@@ -3,7 +3,10 @@
   "wrappers": [
     "gradle/wrapper/gradle-wrapper.properties"
   ],
-  "maven_bundles": ["kotlin-1.9.22"],
+  "maven_bundles": [
+    "kotlin-1.9.22",
+    "requested-modporter-ci-shadow-8.1.1-plugin-016eca6dbc70cb82"
+  ],
   "archives": [
     "gradle-8.14.4-bin.zip"
   ]

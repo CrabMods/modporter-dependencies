@@ -247,5 +247,10 @@
     "release": "requested-modporter-tier1-2612-neoform-linux-natives-665840928705d4d3",
     "file": "requested-modporter-tier1-2612-neoform-linux-natives-665840928705d4d3-maven.zip",
     "sha256": "5042ea807c0dae1b0342c96f80e98de53b8e43fe7699814a4931ace8ce5fa6e6"
+  },
+  "requested-modporter-ci-shadow-8.1.1-plugin-016eca6dbc70cb82": {
+    "release": "requested-modporter-ci-shadow-8.1.1-plugin-016eca6dbc70cb82",
+    "file": "requested-modporter-ci-shadow-8.1.1-plugin-016eca6dbc70cb82-maven.zip",
+    "sha256": "a2cab1b2140829842dbebffbaa40c79ff56d058e9e7184f7de583aab80eb0e92"
   }
 }
