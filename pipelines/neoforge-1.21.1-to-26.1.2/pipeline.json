@@ -26,7 +26,8 @@
     "requested-modporter-tier1-2612-neoform-runtime-closure-next-9da3d1aed7ddcedf",
     "requested-modporter-tier1-2612-neoform-apache-asm-closure-182e28e2e5f16184",
     "requested-modporter-tier1-2612-art-plain-runtime-d3d9251f6c414fd7",
-    "requested-modporter-tier1-2612-neoform-compile-libraries-8ea80e3e97df6b29"
+    "requested-modporter-tier1-2612-neoform-compile-libraries-8ea80e3e97df6b29",
+    "requested-modporter-tier1-2612-declared-compile-parents-5c765f4a23c7fb94"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",
