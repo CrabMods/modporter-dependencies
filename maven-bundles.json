@@ -72,5 +72,10 @@
     "release": "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0",
     "file": "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0-maven.zip",
     "sha256": "9d36e85c182354d8a58e577da9e323b3ed151b26360f6c9d3fbdf8f383b16c2f"
+  },
+  "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13": {
+    "release": "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13",
+    "file": "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13-maven.zip",
+    "sha256": "fc632a0b4e3b1e7c8e2a601ced09688ab3b6bdb796db84347aa2e53aac7466cb"
   }
 }

@@ -26,49 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-installertools-transitive",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Real Gradle :compileJava advances beyond NeoForm data-tools and fails resolving these exact runtime transitive dependencies of InstallerTools 4.0.16 in :neoFormRuntimeDependenciesNeoForgeClasses. Its published runtime Gradle module requests default, unclassified binary artifacts for these three dependencies. NeoForged Maven indexes list all these files and checksum sidecars.",
-      "files": [
-        {
-          "coordinate": "net.neoforged.installertools:binarypatcher:4.0.16",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/binarypatcher/4.0.16/binarypatcher-4.0.16.jar"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:binarypatcher:4.0.16@pom",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/binarypatcher/4.0.16/binarypatcher-4.0.16.pom"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:binarypatcher:4.0.16@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/binarypatcher/4.0.16/binarypatcher-4.0.16.module"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:cli-utils:4.0.16",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/cli-utils/4.0.16/cli-utils-4.0.16.jar"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:cli-utils:4.0.16@pom",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/cli-utils/4.0.16/cli-utils-4.0.16.pom"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:cli-utils:4.0.16@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/cli-utils/4.0.16/cli-utils-4.0.16.module"
-        },
-        {
-          "coordinate": "net.neoforged:AutoRenamingTool:2.0.16",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.16/AutoRenamingTool-2.0.16.jar"
-        },
-        {
-          "coordinate": "net.neoforged:AutoRenamingTool:2.0.16@pom",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.16/AutoRenamingTool-2.0.16.pom"
-        },
-        {
-          "coordinate": "net.neoforged:AutoRenamingTool:2.0.16@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.16/AutoRenamingTool-2.0.16.module"
-        }
-      ]
     }
   ]
 }
