@@ -113,6 +113,21 @@
           "url": "https://repo.maven.apache.org/maven2/org/jetbrains/markdown-jvm/0.5.2/markdown-jvm-0.5.2.module"
         }
       ]
+    },
+    {
+      "id": "modporter-ci-kotlin-jdk7-companion-1.9.10",
+      "pipeline": "modporter-ci",
+      "note": "Verified original Kotlin stdlib-jdk8 1.9.10 directly declares the same-version jdk7 companion, absent in effective producer profile. Keep Gradle's separate 1.9.22 core selection. Verify official origin and runner publisher checksums.",
+      "files": [
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10.jar"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10.pom"
+        }
+      ]
     }
   ]
 }
