@@ -1,0 +1,165 @@
+{
+  "gradle": {
+    "kind": "gradle",
+    "versions_url": "https://services.gradle.org/versions/all"
+  },
+  "fabric-loader": {
+    "primary": {
+      "origin": "https://maven.fabricmc.net/",
+      "group": "net.fabricmc",
+      "module": "fabric-loader"
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/FabricMC/fabric-loader/master/LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  "fabric-api": {
+    "primary": {
+      "origin": "https://maven.fabricmc.net/",
+      "group": "net.fabricmc.fabric-api",
+      "module": "fabric-api"
+    },
+    "history_match": "game-suffix",
+    "recursive_group": "net.fabricmc.fabric-api",
+    "license": {
+      "url": "https://raw.githubusercontent.com/FabricMC/fabric-api/26.4/LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  "fabric-loom": {
+    "primary": {
+      "origin": "https://maven.fabricmc.net/",
+      "group": "net.fabricmc",
+      "module": "fabric-loom"
+    },
+    "markers": [
+      "fabric-loom",
+      "net.fabricmc.fabric-loom",
+      "net.fabricmc.fabric-loom-remap"
+    ],
+    "license": {
+      "url": "https://raw.githubusercontent.com/FabricMC/fabric-loom/dev/1.19/LICENSE",
+      "sha256": "a4c4e3a93dd8d73c067dbd99d5aaf9c3a19469d2a2526c04212d0cb7e2a6125a"
+    }
+  },
+  "fabric-yarn": {
+    "primary": {
+      "origin": "https://maven.fabricmc.net/",
+      "group": "net.fabricmc",
+      "module": "yarn"
+    },
+    "history_match": "mapping-build",
+    "classifiers": [
+      "v2",
+      "mergedv2"
+    ],
+    "license": {
+      "url": "https://raw.githubusercontent.com/FabricMC/yarn/1.21.11/LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  "fabric-intermediary": {
+    "primary": {
+      "origin": "https://maven.fabricmc.net/",
+      "group": "net.fabricmc",
+      "module": "intermediary"
+    },
+    "history_match": "game-version",
+    "classifiers": [
+      "v2"
+    ],
+    "license": {
+      "url": "https://raw.githubusercontent.com/FabricMC/intermediary/master/LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  "foojay": {
+    "primary": {
+      "origin": "https://plugins.gradle.org/m2/",
+      "group": "org.gradle.toolchains",
+      "module": "foojay-resolver"
+    },
+    "markers": [
+      "org.gradle.toolchains.foojay-resolver",
+      "org.gradle.toolchains.foojay-resolver-convention"
+    ],
+    "license": {
+      "url": "https://raw.githubusercontent.com/gradle/foojay-toolchains/main/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "forge-gradle": {
+    "primary": {
+      "origin": "https://maven.minecraftforge.net/",
+      "group": "net.minecraftforge.gradle",
+      "module": "ForgeGradle"
+    },
+    "markers": [
+      "net.minecraftforge.gradle"
+    ],
+    "requires_sources": true,
+    "license": {
+      "url": "https://raw.githubusercontent.com/MinecraftForge/ForgeGradle/FG_7.0/LICENSE.txt",
+      "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+    }
+  },
+  "moddev-gradle": {
+    "primary": {
+      "origin": "https://maven.neoforged.net/releases/",
+      "group": "net.neoforged",
+      "module": "moddev-gradle"
+    },
+    "markers": [
+      "net.neoforged.moddev",
+      "net.neoforged.moddev.legacyforge"
+    ],
+    "requires_sources": true,
+    "license": {
+      "url": "https://raw.githubusercontent.com/neoforged/ModDevGradle/main/LICENSE",
+      "sha256": "9b872a8a070b8ad329c4bd380fb1bf0000f564c75023ec8e1e6803f15364b9e9"
+    }
+  },
+  "kotlin-gradle-plugin": {
+    "primary": {
+      "origin": "https://repo.maven.apache.org/maven2/",
+      "group": "org.jetbrains.kotlin",
+      "module": "kotlin-gradle-plugin"
+    },
+    "markers": [
+      "org.jetbrains.kotlin.jvm",
+      "org.jetbrains.kotlin.plugin.serialization"
+    ],
+    "additional": [
+      {
+        "origin": "https://repo.maven.apache.org/maven2/",
+        "group": "org.jetbrains.kotlin",
+        "module": "kotlin-serialization"
+      }
+    ],
+    "license": {
+      "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v1.9.22/license/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  "forge-userdev": {
+    "primary": {
+      "origin": "https://maven.minecraftforge.net/",
+      "group": "net.minecraftforge",
+      "module": "forge"
+    },
+    "classifiers": [
+      "userdev",
+      "userdev3"
+    ],
+    "classifier_only": true,
+    "requires_sources": true,
+    "license": {
+      "url": "https://raw.githubusercontent.com/MinecraftForge/MinecraftForge/1.18.x/LICENSE.txt",
+      "sha256": "c70e51c25a307f6b9b664c30ceaa3fee8fe0c6427d258a19edd564e622f4bc8b"
+    },
+    "pinned": {
+      "forge-1.18.2-40.3.0-userdev.jar": "6bb791a22476810fd4d7e63dafa4ec0c41a916a62f35b727498bee68c33c3aec"
+    }
+  }
+}

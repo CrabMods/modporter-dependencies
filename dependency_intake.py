@@ -135,7 +135,10 @@ def validate_provenance(record):
 
 def verification_files(release, assets, directory):
     ledger = json.loads((ROOT / "release-provenance.json").read_text(encoding="utf-8"))
-    evidence = ledger.get(release, {})
+    return render_verification_files(release, assets, ledger.get(release, {}), directory)
+
+
+def render_verification_files(release, assets, evidence, directory):
     if set(evidence) != set(assets):
         raise ValueError(f"Provenance file set differs from approved assets in {release}")
     for name, record in evidence.items():

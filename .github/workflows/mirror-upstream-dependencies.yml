@@ -1,0 +1,84 @@
+name: Mirror upstream dependencies
+run-name: Mirror ${{ inputs.tool }} ${{ inputs.versions }}
+on:
+  workflow_dispatch:
+    inputs:
+      tool:
+        description: Upstream dependency family
+        required: true
+        type: choice
+        options:
+          - gradle
+          - fabric-loader
+          - fabric-api
+          - fabric-loom
+          - fabric-yarn
+          - fabric-intermediary
+          - foojay
+          - forge-gradle
+          - moddev-gradle
+          - kotlin-gradle-plugin
+          - forge-userdev
+      versions:
+        description: Exact comma-separated versions, or history
+        required: true
+        type: string
+      games:
+        description: Minecraft versions when discovering Fabric API and mappings history
+        default: 1.20.1,1.21.1,26.1.2
+        type: string
+permissions:
+  contents: read
+jobs:
+  plan:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - id: select
+        name: Select exact published versions
+        env:
+          TOOL: ${{ inputs.tool }}
+          VERSIONS: ${{ inputs.versions }}
+          GAMES: ${{ inputs.games }}
+        run: |
+          matrix=$(python -B mirror_upstream.py plan --tool "$TOOL" --versions "$VERSIONS" --games "$GAMES")
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    concurrency:
+      group: dependency-mirror-${{ matrix.release }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Download, verify, and publish upstream archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOOL: ${{ matrix.tool }}
+          VERSIONS: ${{ matrix.versions }}
+          RELEASE: ${{ matrix.release }}
+        run: |
+          python -B mirror_upstream.py publish --tool "$TOOL" --versions "$VERSIONS" --release "$RELEASE" \
+            --repository "$GITHUB_REPOSITORY" --source-ref "$GITHUB_SHA"
+          echo "- [$RELEASE](https://github.com/$GITHUB_REPOSITORY/releases/tag/$RELEASE)" >> "$GITHUB_STEP_SUMMARY"

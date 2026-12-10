@@ -79,3 +79,16 @@ Pass `inputs-directory: dependency-inputs` to the composite Action to reuse the 
 Every dependency release includes `SHA256SUMS` for its published files and `PROVENANCE.json` for their upstream sources and checksums. Download the asset and these verification files from the same Release page. On a system with GNU coreutils, run `sha256sum --ignore-missing -c SHA256SUMS` in the download directory.
 
 `upstream-published-checksum` records a digest published by the upstream and verified against the file. For upstream SHA-1, the manifest preserves the SHA-1 separately and gives the SHA-256 of the verified bytes for local checks. `matched-upstream-download` records the SHA-256 of the bytes downloaded from the upstream when a checksum sidecar was unavailable. For a Maven bundle assembled by CrabMods, the outer SHA-256 covers the ZIP and the component entries preserve the upstream checksums. The release workflow requires matching records in [release-provenance.json](release-provenance.json) before uploading.
+
+## Mirror original upstream versions
+
+Run **Mirror upstream dependencies** with a tool name and comma-separated versions. GitHub downloads from the fixed sources in [upstream-mirror-sources.json](upstream-mirror-sources.json), checks the original bytes, and publishes a Release with `SHA256SUMS` and `PROVENANCE.json`. The job downloads and packages files in temporary runner storage.
+
+```sh
+gh workflow run mirror-upstream-dependencies.yml -R CrabMods/modporter-dependencies \
+  -f tool=forge-userdev -f versions=1.18.2-40.3.0
+gh workflow run mirror-upstream-dependencies.yml -R CrabMods/modporter-dependencies \
+  -f tool=fabric-api -f versions=history -f games=1.20.1,1.21.1,26.1.2
+```
+
+The workflow summary lists the resulting Release tags. Exact version requests have predictable tags such as `upstream-forge-userdev-1.18.2-40.3.0`. History requests enumerate official published versions and group them into batches. Fabric API, Yarn and Intermediary history follow the provided Minecraft versions. The Maven ZIPs open into a `maven/` directory with original Maven paths, POMs and available published variants. Fabric API releases include the component versions declared by their POMs. A mirror release records dependency file availability. Build compatibility and runtime validation each require their own run.
