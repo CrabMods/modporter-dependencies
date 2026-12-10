@@ -1,16 +1,3 @@
 {
-  "requests": [
-    {
-      "id": "modporter-tier1-2612-art-plain-runtime",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Actual Linux :createMinecraftArtifacts with 22 verified bundles now selects the plain runtime JAR. It is distinct from the already verified all classifier. Exact runtimeElements module records 107707 bytes and the pinned SHA-256.",
-      "files": [
-        {
-          "coordinate": "net.neoforged:AutoRenamingTool:2.0.17",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.17/AutoRenamingTool-2.0.17.jar",
-          "sha256": "db39a2c95f8299d23bf3bc81b7c17fcd2693081b7d3fe68f2c7d11ab1ff3cdde"
-        }
-      ]
-    }
-  ]
+  "requests": []
 }
