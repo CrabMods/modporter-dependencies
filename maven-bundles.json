@@ -277,5 +277,10 @@
     "release": "requested-modporter-ci-ee4j-parent-1.0.6-bb978f124627bee2",
     "file": "requested-modporter-ci-ee4j-parent-1.0.6-bb978f124627bee2-maven.zip",
     "sha256": "3861fca9053ebb8db3c4dfb44240f1bf1af470aea4ecc3955e21e25199eac3a6"
+  },
+  "requested-modporter-ci-commons-io-junit-bom-5.7.2-8c19a0fa232d56d8": {
+    "release": "requested-modporter-ci-commons-io-junit-bom-5.7.2-8c19a0fa232d56d8",
+    "file": "requested-modporter-ci-commons-io-junit-bom-5.7.2-8c19a0fa232d56d8-maven.zip",
+    "sha256": "b35e9ee9d7615e9d02add9518435116b094813757c827cd63e2a79433b3606b0"
   }
 }
