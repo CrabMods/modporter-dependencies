@@ -14,7 +14,8 @@
     "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649",
     "requested-modporter-tier1-2612-compile-parents-ec0ad984f3fb12b4",
     "requested-modporter-tier1-2612-maven-parent43-a6f21ae38dbbe326",
-    "requested-modporter-tier1-2612-final-standard-pom-pair-1dce1c853cc3beab"
+    "requested-modporter-tier1-2612-final-standard-pom-pair-1dce1c853cc3beab",
+    "requested-modporter-tier1-2612-junit-bom-5-10-3-0763fbbcfa414e92"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",
