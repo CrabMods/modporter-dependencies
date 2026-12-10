@@ -1,3 +1,59 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-shadow-runtime-log4j-and-parents",
+      "pipeline": "modporter-ci",
+      "note": "Actual producer build 5f6290d reports the first three missing POM models. Exact logged Log4j 2.20.0 parent POM declares the nine remaining nonprofile imported BOMs, all absent from staged producer inputs. Reuse authentic packages through supported release inputs or verify original Central checksums. POM only.",
+      "files": [
+        {
+          "coordinate": "org.apache:apache:23@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/apache/23/apache-23.pom"
+        },
+        {
+          "coordinate": "org.apache:apache:27@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/apache/27/apache-27.pom"
+        },
+        {
+          "coordinate": "org.codehaus.plexus:plexus:10@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/10/plexus-10.pom"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-bom:2.20.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-bom/2.20.0/log4j-bom-2.20.0.pom"
+        },
+        {
+          "coordinate": "org.codehaus.groovy:groovy-bom:3.0.14@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/codehaus/groovy/groovy-bom/3.0.14/groovy-bom-3.0.14.pom"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson:jackson-bom:2.14.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-bom/2.14.1/jackson-bom-2.14.1.pom"
+        },
+        {
+          "coordinate": "jakarta.platform:jakarta.jakartaee-bom:9.0.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/jakarta/platform/jakarta.jakartaee-bom/9.0.0/jakarta.jakartaee-bom-9.0.0.pom"
+        },
+        {
+          "coordinate": "org.eclipse.jetty:jetty-bom:9.4.50.v20221201@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-bom/9.4.50.v20221201/jetty-bom-9.4.50.v20221201.pom"
+        },
+        {
+          "coordinate": "org.junit:junit-bom:5.9.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.9.1/junit-bom-5.9.1.pom"
+        },
+        {
+          "coordinate": "io.fabric8:kubernetes-client-bom:5.12.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/fabric8/kubernetes-client-bom/5.12.2/kubernetes-client-bom-5.12.2.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-bom:4.1.86.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-bom/4.1.86.Final/netty-bom-4.1.86.Final.pom"
+        },
+        {
+          "coordinate": "org.springframework:spring-framework-bom:5.3.24@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-framework-bom/5.3.24/spring-framework-bom-5.3.24.pom"
+        }
+      ]
+    }
+  ]
 }
