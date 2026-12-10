@@ -26,6 +26,21 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
+    },
+    {
+      "id": "modporter-tier1-2612-final-standard-pom-pair",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Observed real post-Maven Parent 43 :compileJava failure inside the exact target validation SDK. Apache Parent 33 and JUnit BOM 5.7.1 are the two actually absent public POMs. The third ordinary missing POM, Jackson BOM 2.16.0, is available locally. Mojang inputs are excluded.",
+      "files": [
+        {
+          "coordinate": "org.apache:apache:33@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/apache/33/apache-33.pom"
+        },
+        {
+          "coordinate": "org.junit:junit-bom:5.7.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.7.1/junit-bom-5.7.1.pom"
+        }
+      ]
     }
   ]
 }
