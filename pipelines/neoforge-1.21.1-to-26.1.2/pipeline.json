@@ -5,7 +5,8 @@
     "algocraft-1.21.1-build-inputs",
     "neoforge-moddev-2.0.140",
     "neoforge-21.1.230",
-    "requested-modporter-tier1-neoforge-2612-target-bootstrap-5ce0d302dea8971c"
+    "requested-modporter-tier1-neoforge-2612-target-bootstrap-5ce0d302dea8971c",
+    "requested-modporter-tier1-2612-nfrt31-jst-01fcede57d9fbd73"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",
