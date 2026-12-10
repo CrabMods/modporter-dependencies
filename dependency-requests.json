@@ -1,3 +1,31 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-log4j-2.20-imported-bom-parents",
+      "pipeline": "modporter-ci",
+      "note": "Exact published Jackson/Jakarta/Jetty/Netty BOM POM models imported by resolved Shadow→Log4j declare these five parent POMs, absent in the producer profile. Use verified original Central checksums. No extra jars.",
+      "files": [
+        {
+          "coordinate": "com.fasterxml.jackson:jackson-parent:2.14@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.14/jackson-parent-2.14.pom"
+        },
+        {
+          "coordinate": "com.fasterxml:oss-parent:48@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/48/oss-parent-48.pom"
+        },
+        {
+          "coordinate": "jakarta.platform:jakartaee-api-parent:9.0.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/jakarta/platform/jakartaee-api-parent/9.0.0/jakartaee-api-parent-9.0.0.pom"
+        },
+        {
+          "coordinate": "org.eclipse.jetty:jetty-project:9.4.50.v20221201@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/eclipse/jetty/jetty-project/9.4.50.v20221201/jetty-project-9.4.50.v20221201.pom"
+        },
+        {
+          "coordinate": "org.sonatype.oss:oss-parent:7@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom"
+        }
+      ]
+    }
+  ]
 }
