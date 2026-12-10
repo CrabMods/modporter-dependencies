@@ -17,6 +17,14 @@ ARCHIVES = json.loads((ROOT / "archives.json").read_text(encoding="utf-8"))
 PIPELINES = {
     manifest.parent.name: manifest for manifest in sorted((ROOT / "pipelines").glob("*/pipeline.json"))
 }
+CRABMODS_GRADLE_RELEASE = (
+    "https://github.com/CrabMods/modporter-dependencies/releases/download/gradle-distributions-v1/"
+)
+CRABMODS_GRADLE_ARCHIVES = {
+    "gradle-8.14.4-bin.zip",
+    "gradle-9.2.0-bin.zip",
+    "gradle-9.2.1-bin.zip",
+}
 GRADLE_SOURCES = (
     "https://downloads.gradle.org/distributions/",
     "https://services.gradle.org/distributions/",
@@ -78,6 +86,8 @@ def fetch(name, directory, additional_source=None, wrapper_url=None, wrapper_has
         sources = [urljoin(base, name) for base in GRADLE_SOURCES]
         if wrapper_url and urlsplit(wrapper_url).scheme == "https":
             sources.insert(0, wrapper_url)
+        if name in CRABMODS_GRADLE_ARCHIVES:
+            sources.insert(0, urljoin(CRABMODS_GRADLE_RELEASE, name))
     else:
         raise ValueError(f"No verified archive for {name}. Pin its official SHA-256 first.")
 

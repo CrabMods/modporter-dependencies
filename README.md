@@ -18,6 +18,8 @@ For a generated project or a source mod, use `--wrapper /path/to/gradle/wrapper/
 
 The setup keeps each wrapper's Gradle version and original URL. It checks the distribution ZIP against the pinned SHA-256, tries alternate sources on failure, and puts the verified ZIP in the location expected by that wrapper. A wrapper version outside the catalog needs a SHA-256 in the wrapper properties. `--archive-cache` lets agents reuse verified downloads while keeping separate Gradle homes. Set `MODPORTER_ARCHIVE_BASE` to an HTTPS archive endpoint reachable by your runner if its network requires one.
 
+[The CrabMods Gradle release](https://github.com/CrabMods/modporter-dependencies/releases/tag/gradle-distributions-v1) serves the original Gradle 8.14.4, 9.2.0, and 9.2.1 binary ZIPs. The bootstrap tries those assets before upstreams and verifies them against Gradle's published SHA-256. Each ZIP keeps Gradle's original license and notices.
+
 The Gradle init script chooses Maven Central and Plugin Portal routes using known Kotlin 1.9.22 metadata. Gradle then resolves the plugin marker, implementation, and transitive dependencies through those repositories. For runners with distinct network policies, use `--central official|google` or `--portal official|aliyun` to select a route explicitly. Loader and mod repositories remain declared by their respective builds.
 
 ## Prepare a Forge sample
