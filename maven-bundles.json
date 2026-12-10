@@ -197,5 +197,10 @@
     "release": "requested-modporter-tier1-2612-declared-compile-parents-5c765f4a23c7fb94",
     "file": "requested-modporter-tier1-2612-declared-compile-parents-5c765f4a23c7fb94-maven.zip",
     "sha256": "8a7a7131bd8e891c3ebd5564fcbe46201bd4e349e284f4b4a519a2b4dd28723b"
+  },
+  "requested-modporter-tier1-2612-neoform-compile-closure-next-5ab550ab8836f992": {
+    "release": "requested-modporter-tier1-2612-neoform-compile-closure-next-5ab550ab8836f992",
+    "file": "requested-modporter-tier1-2612-neoform-compile-closure-next-5ab550ab8836f992-maven.zip",
+    "sha256": "395c1b94b759481d150d1e470d774a6dbaf0b251e2a66995bca0150591681f88"
   }
 }
