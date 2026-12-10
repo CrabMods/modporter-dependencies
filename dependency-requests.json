@@ -1,3 +1,32 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-h1-neoform-1211-runner-only",
+      "pipeline": "forge-1.20.1-to-neoforge-1.21.1",
+      "note": "Extra-Golems ad8ea925, NeoForge 21.1.230: native Linux :createMinecraftArtifacts reports these seven official Mojang modules in neoFormRuntimeDependenciesCompileClasspath. H1 profile lacks runner_maven. Verify original publisher coordinates and stage only via official runner-local intake; no GitHub Release, dependency-input artifact, or cross-lane copy.",
+      "files": [
+        {
+          "coordinate": "com.mojang:logging:1.2.7"
+        },
+        {
+          "coordinate": "com.mojang:authlib:6.0.54"
+        },
+        {
+          "coordinate": "com.mojang:blocklist:1.0.10"
+        },
+        {
+          "coordinate": "com.mojang:brigadier:1.3.10"
+        },
+        {
+          "coordinate": "com.mojang:datafixerupper:8.0.16"
+        },
+        {
+          "coordinate": "com.mojang:patchy:2.2.10"
+        },
+        {
+          "coordinate": "com.mojang:text2speech:1.17.9"
+        }
+      ]
+    }
+  ]
 }
