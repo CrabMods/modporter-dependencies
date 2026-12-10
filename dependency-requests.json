@@ -26,17 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-neoforge126-sources",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Real target :compileJava now resolves the NeoForge classes/tool graph and fails the separate :neoFormRuntimeDependenciesNeoForgeSources configuration on the exact NeoForge source classifier. Official NeoForged Maven index provides the JAR plus its published checksum.",
-      "files": [
-        {
-          "coordinate": "net.neoforged:neoforge:26.1.2.126:sources",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.126/neoforge-26.1.2.126-sources.jar"
-        }
-      ]
     }
   ]
 }

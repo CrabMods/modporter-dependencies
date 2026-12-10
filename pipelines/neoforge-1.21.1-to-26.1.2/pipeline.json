@@ -9,7 +9,8 @@
     "requested-modporter-tier1-2612-nfrt31-jst-01fcede57d9fbd73",
     "requested-modporter-tier1-2612-neoform-production-06a9433f8ccda5a1",
     "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0",
-    "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13"
+    "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13",
+    "requested-modporter-tier1-2612-neoforge126-sources-5d40c8cb0bf206c7"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",

@@ -77,5 +77,10 @@
     "release": "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13",
     "file": "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13-maven.zip",
     "sha256": "fc632a0b4e3b1e7c8e2a601ced09688ab3b6bdb796db84347aa2e53aac7466cb"
+  },
+  "requested-modporter-tier1-2612-neoforge126-sources-5d40c8cb0bf206c7": {
+    "release": "requested-modporter-tier1-2612-neoforge126-sources-5d40c8cb0bf206c7",
+    "file": "requested-modporter-tier1-2612-neoforge126-sources-5d40c8cb0bf206c7-maven.zip",
+    "sha256": "9db925139456a38a65421b6533296a40d9e9d64e43a859893df361f92d99bbb1"
   }
 }
