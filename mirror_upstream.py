@@ -1,7 +1,7 @@
 """Mirror exact upstream releases inside the GitHub runner."""
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -104,7 +104,11 @@ def plan(tool, selection, games):
     versions = sorted({exact_version(v.strip()) for v in values if v.strip()}, key=version_key)
     if not versions:
         raise ValueError(f"No upstream releases matched {tool}")
-    group_size = (5 if tool == "gradle" else 24) if history else 1
+    if tool == "gradle" and history:
+        catalog = json.loads((ROOT / "dependency-release-plans.json").read_text(encoding="utf-8"))
+        mirrored = {asset for release in catalog.values() for asset in release}
+        versions = [v for v in versions if not {f"gradle-{v}-bin.zip", f"gradle-{v}-all.zip"} <= mirrored]
+    group_size = {"gradle": 5, "kotlin-gradle-plugin": 6}.get(tool, 24) if history else 1
     groups = [versions[i:i + group_size] for i in range(0, len(versions), group_size)]
     if len(groups) > 256:
         raise ValueError("Selection exceeds the GitHub Actions matrix size; narrow the version list")
@@ -245,15 +249,29 @@ def verified_maven_version(tool, version, folder):
 
 def write_maven_zip(output, directory, tool, versions):
     combined = {}
+    unavailable = {}
+    covered = []
     with ThreadPoolExecutor(max_workers=4) as pool:
-        futures = [pool.submit(verified_maven_version, tool, version, directory / f"version-{n}")
-                   for n, version in enumerate(versions)]
-        for n, future in enumerate(futures):
-            for path, provenance in future.result().items():
+        futures = {pool.submit(verified_maven_version, tool, version, directory / f"version-{n}"): (n, version)
+                   for n, version in enumerate(versions)}
+        for future in as_completed(futures):
+            n, version = futures[future]
+            try:
+                result = future.result()
+            except (OSError, ValueError) as error:
+                if len(versions) == 1:
+                    raise
+                unavailable[version] = str(error)
+                print(f"Unavailable {tool} {version}: {error}", flush=True)
+                continue
+            covered.append(version)
+            for path, provenance in result.items():
                 file = directory / f"version-{n}" / path
                 if path in combined and combined[path][1]["sha256"] != provenance["sha256"]:
                     raise ValueError(f"Conflicting bytes for Maven artifact {path}")
                 combined[path] = (file, provenance)
+    if not combined:
+        raise ValueError(f"No verified Maven files for {tool}: {unavailable}")
     license_spec = CATALOG[tool]["license"]
     license = directory / "LICENSE"
     license_proof = receive(license_spec["url"], license, license_spec["sha256"])
@@ -267,8 +285,11 @@ def write_maven_zip(output, directory, tool, versions):
                 shutil.copyfileobj(source, target, length=1024 * 1024)
         payload = {name: proof["sha256"] for name, (_, proof) in sorted(combined.items())}
         archive.writestr(ZipInfo("SHA256SUMS.json"), json.dumps(payload, sort_keys=True) + "\n")
+        archive.writestr(ZipInfo("VERSIONS.json"), json.dumps({"available": sorted(covered, key=version_key),
+                                                             "unavailable": unavailable}, sort_keys=True) + "\n")
     proof = {output.name: {"sha256": sha256(output), "evidence": "generated-maven-bundle",
-                           "components": {name: entry for name, (_, entry) in combined.items()}}}
+                           "components": {name: entry for name, (_, entry) in combined.items()},
+                           "available_versions": sorted(covered, key=version_key), "unavailable_versions": unavailable}}
     if tool == "forge-userdev":
         for name, (path, entry) in combined.items():
             if name.endswith(("-userdev.jar", "-userdev3.jar")):
@@ -317,8 +338,14 @@ def publish_mirror(tool, versions, release, repository, ref):
         expected = {name: record["sha256"] for name, record in proof.items()}
         checksums = render_verification_files(release, expected, proof, directory)
         paths = [str(directory / name) for name in proof] + [str(path) for path in checksums.values()]
-        notes = (f"Upstream {tool} releases: {', '.join(versions)}.\n\n"
+        notes = (f"Requested {tool} versions: {', '.join(versions)}.\n\n"
                  "Original files and upstream verification records. Maven ZIPs unpack into a local Maven repository.")
+        if tool != "gradle":
+            available = proof[f"{release}-maven.zip"]["available_versions"]
+            missing = proof[f"{release}-maven.zip"]["unavailable_versions"]
+            notes += f"\n\nVerified versions: **{len(available)}/{len(versions)}**."
+            if missing:
+                notes += " The unavailable versions and errors are recorded in PROVENANCE.json."
         github("release", "create", release, *paths, "--repo", repository, "--target", ref,
                "--title", f"{tool} {', '.join(versions) if len(versions) <= 4 else versions[0] + ' through ' + versions[-1]}",
                "--latest=false", "--notes", notes)
