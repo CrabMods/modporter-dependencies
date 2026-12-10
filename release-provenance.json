@@ -1,0 +1,3103 @@
+{
+  "fabric-loom-1.14.4": {
+    "fabric-loom-1.14.4-maven.zip": {
+      "components": {
+        "maven/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar.sha1",
+            "value": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar"
+        },
+        "maven/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "19889dbdf1b254b2601a5ee645b8147a974644882297684c798afe5d63d78dfe",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom.sha1",
+            "value": "8d93cdf4d84d7e1de736df607945c6df0730a10f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom"
+        },
+        "maven/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "4248e0882426c615182385d6086c3ef3262e769957189e29306280b85482b833",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom.sha1",
+            "value": "67ea6db077285dc50a9b0a627763764f0ef4a770"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom"
+        },
+        "maven/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar.sha1",
+            "value": "b3add478d4382b78ea20b1671390a858002feb6c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar"
+        },
+        "maven/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom.sha1",
+            "value": "ce159faf33c1e665e1f3a785a5d678a2b20151bc"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom"
+        },
+        "maven/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "357cd6cfb067c969226c442451502aee13800a24e950fdfde77bcdb4565a668d",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.jar.sha1",
+            "value": "d1a0c5032570e0f64be6b4d9c90cdeb103129029"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.jar"
+        },
+        "maven/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8d175561619289a527573cfbdcf872eb5c1216cf9ab692a0ef3dba6d793f63b4",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.pom.sha1",
+            "value": "f9aadf833282cfd743aa5d330f927489ca9c8734"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.3.2/error_prone_annotations-2.3.2.pom"
+        },
+        "maven/com/google/errorprone/error_prone_parent/2.3.2/error_prone_parent-2.3.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8d3b5b9fa211979e9c425e989825c07743d2eb4dc8c20ec61de0f5b3dc1a6333",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.3.2/error_prone_parent-2.3.2.pom.sha1",
+            "value": "ea30b94538922c99fb231a2c9859790831eb0fb0"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.3.2/error_prone_parent-2.3.2.pom"
+        },
+        "maven/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar.sha1",
+            "value": "1dcf1de382a0bf95a3d8b0849546c88bac1292c9"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar"
+        },
+        "maven/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "e96042ce78fecba0da2be964522947c87b40a291b5fd3cd672a434924103c4b9",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom.sha1",
+            "value": "e8160e78fdaaf7088621dc1649d9dd2dfcf8d0e8"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom"
+        },
+        "maven/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom.sha1",
+            "value": "a2c0df489614352b7e8e503e274bd1dee5c42a64"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom"
+        },
+        "maven/com/google/guava/guava-parent/28.0-jre/guava-parent-28.0-jre.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b13b2c4ad555b920754ea392ab7acbeda44e9455919d8c9b9ceed386a2309dbd",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/28.0-jre/guava-parent-28.0-jre.pom.sha1",
+            "value": "c5c2b392697adf238de07113c447df2926941faa"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/28.0-jre/guava-parent-28.0-jre.pom"
+        },
+        "maven/com/google/guava/guava/28.0-jre/guava-28.0-jre.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "73e4d6ae5f0e8f9d292a4db83a2479b5468f83d972ac1ff36d6d0b43943b4f91",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/28.0-jre/guava-28.0-jre.jar.sha1",
+            "value": "54fed371b4b8a8cce1e94a9abd9620982d3aa54b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/28.0-jre/guava-28.0-jre.jar"
+        },
+        "maven/com/google/guava/guava/28.0-jre/guava-28.0-jre.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "76881f0598fd750e9b1ca5d32dc5a2a1b57cf340d68c2cea6b1b62fcc788ba4a",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/28.0-jre/guava-28.0-jre.pom.sha1",
+            "value": "4859de3f25a722048aa0d34ef136ab0ecafd6703"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/28.0-jre/guava-28.0-jre.pom"
+        },
+        "maven/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar.sha1",
+            "value": "b421526c5f297295adef1c886e5246c39d4ac629"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+        },
+        "maven/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "18d4b1db26153d4e55079ce1f76bb1fe05cdb862ef9954a88cbcc4ff38b8679b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom.sha1",
+            "value": "1b77ba79f9b2b7dfd4e15ea7bb0d568d5eb9cb8d"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom"
+        },
+        "maven/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "21af30c92267bd6122c0e0b4d20cccb6641a37eaf956c6540ec471d584e64a7b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar.sha1",
+            "value": "ba035118bc8bac37d7eff77700720999acd9986d"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar"
+        },
+        "maven/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "5faca824ba115bee458730337dfdb2fcea46ba2fd774d4304edbf30fa6a3f055",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.pom.sha1",
+            "value": "47e0dd93285dcc6b33181713bc7e8aed66742964"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.pom"
+        },
+        "maven/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "5d4a85f07e7de3e075406d2e90b18c396283bc7f2d01773f2575e31e312c26b6",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.jar.sha256",
+            "value": "5d4a85f07e7de3e075406d2e90b18c396283bc7f2d01773f2575e31e312c26b6"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.jar"
+        },
+        "maven/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a5e85c0bdfcb422be33f6d11158a12eaf18a73b4c47916d127688daa0c0a4550",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.module.sha256",
+            "value": "a5e85c0bdfcb422be33f6d11158a12eaf18a73b4c47916d127688daa0c0a4550"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.module"
+        },
+        "maven/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d9cdd2a1e0bb1f4bf16913e1c5fcdd162cda929a2453390acb9dfaeab287904e",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.pom.sha256",
+            "value": "d9cdd2a1e0bb1f4bf16913e1c5fcdd162cda929a2453390acb9dfaeab287904e"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/class-tweaker/0.1.1/class-tweaker-0.1.1.pom"
+        },
+        "maven/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "590f8966d3136d92acbdcf6d1107dac789e5d6af219d766dfdc3b1c0fe3cee81",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.jar.sha256",
+            "value": "590f8966d3136d92acbdcf6d1107dac789e5d6af219d766dfdc3b1c0fe3cee81"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.jar"
+        },
+        "maven/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8370853dca591385d934a560aac0993f121286877893ada50553d3260b46a05d",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.pom.sha256",
+            "value": "8370853dca591385d934a560aac0993f121286877893ada50553d3260b46a05d"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.pom"
+        },
+        "maven/net/fabricmc/fabric-loom-remap/net.fabricmc.fabric-loom-remap.gradle.plugin/1.14.4/net.fabricmc.fabric-loom-remap.gradle.plugin-1.14.4.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ce766ae8b20e5c2a805ede7ade476496831cec230d5e73209d4db1089cb437c3",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-remap/net.fabricmc.fabric-loom-remap.gradle.plugin/1.14.4/net.fabricmc.fabric-loom-remap.gradle.plugin-1.14.4.pom.sha256",
+            "value": "ce766ae8b20e5c2a805ede7ade476496831cec230d5e73209d4db1089cb437c3"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-remap/net.fabricmc.fabric-loom-remap.gradle.plugin/1.14.4/net.fabricmc.fabric-loom-remap.gradle.plugin-1.14.4.pom"
+        },
+        "maven/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f1327e73143ad4add9fc781548f11edd33be2de6a6f63bf0437dd5c8267c2e50",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.jar.sha256",
+            "value": "f1327e73143ad4add9fc781548f11edd33be2de6a6f63bf0437dd5c8267c2e50"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.jar"
+        },
+        "maven/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fa5434c1208d7a71d2e621c6811b3db2ad960d67da1919a3ca2eafc106600aee",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.module.sha256",
+            "value": "fa5434c1208d7a71d2e621c6811b3db2ad960d67da1919a3ca2eafc106600aee"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.module"
+        },
+        "maven/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "5f2876bc506b6c9a02558e5d3fe82568152dacca21c64a8a669791cdf0eadb7c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.pom.sha256",
+            "value": "5f2876bc506b6c9a02558e5d3fe82568152dacca21c64a8a669791cdf0eadb7c"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.14.4/fabric-loom-1.14.4.pom"
+        },
+        "maven/net/fabricmc/fabric-loom/net.fabricmc.fabric-loom.gradle.plugin/1.14.4/net.fabricmc.fabric-loom.gradle.plugin-1.14.4.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "e5c6d57e80bc2056d207710c8af970d798119379c61175f09416e6280149b5b6",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/net.fabricmc.fabric-loom.gradle.plugin/1.14.4/net.fabricmc.fabric-loom.gradle.plugin-1.14.4.pom.sha256",
+            "value": "e5c6d57e80bc2056d207710c8af970d798119379c61175f09416e6280149b5b6"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/net.fabricmc.fabric-loom.gradle.plugin/1.14.4/net.fabricmc.fabric-loom.gradle.plugin-1.14.4.pom"
+        },
+        "maven/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9ea2b49f6149cf29917576af5024489b3927e2ec673aced27687a14f3aa99e7e",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.jar.sha256",
+            "value": "9ea2b49f6149cf29917576af5024489b3927e2ec673aced27687a14f3aa99e7e"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.jar"
+        },
+        "maven/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "515c5ce9eddd85e8a2b4540238e4acfa98cbeb75111261e5b4c8686923863c09",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.module.sha256",
+            "value": "515c5ce9eddd85e8a2b4540238e4acfa98cbeb75111261e5b4c8686923863c09"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.module"
+        },
+        "maven/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8e524a27d4ae5590d4ac196ada8780427266037a8e28cc6e58b2865b11f30102",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.pom.sha256",
+            "value": "8e524a27d4ae5590d4ac196ada8780427266037a8e28cc6e58b2865b11f30102"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.pom"
+        },
+        "maven/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "cf137c7f9049a8d4c0ada8e765180462bf1cda42172300821229ac2d46b6548c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.jar.sha256",
+            "value": "cf137c7f9049a8d4c0ada8e765180462bf1cda42172300821229ac2d46b6548c"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.jar"
+        },
+        "maven/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "0c385751afa23d2a85c00771e02c08f1b712252ad0271fba4475babb768ab628",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.pom.sha256",
+            "value": "0c385751afa23d2a85c00771e02c08f1b712252ad0271fba4475babb768ab628"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.pom"
+        },
+        "maven/net/fabricmc/mercury/0.4.3/mercury-0.4.3.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "25eac582a574329b75c9c224782de0ca2b3ce3c9e627d2242f7bc6fd0cb22086",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.3/mercury-0.4.3.jar.sha256",
+            "value": "25eac582a574329b75c9c224782de0ca2b3ce3c9e627d2242f7bc6fd0cb22086"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.3/mercury-0.4.3.jar"
+        },
+        "maven/net/fabricmc/mercury/0.4.3/mercury-0.4.3.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9a02922938fe76a241cb2c82befcf7e9808ece3a154e82d1d816b066a071eb69",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.3/mercury-0.4.3.pom.sha256",
+            "value": "9a02922938fe76a241cb2c82befcf7e9808ece3a154e82d1d816b066a071eb69"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.3/mercury-0.4.3.pom"
+        },
+        "maven/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "85ec7d9edb40f90f24b3383df31202dc1f6869a81baa823840b74ea76a7ee2e5",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.jar.sha256",
+            "value": "85ec7d9edb40f90f24b3383df31202dc1f6869a81baa823840b74ea76a7ee2e5"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.jar"
+        },
+        "maven/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "169b210ce5509728e9b70ae2feed566ef539b3702c8a5de2b8a93a4a92b73c1c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.module.sha256",
+            "value": "169b210ce5509728e9b70ae2feed566ef539b3702c8a5de2b8a93a4a92b73c1c"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.module"
+        },
+        "maven/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "1789c6162f5ecece34bb0bdbe0be1d56a9c1cd50de1cf5f2c83e4a22e33de25b",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.pom.sha256",
+            "value": "1789c6162f5ecece34bb0bdbe0be1d56a9c1cd50de1cf5f2c83e4a22e33de25b"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mercurymixin/0.2.2/mercurymixin-0.2.2.pom"
+        },
+        "maven/net/fabricmc/stitch/0.6.2/stitch-0.6.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "3209f1fefba59f3ded04935463f2aabd137f1bf409cb42dab9a5870dd058b1a1",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.jar.sha256",
+            "value": "3209f1fefba59f3ded04935463f2aabd137f1bf409cb42dab9a5870dd058b1a1"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.jar"
+        },
+        "maven/net/fabricmc/stitch/0.6.2/stitch-0.6.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d1e2e12275ef0d7d043f9693838f01fc4092ee1e115bebdbf4f39bdece4ecea0",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.module.sha256",
+            "value": "d1e2e12275ef0d7d043f9693838f01fc4092ee1e115bebdbf4f39bdece4ecea0"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.module"
+        },
+        "maven/net/fabricmc/stitch/0.6.2/stitch-0.6.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9bf1d19246682597941a1f43863a6fc39672abade099a153bb4e110f05ead430",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.pom.sha256",
+            "value": "9bf1d19246682597941a1f43863a6fc39672abade099a153bb4e110f05ead430"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.pom"
+        },
+        "maven/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ab91038c4b1bff9b0999eb6959e012cd0e0bf116401ebab37001ec325d877ba6",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.jar.sha256",
+            "value": "ab91038c4b1bff9b0999eb6959e012cd0e0bf116401ebab37001ec325d877ba6"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.jar"
+        },
+        "maven/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ecf3ce9b18344decb3cc2fbc2c4ff4fa421d825c9e5a1126e5a29e0424995003",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.module.sha256",
+            "value": "ecf3ce9b18344decb3cc2fbc2c4ff4fa421d825c9e5a1126e5a29e0424995003"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.module"
+        },
+        "maven/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "00b68692ccacb2931d523694f10f59bace01fd440875f089dcbfb54718124506",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.pom.sha256",
+            "value": "00b68692ccacb2931d523694f10f59bace01fd440875f089dcbfb54718124506"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.pom"
+        },
+        "maven/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9dcfd6e96e4112dd5bea673f2aedef692645ede59e5a27c117ec957f82e0426b",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.jar.sha256",
+            "value": "9dcfd6e96e4112dd5bea673f2aedef692645ede59e5a27c117ec957f82e0426b"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.jar"
+        },
+        "maven/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b855876c9d51520f943e79de452d5a2113a77890a9475383c4b02e9806988112",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.module.sha256",
+            "value": "b855876c9d51520f943e79de452d5a2113a77890a9475383c4b02e9806988112"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.module"
+        },
+        "maven/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "91f3bd0ae630b009023441016a4c6f709925d07fbe9ae29add344e5d24088460",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.pom.sha256",
+            "value": "91f3bd0ae630b009023441016a4c6f709925d07fbe9ae29add344e5d24088460"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.12.0/tiny-remapper-0.12.0.pom"
+        },
+        "maven/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "7fb61b82db3f400a7408957daf66341e62b144d758c5062aedc062f6eaf04d22",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.jar.sha256",
+            "value": "7fb61b82db3f400a7408957daf66341e62b144d758c5062aedc062f6eaf04d22"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.jar"
+        },
+        "maven/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "27675ce7e6dc3d71b36eb26aae2be5d56329c904309def192484b6bd338eea46",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.module.sha256",
+            "value": "27675ce7e6dc3d71b36eb26aae2be5d56329c904309def192484b6bd338eea46"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.module"
+        },
+        "maven/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "90d6d17cbcadf03e6e3377704b9e185d04b5180f98253053d87121f6c6a26945",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.pom.sha256",
+            "value": "90d6d17cbcadf03e6e3377704b9e185d04b5180f98253053d87121f6c6a26945"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick-format-utils/3.0.0-beta.13/unpick-format-utils-3.0.0-beta.13.pom"
+        },
+        "maven/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "5baf1cca1af85d256559e85a73a82c5d5ae31001d27add259d42860ef4aba182",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.jar.sha256",
+            "value": "5baf1cca1af85d256559e85a73a82c5d5ae31001d27add259d42860ef4aba182"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.jar"
+        },
+        "maven/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8057d144e6213dc1fed0b4c568afcf5e3f45256e9dcc0224aa89df81df9e5188",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.module.sha256",
+            "value": "8057d144e6213dc1fed0b4c568afcf5e3f45256e9dcc0224aa89df81df9e5188"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.module"
+        },
+        "maven/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "686c129e8b271f66ca17b5b669f87564762d04b0288a49aadf8c8b73d22f4d23",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.pom.sha256",
+            "value": "686c129e8b271f66ca17b5b669f87564762d04b0288a49aadf8c8b73d22f4d23"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/unpick/unpick/3.0.0-beta.13/unpick-3.0.0-beta.13.pom"
+        },
+        "maven/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "2a98a0deaa235ceea135ec65754dfab3813e658d5ea97d2888a5d751005bcd5e",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.jar.sha1",
+            "value": "5265fad46414922d093c124dc3a6d247c1314ec3"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.jar"
+        },
+        "maven/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f81c66568d956b5c489d9327353fddb7cec58e826c3769cae017d4f8adc00f60",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.pom.sha1",
+            "value": "3ec283e94839caefe7ba8c4e47ac4daa3d629ace"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.pom"
+        },
+        "maven/org/cadixdev/bombe/0.3.4/bombe-0.3.4.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fb6ae164dc3d7d9c0e9d9d593168dd7faea7b19332ecd83d154a2f7979558d1b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.jar.sha1",
+            "value": "5025aa95f382f9eeadc87eeb88dd2be0e08f17ec"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.jar"
+        },
+        "maven/org/cadixdev/bombe/0.3.4/bombe-0.3.4.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d31320cc1ddc633819ec586cab28b61af53bb99e6c90cce46bb73d5ec94251df",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.pom.sha1",
+            "value": "cb934a4877e21c029d87a5ece0fbc94bb6e9b9c7"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.pom"
+        },
+        "maven/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "223022f33fef6d5d88903b7c4fc8d7096ad6fd869acbc0fd241b0fcf8391d031",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.jar.sha256",
+            "value": "223022f33fef6d5d88903b7c4fc8d7096ad6fd869acbc0fd241b0fcf8391d031"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.jar"
+        },
+        "maven/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fb03759717a3acb9098849d918d660393944f9318bc327c90f07d745438d888c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.module.sha256",
+            "value": "fb03759717a3acb9098849d918d660393944f9318bc327c90f07d745438d888c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.module"
+        },
+        "maven/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "74ae49495411df4a62dc3d826d3633a14ea1e0cf1b48888da6c074afda8ec65e",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.pom.sha256",
+            "value": "74ae49495411df4a62dc3d826d3633a14ea1e0cf1b48888da6c074afda8ec65e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.pom"
+        },
+        "maven/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9103499008bcecd4e948da29b17864abb64304e15706444ae209d17ebe0575df",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.jar.sha1",
+            "value": "eb2e8ab75598548cc8acf9a1ca227e480e01881e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.jar"
+        },
+        "maven/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f23376b58ed795f2ff47426ac76b996d49e3918442e5d8713e3925f889a77799",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.pom.sha1",
+            "value": "c7e7cde72ffc19ab0f453b6fcc184638a8f3bb11"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.8.1/checker-qual-2.8.1.pom"
+        },
+        "maven/org/codehaus/mojo/animal-sniffer-annotations/1.17/animal-sniffer-annotations-1.17.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "92654f493ecfec52082e76354f0ebf87648dc3d5cec2e3c3cdb947c016747a53",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-annotations/1.17/animal-sniffer-annotations-1.17.jar.sha1",
+            "value": "f97ce6decaea32b36101e37979f8b647f00681fb"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-annotations/1.17/animal-sniffer-annotations-1.17.jar"
+        },
+        "maven/org/codehaus/mojo/animal-sniffer-annotations/1.17/animal-sniffer-annotations-1.17.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "e956ab5d2eb48fabae12300d0cd2d3294d4a2a41abc2068c23cb4d60ad76cbe5",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-annotations/1.17/animal-sniffer-annotations-1.17.pom.sha1",
+            "value": "80948bd07c5db60753d8d5a9164b8b2272e0842a"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-annotations/1.17/animal-sniffer-annotations-1.17.pom"
+        },
+        "maven/org/codehaus/mojo/animal-sniffer-parent/1.17/animal-sniffer-parent-1.17.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "18a03df16e2a184c582db7b125633c15fb7714027a84c1b532d72933dc08b81f",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-parent/1.17/animal-sniffer-parent-1.17.pom.sha1",
+            "value": "eea4b805793494ebb025e5a9926ea3cf1ee8b34d"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/animal-sniffer-parent/1.17/animal-sniffer-parent-1.17.pom"
+        },
+        "maven/org/codehaus/mojo/mojo-parent/40/mojo-parent-40.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fc648dcdc404f8bf66e0583914ecf980176618201227bea114fae85043cb755e",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/mojo-parent/40/mojo-parent-40.pom.sha1",
+            "value": "d2fa7c95447827e9bbcb8c60bd9484c51202732e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/codehaus/mojo/mojo-parent/40/mojo-parent-40.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-metadata-jvm/2.2.20/kotlin-metadata-jvm-2.2.20.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8524eac90f7e8e0f1366883f2c6c820c93bfa61df3d76857c8d3e803cf67315d",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-metadata-jvm/2.2.20/kotlin-metadata-jvm-2.2.20.jar.sha1",
+            "value": "1f04dd6a9950a57b90ab8fa536337ba76dee4f59"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-metadata-jvm/2.2.20/kotlin-metadata-jvm-2.2.20.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-metadata-jvm/2.2.20/kotlin-metadata-jvm-2.2.20.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "7b6a80b6a2d2676a0422f69683813231542551f61b320c68721cfb9e1f5909d0",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-metadata-jvm/2.2.20/kotlin-metadata-jvm-2.2.20.pom.sha1",
+            "value": "eefb18bb39e61294a861b96d3dadf6ff20022d85"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-metadata-jvm/2.2.20/kotlin-metadata-jvm-2.2.20.pom"
+        },
+        "maven/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "6a15d28e8bd29ba4fd5bca4baf9b50e8fba2d7b51fbf78cfa0c875a7214c678b",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar.sha256",
+            "value": "6a15d28e8bd29ba4fd5bca4baf9b50e8fba2d7b51fbf78cfa0c875a7214c678b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar"
+        },
+        "maven/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "909f24a710c728e0e5d643ec0b4834a63cb3d30022100d583d5dd6a26e35cda6",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.pom.sha256",
+            "value": "909f24a710c728e0e5d643ec0b4834a63cb3d30022100d583d5dd6a26e35cda6"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.pom"
+        },
+        "maven/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "db2f6f26150bbe7c126606b4a1151836bcc22a1e05a423b3585698bece995ff8",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar.sha256",
+            "value": "db2f6f26150bbe7c126606b4a1151836bcc22a1e05a423b3585698bece995ff8"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar"
+        },
+        "maven/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "18a5d3ef1377e7544b3ca3210f261396b987f6010ef591d3872adae63119ee43",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.pom.sha256",
+            "value": "18a5d3ef1377e7544b3ca3210f261396b987f6010ef591d3872adae63119ee43"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.pom"
+        },
+        "maven/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "42178f3775c9c63f9e5e1446747d29b4eca4d91bd6e75e5c43cfa372a47d38c6",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar.sha256",
+            "value": "42178f3775c9c63f9e5e1446747d29b4eca4d91bd6e75e5c43cfa372a47d38c6"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar"
+        },
+        "maven/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d01788ed8e6e8e24acaf6cb4a7bdcc2733416252faa00232959e3e2e9df1bf44",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.pom.sha256",
+            "value": "d01788ed8e6e8e24acaf6cb4a7bdcc2733416252faa00232959e3e2e9df1bf44"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.pom"
+        },
+        "maven/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "3842e13cfe324ee9ab7cdc4914be9943541ead397c17e26daf0b8a755bede717",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar.sha256",
+            "value": "3842e13cfe324ee9ab7cdc4914be9943541ead397c17e26daf0b8a755bede717"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar"
+        },
+        "maven/org/ow2/asm/asm-util/9.9/asm-util-9.9.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a98593fda1c53a9e70d7660f416720e308d24db8e1c456fa17e76ba78d272b6b",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.9/asm-util-9.9.pom.sha256",
+            "value": "a98593fda1c53a9e70d7660f416720e308d24db8e1c456fa17e76ba78d272b6b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.9/asm-util-9.9.pom"
+        },
+        "maven/org/ow2/asm/asm/9.9/asm-9.9.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "03d99a74ad1ee5c71334ef67437f4ef4fe3488caa7c96d8645abc73c8e2017d4",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9/asm-9.9.jar.sha256",
+            "value": "03d99a74ad1ee5c71334ef67437f4ef4fe3488caa7c96d8645abc73c8e2017d4"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9/asm-9.9.jar"
+        },
+        "maven/org/ow2/asm/asm/9.9/asm-9.9.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "cf861ef1e745d57154af79ae14df340ed5341e5dcd0157cefcd2eb7f1aa05c57",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9/asm-9.9.pom.sha256",
+            "value": "cf861ef1e745d57154af79ae14df340ed5341e5dcd0157cefcd2eb7f1aa05c57"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9/asm-9.9.pom"
+        },
+        "maven/org/ow2/ow2/1.5.1/ow2-1.5.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "321ddbb7ee6fe4f53dea6b4cd6db74154d6bfa42391c1f763b361b9f485acf05",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom.sha1",
+            "value": "bda66fa5f1b68fa7d2de3d569bdc8508b2af82d4"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom"
+        },
+        "maven/org/sonatype/oss/oss-parent/7/oss-parent-7.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b51f8867c92b6a722499557fc3a1fdea77bdf9ef574722fe90ce436a29559454",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom.sha1",
+            "value": "46b8a785b60a2767095b8611613b58577e96d4c9"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom"
+        },
+        "maven/org/sonatype/oss/oss-parent/9/oss-parent-9.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fb40265f982548212ff82e362e59732b2187ec6f0d80182885c14ef1f982827a",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom.sha1",
+            "value": "e5cdc4d23b86d79c436f16fed20853284e868f65"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom"
+        }
+      },
+      "evidence": "generated-maven-bundle",
+      "sha256": "9d6a6ab7799323263b384ca24752eb325b953d739ed53b7ca9e65ac0fd8e6502"
+    }
+  },
+  "fabric-loom-1.8.13": {
+    "fabric-loom-1.8.13-maven.zip": {
+      "components": {
+        "maven/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar.sha1",
+            "value": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar"
+        },
+        "maven/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "19889dbdf1b254b2601a5ee645b8147a974644882297684c798afe5d63d78dfe",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom.sha1",
+            "value": "8d93cdf4d84d7e1de736df607945c6df0730a10f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom"
+        },
+        "maven/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "4248e0882426c615182385d6086c3ef3262e769957189e29306280b85482b833",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom.sha1",
+            "value": "67ea6db077285dc50a9b0a627763764f0ef4a770"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom"
+        },
+        "maven/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar.sha1",
+            "value": "b3add478d4382b78ea20b1671390a858002feb6c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar"
+        },
+        "maven/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom.sha1",
+            "value": "ce159faf33c1e665e1f3a785a5d678a2b20151bc"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom"
+        },
+        "maven/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ec6f39f068b6ff9ac323c68e28b9299f8c0a80ca512dccb1d4a70f40ac3ec054",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar.sha1",
+            "value": "43a27853b6c7d54893e0b1997c2c778c347179eb"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.jar"
+        },
+        "maven/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d5abb17f231b63bf009358fa640281b744810cb9587e5994977834959c07dbd8",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.pom.sha1",
+            "value": "6f1bf20af685aa25bd3cdb28bdaff06d4f09667a"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.23.0/error_prone_annotations-2.23.0.pom"
+        },
+        "maven/com/google/errorprone/error_prone_parent/2.23.0/error_prone_parent-2.23.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f5470a4b3104fe309fbe94a80d16c3c54d20f748f4c5de4f68a428688f30cbd4",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.23.0/error_prone_parent-2.23.0.pom.sha1",
+            "value": "33b6b291ced282bf8a893828481cfe9d735e7b28"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.23.0/error_prone_parent-2.23.0.pom"
+        },
+        "maven/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar.sha1",
+            "value": "c4a06a64e650562f30b7bf9aaec1bfed43aca12b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar"
+        },
+        "maven/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "19ebc6f4bdb4edbb3d07b6ee994f846b54ef295582a9b5634719ffa9f31d03b2",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.pom.sha1",
+            "value": "2df7ebe307b885a222be352d3bffd5fcf0428ad4"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.pom"
+        },
+        "maven/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom.sha1",
+            "value": "a2c0df489614352b7e8e503e274bd1dee5c42a64"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom"
+        },
+        "maven/com/google/guava/guava-parent/33.0.0-jre/guava-parent-33.0.0-jre.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "040cc88c680b413d70ba9fc8371b36093021b10996aa3598621de767d418229a",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.0.0-jre/guava-parent-33.0.0-jre.pom.sha1",
+            "value": "409239d054cf40f8a6b16afd2ff57f87f5b56a75"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.0.0-jre/guava-parent-33.0.0-jre.pom"
+        },
+        "maven/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f4d85c3e4d411694337cb873abea09b242b664bb013320be6105327c45991537",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar.sha1",
+            "value": "161ba27964a62f241533807a46b8711b13c1d94b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.jar"
+        },
+        "maven/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "59a2dbd055d1baa762e78f1a5ba3ab973edd13fc27dcc1871105e2f797f682d3",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.module.sha1",
+            "value": "3a3d152130aea267ef0140ec03aca206fa850875"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.module"
+        },
+        "maven/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fd70b14c441986c22e6d22ced2576787756be4918b145a8abd223e3a80b6e32d",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.pom.sha1",
+            "value": "fe8e10972387557cdb729b11dd0e15349fecba14"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.0.0-jre/guava-33.0.0-jre.pom"
+        },
+        "maven/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar.sha1",
+            "value": "b421526c5f297295adef1c886e5246c39d4ac629"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+        },
+        "maven/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "18d4b1db26153d4e55079ce1f76bb1fe05cdb862ef9954a88cbcc4ff38b8679b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom.sha1",
+            "value": "1b77ba79f9b2b7dfd4e15ea7bb0d568d5eb9cb8d"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom"
+        },
+        "maven/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a58af12ee1b68cfd2ebb0c27caef164f084381a00ec81a48cc275fd7ea54e154",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar.sha1",
+            "value": "f11560da189ab563a5c8e351941415430e9304ea"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar"
+        },
+        "maven/commons-io/commons-io/2.15.1/commons-io-2.15.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "171a1af82b6759eb5740b3b8809aca80113deaf1153036f2f4445901dfd3f91d",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.15.1/commons-io-2.15.1.pom.sha1",
+            "value": "3ec366b41f9e6c0f3f2c413299a0186ad6d093c4"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.15.1/commons-io-2.15.1.pom"
+        },
+        "maven/fabric-loom/fabric-loom.gradle.plugin/1.8.13/fabric-loom.gradle.plugin-1.8.13.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "707ee29fe863ab235c876da394bb94adbb81880bb21fdbfd67685e81c306ff1a",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/fabric-loom/fabric-loom.gradle.plugin/1.8.13/fabric-loom.gradle.plugin-1.8.13.pom.sha256",
+            "value": "707ee29fe863ab235c876da394bb94adbb81880bb21fdbfd67685e81c306ff1a"
+          },
+          "upstream_url": "https://maven.fabricmc.net/fabric-loom/fabric-loom.gradle.plugin/1.8.13/fabric-loom.gradle.plugin-1.8.13.pom"
+        },
+        "maven/net/fabricmc/access-widener/2.1.0/access-widener-2.1.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8175b480d8b527618e65cd1826e42eee208b509f8b16b31230f0654268bb9422",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/access-widener/2.1.0/access-widener-2.1.0.jar.sha256",
+            "value": "8175b480d8b527618e65cd1826e42eee208b509f8b16b31230f0654268bb9422"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/access-widener/2.1.0/access-widener-2.1.0.jar"
+        },
+        "maven/net/fabricmc/access-widener/2.1.0/access-widener-2.1.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "e8fc06a9a956edda0eaddf9eb9a27474bd96ccdb44c99b979e7d324188e0a9cb",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/access-widener/2.1.0/access-widener-2.1.0.pom.sha256",
+            "value": "e8fc06a9a956edda0eaddf9eb9a27474bd96ccdb44c99b979e7d324188e0a9cb"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/access-widener/2.1.0/access-widener-2.1.0.pom"
+        },
+        "maven/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "590f8966d3136d92acbdcf6d1107dac789e5d6af219d766dfdc3b1c0fe3cee81",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.jar.sha256",
+            "value": "590f8966d3136d92acbdcf6d1107dac789e5d6af219d766dfdc3b1c0fe3cee81"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.jar"
+        },
+        "maven/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8370853dca591385d934a560aac0993f121286877893ada50553d3260b46a05d",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.pom.sha256",
+            "value": "8370853dca591385d934a560aac0993f121286877893ada50553d3260b46a05d"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom-native/0.2.0/fabric-loom-native-0.2.0.pom"
+        },
+        "maven/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "27a4fb8206ba9806b46663cc762ddbbbf43154cea9566f68f79673e220496771",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.jar.sha256",
+            "value": "27a4fb8206ba9806b46663cc762ddbbbf43154cea9566f68f79673e220496771"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.jar"
+        },
+        "maven/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ee4d553fd258564adc462deec166808a621eaf6eb89660912a01e8bf6c9fb293",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.module.sha256",
+            "value": "ee4d553fd258564adc462deec166808a621eaf6eb89660912a01e8bf6c9fb293"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.module"
+        },
+        "maven/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ec20715d972578d44c32a0403ecbb5193e66e2f9da4a49a9dfe706e8785304d0",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.pom.sha256",
+            "value": "ec20715d972578d44c32a0403ecbb5193e66e2f9da4a49a9dfe706e8785304d0"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/fabric-loom/1.8.13/fabric-loom-1.8.13.pom"
+        },
+        "maven/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9ea2b49f6149cf29917576af5024489b3927e2ec673aced27687a14f3aa99e7e",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.jar.sha256",
+            "value": "9ea2b49f6149cf29917576af5024489b3927e2ec673aced27687a14f3aa99e7e"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.jar"
+        },
+        "maven/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "515c5ce9eddd85e8a2b4540238e4acfa98cbeb75111261e5b4c8686923863c09",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.module.sha256",
+            "value": "515c5ce9eddd85e8a2b4540238e4acfa98cbeb75111261e5b4c8686923863c09"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.module"
+        },
+        "maven/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8e524a27d4ae5590d4ac196ada8780427266037a8e28cc6e58b2865b11f30102",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.pom.sha256",
+            "value": "8e524a27d4ae5590d4ac196ada8780427266037a8e28cc6e58b2865b11f30102"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/lorenz-tiny/4.0.2/lorenz-tiny-4.0.2.pom"
+        },
+        "maven/net/fabricmc/mapping-io/0.6.1/mapping-io-0.6.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "34dd7ea27487ef35d70003509c1b4887ff5f8bff720a3439812ae1be7525e53b",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.6.1/mapping-io-0.6.1.jar.sha256",
+            "value": "34dd7ea27487ef35d70003509c1b4887ff5f8bff720a3439812ae1be7525e53b"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.6.1/mapping-io-0.6.1.jar"
+        },
+        "maven/net/fabricmc/mapping-io/0.6.1/mapping-io-0.6.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "7bb8c20d6a9c947f06717cca56399d1da7adb726fd8cf3af27b895567724adab",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.6.1/mapping-io-0.6.1.pom.sha256",
+            "value": "7bb8c20d6a9c947f06717cca56399d1da7adb726fd8cf3af27b895567724adab"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.6.1/mapping-io-0.6.1.pom"
+        },
+        "maven/net/fabricmc/mercury/0.4.2/mercury-0.4.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "cef38b402ab4a2afd4d6a00d2f3366a66b4ea4121046a728a788d544b492ef6d",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.2/mercury-0.4.2.jar.sha256",
+            "value": "cef38b402ab4a2afd4d6a00d2f3366a66b4ea4121046a728a788d544b492ef6d"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.2/mercury-0.4.2.jar"
+        },
+        "maven/net/fabricmc/mercury/0.4.2/mercury-0.4.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "c916fdc160be8bdd3c2b3802c03eab8e6d418abecb0aa5804714e8fb35398b48",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.2/mercury-0.4.2.pom.sha256",
+            "value": "c916fdc160be8bdd3c2b3802c03eab8e6d418abecb0aa5804714e8fb35398b48"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.4.2/mercury-0.4.2.pom"
+        },
+        "maven/net/fabricmc/stitch/0.6.2/stitch-0.6.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "3209f1fefba59f3ded04935463f2aabd137f1bf409cb42dab9a5870dd058b1a1",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.jar.sha256",
+            "value": "3209f1fefba59f3ded04935463f2aabd137f1bf409cb42dab9a5870dd058b1a1"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.jar"
+        },
+        "maven/net/fabricmc/stitch/0.6.2/stitch-0.6.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d1e2e12275ef0d7d043f9693838f01fc4092ee1e115bebdbf4f39bdece4ecea0",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.module.sha256",
+            "value": "d1e2e12275ef0d7d043f9693838f01fc4092ee1e115bebdbf4f39bdece4ecea0"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.module"
+        },
+        "maven/net/fabricmc/stitch/0.6.2/stitch-0.6.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9bf1d19246682597941a1f43863a6fc39672abade099a153bb4e110f05ead430",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.pom.sha256",
+            "value": "9bf1d19246682597941a1f43863a6fc39672abade099a153bb4e110f05ead430"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/stitch/0.6.2/stitch-0.6.2.pom"
+        },
+        "maven/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ab91038c4b1bff9b0999eb6959e012cd0e0bf116401ebab37001ec325d877ba6",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.jar.sha256",
+            "value": "ab91038c4b1bff9b0999eb6959e012cd0e0bf116401ebab37001ec325d877ba6"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.jar"
+        },
+        "maven/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ecf3ce9b18344decb3cc2fbc2c4ff4fa421d825c9e5a1126e5a29e0424995003",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.module.sha256",
+            "value": "ecf3ce9b18344decb3cc2fbc2c4ff4fa421d825c9e5a1126e5a29e0424995003"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.module"
+        },
+        "maven/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "00b68692ccacb2931d523694f10f59bace01fd440875f089dcbfb54718124506",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.pom.sha256",
+            "value": "00b68692ccacb2931d523694f10f59bace01fd440875f089dcbfb54718124506"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-mappings-parser/0.3.0+build.17/tiny-mappings-parser-0.3.0+build.17.pom"
+        },
+        "maven/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d69adb35b71a68b6ec0ffc7869a79ab0a88e10d91b2ce2af518bdd2bc06e91ea",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.jar.sha256",
+            "value": "d69adb35b71a68b6ec0ffc7869a79ab0a88e10d91b2ce2af518bdd2bc06e91ea"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.jar"
+        },
+        "maven/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "cb5d756978c7a66ea95e253c16e8d4118f94a013c511f908a17ba7e9fe2c3e34",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.module.sha256",
+            "value": "cb5d756978c7a66ea95e253c16e8d4118f94a013c511f908a17ba7e9fe2c3e34"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.module"
+        },
+        "maven/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "e4be43a3fb61f03c78130de23d33fe0183532a5c8cf6e831e4479f8c31eb26f7",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.pom.sha256",
+            "value": "e4be43a3fb61f03c78130de23d33fe0183532a5c8cf6e831e4479f8c31eb26f7"
+          },
+          "upstream_url": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.10.4/tiny-remapper-0.10.4.pom"
+        },
+        "maven/org/apache/apache/31/apache-31.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "555d0c9eaa69c042aff924927b9381e8f8174136d355eead445224452e6291cc",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/apache/apache/31/apache-31.pom.sha1",
+            "value": "9009cbdad2b69835f2df9265794c8ab50cf4dce1"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/apache/apache/31/apache-31.pom"
+        },
+        "maven/org/apache/commons/commons-parent/65/commons-parent-65.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "6cf3495fc2e6ac913a2b7f2e03fb5908fb3f229fb06d3358dc45678d5af3e36e",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/65/commons-parent-65.pom.sha1",
+            "value": "a5e6a3fd684242815f2ffd77ed8b316d549ed01b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/65/commons-parent-65.pom"
+        },
+        "maven/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "2a98a0deaa235ceea135ec65754dfab3813e658d5ea97d2888a5d751005bcd5e",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.jar.sha1",
+            "value": "5265fad46414922d093c124dc3a6d247c1314ec3"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.jar"
+        },
+        "maven/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f81c66568d956b5c489d9327353fddb7cec58e826c3769cae017d4f8adc00f60",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.pom.sha1",
+            "value": "3ec283e94839caefe7ba8c4e47ac4daa3d629ace"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/at/0.1.0-rc1/at-0.1.0-rc1.pom"
+        },
+        "maven/org/cadixdev/bombe/0.3.4/bombe-0.3.4.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fb6ae164dc3d7d9c0e9d9d593168dd7faea7b19332ecd83d154a2f7979558d1b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.jar.sha1",
+            "value": "5025aa95f382f9eeadc87eeb88dd2be0e08f17ec"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.jar"
+        },
+        "maven/org/cadixdev/bombe/0.3.4/bombe-0.3.4.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d31320cc1ddc633819ec586cab28b61af53bb99e6c90cce46bb73d5ec94251df",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.pom.sha1",
+            "value": "cb934a4877e21c029d87a5ece0fbc94bb6e9b9c7"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/bombe/0.3.4/bombe-0.3.4.pom"
+        },
+        "maven/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "223022f33fef6d5d88903b7c4fc8d7096ad6fd869acbc0fd241b0fcf8391d031",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.jar.sha256",
+            "value": "223022f33fef6d5d88903b7c4fc8d7096ad6fd869acbc0fd241b0fcf8391d031"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.jar"
+        },
+        "maven/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fb03759717a3acb9098849d918d660393944f9318bc327c90f07d745438d888c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.module.sha256",
+            "value": "fb03759717a3acb9098849d918d660393944f9318bc327c90f07d745438d888c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.module"
+        },
+        "maven/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "74ae49495411df4a62dc3d826d3633a14ea1e0cf1b48888da6c074afda8ec65e",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.pom.sha256",
+            "value": "74ae49495411df4a62dc3d826d3633a14ea1e0cf1b48888da6c074afda8ec65e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/cadixdev/lorenz/0.5.7/lorenz-0.5.7.pom"
+        },
+        "maven/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "2f9f245bf68e4259d610894f2406dc1f6363dc639302bd566e8272e4f4541172",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar.sha256",
+            "value": "2f9f245bf68e4259d610894f2406dc1f6363dc639302bd566e8272e4f4541172"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.jar"
+        },
+        "maven/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b38672c17f455276b210ed3402ff92dce666770b1a8c610c7cc34ad54c532d20",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.module.sha256",
+            "value": "b38672c17f455276b210ed3402ff92dce666770b1a8c610c7cc34ad54c532d20"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.module"
+        },
+        "maven/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "5c73b0770540842cf06a01d264bbb89ae5e248669dc9da80e861e8233dd4675b",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.pom.sha256",
+            "value": "5c73b0770540842cf06a01d264bbb89ae5e248669dc9da80e861e8233dd4675b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.41.0/checker-qual-3.41.0.pom"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.9.0/kotlinx-metadata-jvm-0.9.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d42f4bac60b81c4fdcef1c666aed4181d00401e5e696e496f44935fe32fea58f",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.9.0/kotlinx-metadata-jvm-0.9.0.jar.sha1",
+            "value": "123e86fd82d3a49afd0a41df1288a40c969f11b2"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.9.0/kotlinx-metadata-jvm-0.9.0.jar"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.9.0/kotlinx-metadata-jvm-0.9.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b2d199f7ab34f0d89ee959428b38f09768897dab23667a3e3aef8381a1c27f03",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.9.0/kotlinx-metadata-jvm-0.9.0.pom.sha1",
+            "value": "5fd2b5539f08c5c9d77bb6941fae8bed9379684d"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.9.0/kotlinx-metadata-jvm-0.9.0.pom"
+        },
+        "maven/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "21b0afcfffe2ecb3770f5eb00ae7a19feaee94e771fa3918173850dae78067b7",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.module.sha256",
+            "value": "21b0afcfffe2ecb3770f5eb00ae7a19feaee94e771fa3918173850dae78067b7"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.module"
+        },
+        "maven/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "21c4b0286f4b20069577ff4b20978a85c100ac8a46b6f1c8672fbaab337bc3f2",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom.sha256",
+            "value": "21c4b0286f4b20069577ff4b20978a85c100ac8a46b6f1c8672fbaab337bc3f2"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom"
+        },
+        "maven/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "85b29371884ba31bb76edf22323c2c24e172c3267a67152eba3d1ccc2e041ef2",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.jar.sha256",
+            "value": "85b29371884ba31bb76edf22323c2c24e172c3267a67152eba3d1ccc2e041ef2"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.jar"
+        },
+        "maven/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "25c2379f2bfc2a1e64e62c39e2b93cfb0e489707852b08d6fc470b1c6a52b9ee",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.pom.sha256",
+            "value": "25c2379f2bfc2a1e64e62c39e2b93cfb0e489707852b08d6fc470b1c6a52b9ee"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.pom"
+        },
+        "maven/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9a579b54d292ad9be171d4313fd4739c635592c2b5ac3a459bbd1049cddec6a0",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.jar.sha256",
+            "value": "9a579b54d292ad9be171d4313fd4739c635592c2b5ac3a459bbd1049cddec6a0"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.jar"
+        },
+        "maven/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "0bf1d31da0c9f9d8edc2f27dbbfdbbf73f1a715b72cd2fa28f3f195994d74ad1",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.pom.sha256",
+            "value": "0bf1d31da0c9f9d8edc2f27dbbfdbbf73f1a715b72cd2fa28f3f195994d74ad1"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.pom"
+        },
+        "maven/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9929881f59eb6b840e86d54570c77b59ce721d104e6dfd7a40978991c2d3b41f",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar.sha256",
+            "value": "9929881f59eb6b840e86d54570c77b59ce721d104e6dfd7a40978991c2d3b41f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar"
+        },
+        "maven/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "13b905f65e7fd43ca7674f40cdaa37679ba4858c6c9d9fb8f17a7afd9baabc9e",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.pom.sha256",
+            "value": "13b905f65e7fd43ca7674f40cdaa37679ba4858c6c9d9fb8f17a7afd9baabc9e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.pom"
+        },
+        "maven/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f885be71b5c90556f5f1ad1c4f9276b29b96057c497d46666fe4ddbec3cb43c6",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.jar.sha256",
+            "value": "f885be71b5c90556f5f1ad1c4f9276b29b96057c497d46666fe4ddbec3cb43c6"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.jar"
+        },
+        "maven/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "7fb5e63362b2d52d77dca3b754aebad635751d3fc520191e9500ece9e2345b71",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.pom.sha256",
+            "value": "7fb5e63362b2d52d77dca3b754aebad635751d3fc520191e9500ece9e2345b71"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.pom"
+        },
+        "maven/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar.sha256",
+            "value": "8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar"
+        },
+        "maven/org/ow2/asm/asm/9.7.1/asm-9.7.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "7229b03b30a73ee91008072d9e4569a51d8547fae8c50f527841aef4c1b0baa8",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.pom.sha256",
+            "value": "7229b03b30a73ee91008072d9e4569a51d8547fae8c50f527841aef4c1b0baa8"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.pom"
+        },
+        "maven/org/ow2/ow2/1.5.1/ow2-1.5.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "321ddbb7ee6fe4f53dea6b4cd6db74154d6bfa42391c1f763b361b9f485acf05",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom.sha1",
+            "value": "bda66fa5f1b68fa7d2de3d569bdc8508b2af82d4"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom"
+        },
+        "maven/org/sonatype/oss/oss-parent/7/oss-parent-7.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b51f8867c92b6a722499557fc3a1fdea77bdf9ef574722fe90ce436a29559454",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom.sha1",
+            "value": "46b8a785b60a2767095b8611613b58577e96d4c9"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom"
+        },
+        "maven/org/sonatype/oss/oss-parent/9/oss-parent-9.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fb40265f982548212ff82e362e59732b2187ec6f0d80182885c14ef1f982827a",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom.sha1",
+            "value": "e5cdc4d23b86d79c436f16fed20853284e868f65"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom"
+        }
+      },
+      "evidence": "generated-maven-bundle",
+      "sha256": "9d25cc99824ecb6ecaa536d4446e006e9317b7aeecc9f9aa3dc39bc82b683f49"
+    }
+  },
+  "foojay-1.0.0": {
+    "foojay-1.0.0-maven.zip": {
+      "components": {
+        "maven/org/gradle/toolchains/foojay-resolver-convention/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin/1.0.0/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-1.0.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f133249a18754ae6a1d2701d00d849b1afba7b0683ddb5fc1b18a70071cec2fa",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver-convention/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin/1.0.0/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-1.0.0.pom.sha1",
+            "value": "91e01a9c41dbfd22a8cb9ee318e388554b2d72e1"
+          },
+          "upstream_url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver-convention/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin/1.0.0/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-1.0.0.pom"
+        },
+        "maven/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "78b86a47dfdf7697c9bd15da78983fd80da7247d6e02fc106bdf07e0388b60a8",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.jar.sha1",
+            "value": "72c0af50bc9156fb2a9429ed152abb4417bb6eaf"
+          },
+          "upstream_url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.jar"
+        },
+        "maven/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "6190cf0e42e664c11e1ac0a785699ab02b549cea34392c679f36d8a2c550fcb9",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.module.sha1",
+            "value": "a76fe92fbd5951488cacb66e8f8d31c11d30243c"
+          },
+          "upstream_url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.module"
+        },
+        "maven/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9bc48b49e422d9edabc396ac18d8b041dfc22212d7fae8e35667d285d481029a",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.pom.sha1",
+            "value": "57de20700b98ad32b5eae4095c5d93690ed850c1"
+          },
+          "upstream_url": "https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/1.0.0/foojay-resolver-1.0.0.pom"
+        }
+      },
+      "evidence": "generated-maven-bundle",
+      "sha256": "2db11507c2915045bd48871557e540f905bf9f0f364566391905202c0c2c8be0"
+    }
+  },
+  "gradle-8.10.2": {
+    "gradle-8.10.2-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "2ab88d6de2c23e6adae7363ae6e29cbdd2a709e992929b48b6530fd0c7133bd6",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.10.2-all.zip.sha256",
+        "value": "2ab88d6de2c23e6adae7363ae6e29cbdd2a709e992929b48b6530fd0c7133bd6"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.10.2-all.zip"
+    },
+    "gradle-8.10.2-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "31c55713e40233a8303827ceb42ca48a47267a0ad4bab9177123121e71524c26",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.10.2-bin.zip.sha256",
+        "value": "31c55713e40233a8303827ceb42ca48a47267a0ad4bab9177123121e71524c26"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.10.2-bin.zip"
+    }
+  },
+  "gradle-catalog-v2": {
+    "gradle-2.0-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "11c32ed95c0ed44e091154391d69008ac5ec25ad897bc881547e6942a03aeb13",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-2.0-all.zip.sha256",
+        "value": "11c32ed95c0ed44e091154391d69008ac5ec25ad897bc881547e6942a03aeb13"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-2.0-all.zip"
+    },
+    "gradle-2.0-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "a1eb880c8755333c4d33c4351b269bebe517002532d3142c0b6164c9e8c081c3",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-2.0-bin.zip.sha256",
+        "value": "a1eb880c8755333c4d33c4351b269bebe517002532d3142c0b6164c9e8c081c3"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-2.0-bin.zip"
+    },
+    "gradle-2.14.1-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "88a910cdf2e03ebbb5fe90f7ecf534fc9ac22e12112dc9a2fee810c598a76091",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-2.14.1-all.zip.sha256",
+        "value": "88a910cdf2e03ebbb5fe90f7ecf534fc9ac22e12112dc9a2fee810c598a76091"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-2.14.1-all.zip"
+    },
+    "gradle-2.14.1-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "cfc61eda71f2d12a572822644ce13d2919407595c2aec3e3566d2aab6f97ef39",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-2.14.1-bin.zip.sha256",
+        "value": "cfc61eda71f2d12a572822644ce13d2919407595c2aec3e3566d2aab6f97ef39"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-2.14.1-bin.zip"
+    },
+    "gradle-2.7-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "2ba0aaa11a3e96ec0af31d532d808e1f09cc6dcad0954e637902a1ab544b9e60",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-2.7-all.zip.sha256",
+        "value": "2ba0aaa11a3e96ec0af31d532d808e1f09cc6dcad0954e637902a1ab544b9e60"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-2.7-all.zip"
+    },
+    "gradle-2.7-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "cde43b90945b5304c43ee36e58aab4cc6fb3a3d5f9bd9449bb1709a68371cb06",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-2.7-bin.zip.sha256",
+        "value": "cde43b90945b5304c43ee36e58aab4cc6fb3a3d5f9bd9449bb1709a68371cb06"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-2.7-bin.zip"
+    },
+    "gradle-4.10.3-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "336b6898b491f6334502d8074a6b8c2d73ed83b92123106bd4bf837f04111043",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-4.10.3-all.zip.sha256",
+        "value": "336b6898b491f6334502d8074a6b8c2d73ed83b92123106bd4bf837f04111043"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-4.10.3-all.zip"
+    },
+    "gradle-4.10.3-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "8626cbf206b4e201ade7b87779090690447054bc93f052954c78480fa6ed186e",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-4.10.3-bin.zip.sha256",
+        "value": "8626cbf206b4e201ade7b87779090690447054bc93f052954c78480fa6ed186e"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-4.10.3-bin.zip"
+    },
+    "gradle-4.9-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "39e2d5803bbd5eaf6c8efe07067b0e5a00235e8c71318642b2ed262920b27721",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-4.9-all.zip.sha256",
+        "value": "39e2d5803bbd5eaf6c8efe07067b0e5a00235e8c71318642b2ed262920b27721"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-4.9-all.zip"
+    },
+    "gradle-4.9-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "e66e69dce8173dd2004b39ba93586a184628bc6c28461bc771d6835f7f9b0d28",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-4.9-bin.zip.sha256",
+        "value": "e66e69dce8173dd2004b39ba93586a184628bc6c28461bc771d6835f7f9b0d28"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-4.9-bin.zip"
+    },
+    "gradle-6.8.1-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "3db89524a3981819ff28c3f979236c1274a726e146ced0c8a2020417f9bc0782",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-6.8.1-all.zip.sha256",
+        "value": "3db89524a3981819ff28c3f979236c1274a726e146ced0c8a2020417f9bc0782"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-6.8.1-all.zip"
+    },
+    "gradle-6.8.1-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "fd591a34af7385730970399f473afabdb8b28d57fd97d6625c388d090039d6fd",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-6.8.1-bin.zip.sha256",
+        "value": "fd591a34af7385730970399f473afabdb8b28d57fd97d6625c388d090039d6fd"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-6.8.1-bin.zip"
+    },
+    "gradle-6.9.4-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "84b50e7b380e9dc9bbc81e30a8eb45371527010cf670199596c86875f774b8b0",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-6.9.4-all.zip.sha256",
+        "value": "84b50e7b380e9dc9bbc81e30a8eb45371527010cf670199596c86875f774b8b0"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-6.9.4-all.zip"
+    },
+    "gradle-6.9.4-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "3e240228538de9f18772a574e99a0ba959e83d6ef351014381acd9631781389a",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-6.9.4-bin.zip.sha256",
+        "value": "3e240228538de9f18772a574e99a0ba959e83d6ef351014381acd9631781389a"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-6.9.4-bin.zip"
+    },
+    "gradle-7.3.3-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "c9490e938b221daf0094982288e4038deed954a3f12fb54cbf270ddf4e37d879",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.3.3-all.zip.sha256",
+        "value": "c9490e938b221daf0094982288e4038deed954a3f12fb54cbf270ddf4e37d879"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.3.3-all.zip"
+    },
+    "gradle-7.3.3-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "b586e04868a22fd817c8971330fec37e298f3242eb85c374181b12d637f80302",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.3.3-bin.zip.sha256",
+        "value": "b586e04868a22fd817c8971330fec37e298f3242eb85c374181b12d637f80302"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.3.3-bin.zip"
+    },
+    "gradle-7.4.2-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "e6d864e3b5bc05cc62041842b306383fc1fefcec359e70cebb1d470a6094ca82",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.4.2-all.zip.sha256",
+        "value": "e6d864e3b5bc05cc62041842b306383fc1fefcec359e70cebb1d470a6094ca82"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.4.2-all.zip"
+    },
+    "gradle-7.4.2-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "29e49b10984e585d8118b7d0bc452f944e386458df27371b49b4ac1dec4b7fda",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.4.2-bin.zip.sha256",
+        "value": "29e49b10984e585d8118b7d0bc452f944e386458df27371b49b4ac1dec4b7fda"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.4.2-bin.zip"
+    },
+    "gradle-7.5.1-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "db9c8211ed63f61f60292c69e80d89196f9eb36665e369e7f00ac4cc841c2219",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.5.1-all.zip.sha256",
+        "value": "db9c8211ed63f61f60292c69e80d89196f9eb36665e369e7f00ac4cc841c2219"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.5.1-all.zip"
+    },
+    "gradle-7.5.1-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "f6b8596b10cce501591e92f229816aa4046424f3b24d771751b06779d58c8ec4",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.5.1-bin.zip.sha256",
+        "value": "f6b8596b10cce501591e92f229816aa4046424f3b24d771751b06779d58c8ec4"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.5.1-bin.zip"
+    },
+    "gradle-7.6.4-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "fe696c020f241a5f69c30f763c5a7f38eec54b490db19cd2b0962dda420d7d12",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.6.4-all.zip.sha256",
+        "value": "fe696c020f241a5f69c30f763c5a7f38eec54b490db19cd2b0962dda420d7d12"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.6.4-all.zip"
+    },
+    "gradle-7.6.4-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "bed1da33cca0f557ab13691c77f38bb67388119e4794d113e051039b80af9bb1",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-7.6.4-bin.zip.sha256",
+        "value": "bed1da33cca0f557ab13691c77f38bb67388119e4794d113e051039b80af9bb1"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-7.6.4-bin.zip"
+    },
+    "gradle-8.1.1-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "5625a0ae20fe000d9225d000b36909c7a0e0e8dda61c19b12da769add847c975",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.1.1-all.zip.sha256",
+        "value": "5625a0ae20fe000d9225d000b36909c7a0e0e8dda61c19b12da769add847c975"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.1.1-all.zip"
+    },
+    "gradle-8.1.1-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "e111cb9948407e26351227dabce49822fb88c37ee72f1d1582a69c68af2e702f",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.1.1-bin.zip.sha256",
+        "value": "e111cb9948407e26351227dabce49822fb88c37ee72f1d1582a69c68af2e702f"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.1.1-bin.zip"
+    },
+    "gradle-8.11.1-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "89d4e70e4e84e2d2dfbb63e4daa53e21b25017cc70c37e4eea31ee51fb15098a",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.11.1-all.zip.sha256",
+        "value": "89d4e70e4e84e2d2dfbb63e4daa53e21b25017cc70c37e4eea31ee51fb15098a"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.11.1-all.zip"
+    },
+    "gradle-8.11.1-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "f397b287023acdba1e9f6fc5ea72d22dd63669d59ed4a289a29b1a76eee151c6",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.11.1-bin.zip.sha256",
+        "value": "f397b287023acdba1e9f6fc5ea72d22dd63669d59ed4a289a29b1a76eee151c6"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.11.1-bin.zip"
+    },
+    "gradle-8.12-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "7ebdac923867a3cec0098302416d1e3c6c0c729fc4e2e05c10637a8af33a76c5",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.12-all.zip.sha256",
+        "value": "7ebdac923867a3cec0098302416d1e3c6c0c729fc4e2e05c10637a8af33a76c5"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.12-all.zip"
+    },
+    "gradle-8.12-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "7a00d51fb93147819aab76024feece20b6b84e420694101f276be952e08bef03",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.12-bin.zip.sha256",
+        "value": "7a00d51fb93147819aab76024feece20b6b84e420694101f276be952e08bef03"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.12-bin.zip"
+    },
+    "gradle-8.14.3-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "ed1a8d686605fd7c23bdf62c7fc7add1c5b23b2bbc3721e661934ef4a4911d7c",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.14.3-all.zip.sha256",
+        "value": "ed1a8d686605fd7c23bdf62c7fc7add1c5b23b2bbc3721e661934ef4a4911d7c"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.14.3-all.zip"
+    },
+    "gradle-8.14.3-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "bd71102213493060956ec229d946beee57158dbd89d0e62b91bca0fa2c5f3531",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.14.3-bin.zip.sha256",
+        "value": "bd71102213493060956ec229d946beee57158dbd89d0e62b91bca0fa2c5f3531"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.14.3-bin.zip"
+    },
+    "gradle-8.14.4-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "e571f9dc2cafeabaf6319756838042bb27c3c1aad307d41c1400cb12dec7b9e0",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.14.4-all.zip.sha256",
+        "value": "e571f9dc2cafeabaf6319756838042bb27c3c1aad307d41c1400cb12dec7b9e0"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.14.4-all.zip"
+    },
+    "gradle-8.4-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "f2b9ed0faf8472cbe469255ae6c86eddb77076c75191741b4a462f33128dd419",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.4-all.zip.sha256",
+        "value": "f2b9ed0faf8472cbe469255ae6c86eddb77076c75191741b4a462f33128dd419"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.4-all.zip"
+    },
+    "gradle-8.4-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "3e1af3ae886920c3ac87f7a91f816c0c7c436f276a6eefdb3da152100fef72ae",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.4-bin.zip.sha256",
+        "value": "3e1af3ae886920c3ac87f7a91f816c0c7c436f276a6eefdb3da152100fef72ae"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.4-bin.zip"
+    },
+    "gradle-8.8-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "f8b4f4772d302c8ff580bc40d0f56e715de69b163546944f787c87abf209c961",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.8-all.zip.sha256",
+        "value": "f8b4f4772d302c8ff580bc40d0f56e715de69b163546944f787c87abf209c961"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.8-all.zip"
+    },
+    "gradle-8.8-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "a4b4158601f8636cdeeab09bd76afb640030bb5b144aafe261a5e8af027dc612",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.8-bin.zip.sha256",
+        "value": "a4b4158601f8636cdeeab09bd76afb640030bb5b144aafe261a5e8af027dc612"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.8-bin.zip"
+    },
+    "gradle-8.9-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "258e722ec21e955201e31447b0aed14201765a3bfbae296a46cf60b70e66db70",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.9-all.zip.sha256",
+        "value": "258e722ec21e955201e31447b0aed14201765a3bfbae296a46cf60b70e66db70"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.9-all.zip"
+    },
+    "gradle-8.9-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "d725d707bfabd4dfdc958c624003b3c80accc03f7037b5122c4b1d0ef15cecab",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.9-bin.zip.sha256",
+        "value": "d725d707bfabd4dfdc958c624003b3c80accc03f7037b5122c4b1d0ef15cecab"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.9-bin.zip"
+    },
+    "gradle-9.2.0-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "16f2b95838c1ddcf7242b1c39e7bbbb43c842f1f1a1a0dc4959b6d4d68abcac3",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-9.2.0-all.zip.sha256",
+        "value": "16f2b95838c1ddcf7242b1c39e7bbbb43c842f1f1a1a0dc4959b6d4d68abcac3"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-9.2.0-all.zip"
+    },
+    "gradle-9.2.1-all.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "f86344275d1b194688dd330abf9f6f2344cd02872ffee035f2d1ea2fd60cf7f3",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-9.2.1-all.zip.sha256",
+        "value": "f86344275d1b194688dd330abf9f6f2344cd02872ffee035f2d1ea2fd60cf7f3"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-9.2.1-all.zip"
+    }
+  },
+  "gradle-distributions-v1": {
+    "gradle-8.14.4-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "f1771298a70f6db5a29daf62378c4e18a17fc33c9ba6b14362e0cdf40610380d",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-8.14.4-bin.zip.sha256",
+        "value": "f1771298a70f6db5a29daf62378c4e18a17fc33c9ba6b14362e0cdf40610380d"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-8.14.4-bin.zip"
+    },
+    "gradle-9.2.0-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "df67a32e86e3276d011735facb1535f64d0d88df84fa87521e90becc2d735444",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-9.2.0-bin.zip.sha256",
+        "value": "df67a32e86e3276d011735facb1535f64d0d88df84fa87521e90becc2d735444"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-9.2.0-bin.zip"
+    },
+    "gradle-9.2.1-bin.zip": {
+      "evidence": "upstream-published-checksum",
+      "sha256": "72f44c9f8ebcb1af43838f45ee5c4aa9c5444898b3468ab3f4af7b6076c5bc3f",
+      "upstream_checksum": {
+        "algorithm": "sha256",
+        "url": "https://downloads.gradle.org/distributions/gradle-9.2.1-bin.zip.sha256",
+        "value": "72f44c9f8ebcb1af43838f45ee5c4aa9c5444898b3468ab3f4af7b6076c5bc3f"
+      },
+      "upstream_url": "https://downloads.gradle.org/distributions/gradle-9.2.1-bin.zip"
+    }
+  },
+  "kotlin-1.9.22": {
+    "kotlin-1.9.22-maven.zip": {
+      "components": {
+        "maven/org/jetbrains/annotations/13.0/annotations-13.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar.sha1",
+            "value": "919f0dfe192fb4e063e7dacadee7f8bb9a2672a9"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar"
+        },
+        "maven/org/jetbrains/annotations/13.0/annotations-13.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "965aeb2bedff369819bdde1bf7a0b3b89b8247dd69c88b86375d76163bb8c397",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.pom.sha1",
+            "value": "fa7d3d07cc80547e2d15bf4839d3267c637c642f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.pom"
+        },
+        "maven/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "c5fd725bffab51846bf3c77db1383c60aaaebfe1b7fe2f00d23fe1b7df0a439d",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.jar.sha1",
+            "value": "3afb14d5f9ceb459d724e907a21145e8ff394f02"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.jar"
+        },
+        "maven/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "87721cbaa65a3c97d8b1ba9d207840f164c9fe38759fc9ea10ffe26565f8d3e9",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.pom.sha1",
+            "value": "c1f38f72d4dfc6efd773b0448a7aae08f8d5025f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.pom"
+        },
+        "maven/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/1.9.22/org.jetbrains.kotlin.jvm.gradle.plugin-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "09cb02587fbe5fbe0719ae022265f6ba0befe643de6e7698d6fd81c02440049f",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/1.9.22/org.jetbrains.kotlin.jvm.gradle.plugin-1.9.22.pom.sha1",
+            "value": "662f52676852975f733fd75ceccc8264e218381c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/jvm/org.jetbrains.kotlin.jvm.gradle.plugin/1.9.22/org.jetbrains.kotlin.jvm.gradle.plugin-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-android-extensions/1.9.22/kotlin-android-extensions-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "1e5e881642a99ddb8f6d13e6995a08c192bc384187396663d8447c081d87e24f",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-android-extensions/1.9.22/kotlin-android-extensions-1.9.22.jar.sha1",
+            "value": "06a2bb8c1f0fb8d9c74462e5766cbbbd6b64f3a4"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-android-extensions/1.9.22/kotlin-android-extensions-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-android-extensions/1.9.22/kotlin-android-extensions-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "944b7cfb33e0a6fb684559048f028cb96326c932a245d5cb02143bcd2c031159",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-android-extensions/1.9.22/kotlin-android-extensions-1.9.22.pom.sha1",
+            "value": "5bcb15fc1ea9ee20a00ea0978d6ad38f4a6a1922"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-android-extensions/1.9.22/kotlin-android-extensions-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-build-tools-api/1.9.22/kotlin-build-tools-api-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "dd49cb7e28f4f3382f5250cfb05c864fd5f0a96d3265bb293c77b30adcc93ff6",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-build-tools-api/1.9.22/kotlin-build-tools-api-1.9.22.jar.sha1",
+            "value": "04b586cac70f83d04bb79b3b5a125e0b6159e2f0"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-build-tools-api/1.9.22/kotlin-build-tools-api-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-build-tools-api/1.9.22/kotlin-build-tools-api-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "0c564bbb87dc5ecdf6434d396eea1bf3ce976abf0881808dd166fa49b04649fb",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-build-tools-api/1.9.22/kotlin-build-tools-api-1.9.22.pom.sha1",
+            "value": "c35cb6be2fac3c26e640fc3315a9ab342cd54c4a"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-build-tools-api/1.9.22/kotlin-build-tools-api-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.9.22/kotlin-compiler-embeddable-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "2bfeadee59ab1988c336dbd6e65d991f766ae1dd8683f2a6ded5faa0279f0ca0",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.9.22/kotlin-compiler-embeddable-1.9.22.jar.sha1",
+            "value": "9cd4dc7773cf2a99ecd961a88fbbc9a2da3fb5e1"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.9.22/kotlin-compiler-embeddable-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.9.22/kotlin-compiler-embeddable-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b3da34bb6f4296acf3a0f443466f0506c6c99da5cd9624d6e0b745b2228784eb",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.9.22/kotlin-compiler-embeddable-1.9.22.pom.sha1",
+            "value": "c598084b7a9bc5a69db203570a00171965884cb4"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/1.9.22/kotlin-compiler-embeddable-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-compiler-runner/1.9.22/kotlin-compiler-runner-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "73ec75bb99ebffa8b24a24a3b853f3f66096bc46a9351af0dac93debb69c15eb",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-runner/1.9.22/kotlin-compiler-runner-1.9.22.jar.sha1",
+            "value": "4a1d38f2422d2db9365947c89b09e868911450fb"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-runner/1.9.22/kotlin-compiler-runner-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-compiler-runner/1.9.22/kotlin-compiler-runner-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a4ee8a67c1d6f253838c0027280bcb8050ac0dcdccad974896138a69a017eb01",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-runner/1.9.22/kotlin-compiler-runner-1.9.22.pom.sha1",
+            "value": "2996e5426156228683d4a5a88da7a0da23fed622"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-runner/1.9.22/kotlin-compiler-runner-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-daemon-client/1.9.22/kotlin-daemon-client-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "5d73e1815b1167e4afe208f00b2a75c080bc5a810786caadb8e14787593a93b9",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-client/1.9.22/kotlin-daemon-client-1.9.22.jar.sha1",
+            "value": "fde46b1db1db37d8270a1c6a0c585ace99e4660e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-client/1.9.22/kotlin-daemon-client-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-daemon-client/1.9.22/kotlin-daemon-client-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "62c44a659da55db6fb125e2929b98d504a30e1f4af814e08e4921426aa524f8a",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-client/1.9.22/kotlin-daemon-client-1.9.22.pom.sha1",
+            "value": "25799afd807d0b2c85afee57ff1f0f0b2836299c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-client/1.9.22/kotlin-daemon-client-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.9.22/kotlin-daemon-embeddable-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "92a57813171447d534461fa13fe37dc8cd3b7f86d83e9b1f7bb1b0be30541f8b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.9.22/kotlin-daemon-embeddable-1.9.22.jar.sha1",
+            "value": "20e2c5df715f3240c765cfc222530e2796542021"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.9.22/kotlin-daemon-embeddable-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.9.22/kotlin-daemon-embeddable-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f6ea3dcf6bfb3a0d0698447c48a6bcf08d8eaacf83fc95fe9d4181a5e5e3c2b1",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.9.22/kotlin-daemon-embeddable-1.9.22.pom.sha1",
+            "value": "0bab9f6dad9b87b385b4e785094fdcda6818c6fb"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/1.9.22/kotlin-daemon-embeddable-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/1.9.22/kotlin-gradle-plugin-annotations-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "967683cb98d9910145607fbf5b456295b43f0aaf93b1bba7bf6992e731cb24ec",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/1.9.22/kotlin-gradle-plugin-annotations-1.9.22.jar.sha1",
+            "value": "056d4a967086a1a2f2d15bb0511e19b886b5e9fe"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/1.9.22/kotlin-gradle-plugin-annotations-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/1.9.22/kotlin-gradle-plugin-annotations-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "63ba68afe078ff70f708f9e979c693c45bfe89041f79641b0b81f6b4a126eebb",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/1.9.22/kotlin-gradle-plugin-annotations-1.9.22.pom.sha1",
+            "value": "e6dde8746a4e86ed9ff5a3848c4e69713152242e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-annotations/1.9.22/kotlin-gradle-plugin-annotations-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22-gradle82.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ecff67546065c60e095fb93b3f88b9b92ed1edc37e3febbc6f9ed35422fa412b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22-gradle82.jar.sha1",
+            "value": "17569b3e0ae3972df57b9b792857dc4c4de7d96e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22-gradle82.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ecff67546065c60e095fb93b3f88b9b92ed1edc37e3febbc6f9ed35422fa412b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.jar.sha1",
+            "value": "17569b3e0ae3972df57b9b792857dc4c4de7d96e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "1f4489c5304f9a512a5687ffcc0aaf0930afc9d72051d3a905fac0700362fb7b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.module.sha1",
+            "value": "5326b23a9a2361f856e75f77572919a7ff6515f6"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "64015ec1a1aeb550aa1828c242e2283830c50f68364e40831fe1588fdc0411f5",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.pom.sha1",
+            "value": "9ee1c526f55dc48a51e2697f1cb997ff3d6f2102"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/1.9.22/kotlin-gradle-plugin-api-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/1.9.22/kotlin-gradle-plugin-idea-proto-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f5d82ee61966a2d98adfae19f24d6173022c15404896cdf236340035ee68c0f5",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/1.9.22/kotlin-gradle-plugin-idea-proto-1.9.22.jar.sha1",
+            "value": "0f3dfa2a32c488fb0d040b377aefe544f10d4c1f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/1.9.22/kotlin-gradle-plugin-idea-proto-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/1.9.22/kotlin-gradle-plugin-idea-proto-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "86e32ca82927da880a1cf343a40ecc2098075e6fd72273b34d50dfa544f3463b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/1.9.22/kotlin-gradle-plugin-idea-proto-1.9.22.pom.sha1",
+            "value": "852d1e20823561303baa21388eb82c9d16d3e264"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea-proto/1.9.22/kotlin-gradle-plugin-idea-proto-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8d1af87632d95148f122a9fa0ae2903c19ee6fab7d01e017f76e0d2c9a022c20",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.jar.sha1",
+            "value": "83cf5d4acdbf6c1e7b32ca96cb79b96e4cce032e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "cfe2c26e330f68032c003fa524c031e5a60fce8d899fff2e42314128beb4402b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.module.sha1",
+            "value": "6b48f1cf5593953a1100293f27a759102ab9712b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "dc14a3287543ba7e5046cd4e09502d27884ca987ec8706f5fb189de7896e3acc",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.pom.sha1",
+            "value": "6fb4ca97ac7ff14446640bd7a3a256438ee8d38e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-idea/1.9.22/kotlin-gradle-plugin-idea-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "5108fad5be149825ece3a00103c3c21cf1afe954bb64b870789572939d7538cb",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.jar.sha1",
+            "value": "8ad595eac567746ccd6f029c0b1796ae08efe5bb"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "2ff3013df2ba7a9b5e8b004e8481750c8d0fa953ad007a196d85d263671dbeae",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.module.sha1",
+            "value": "3f76cff2ffb3b1a53c79b5cf4f681ce2994a7667"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "81f5269479a5d97ee8792a484c832be3de438208126719615001cac88e42f6a8",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.pom.sha1",
+            "value": "62575c1aaed786db1ac31376c1ba64c89d13eba3"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-model/1.9.22/kotlin-gradle-plugin-model-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22-gradle82.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d4e718dd5f30c6ba932d93ccfc5b3015e9dd3e44143a052b877028f1fae542dc",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22-gradle82.jar.sha1",
+            "value": "f598600f8b407cda9d4dcd9a4d901e83af68b90f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22-gradle82.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a4f46ac0cabd8d5cdb689d2d37d19d58584f708bf9f64ffe4e980a2ff7534bb5",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22.module.sha1",
+            "value": "53cb4772ad7df6ac904257c78016901e2401e21c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "037ef9d2d4aea40f4929d82513583e493c0e05156e0da8b1d7f523bab8686f27",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22.pom.sha1",
+            "value": "453e6402bb5ce0ad2d23158760005699635b5db1"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin/1.9.22/kotlin-gradle-plugin-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/1.9.22/kotlin-gradle-plugins-bom-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "423e34d61d220b1a0ddc1814086a8ceab4dad9e77902b0ce8cb4721bbf3dc6ed",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/1.9.22/kotlin-gradle-plugins-bom-1.9.22.module.sha1",
+            "value": "ef46c22a4914ca6cd312ef99cafa39ce95ebe5e3"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/1.9.22/kotlin-gradle-plugins-bom-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/1.9.22/kotlin-gradle-plugins-bom-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "75adbf5c78ce247c22baf3628d0b3ff1cf7ed7d37d601eba7304d77ab75bdd9f",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/1.9.22/kotlin-gradle-plugins-bom-1.9.22.pom.sha1",
+            "value": "0dda1d741fe9d4a1c5b4b3771e1958441c026027"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/1.9.22/kotlin-gradle-plugins-bom-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-klib-commonizer-api/1.9.22/kotlin-klib-commonizer-api-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8c2f65429c182e2e4a2e09cb910e62b96db6eed285594b8f81af823b7e5944e2",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/1.9.22/kotlin-klib-commonizer-api-1.9.22.jar.sha1",
+            "value": "ecccaac16d10e24b3cf569aced956fc75907ca07"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/1.9.22/kotlin-klib-commonizer-api-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-klib-commonizer-api/1.9.22/kotlin-klib-commonizer-api-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "10cac970d300a3489c33f0b304156ff032d95959be5aaac3b880282ad58622fe",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/1.9.22/kotlin-klib-commonizer-api-1.9.22.pom.sha1",
+            "value": "e45b059ba00bfd4c9c1d59c68d9f05a4226f3e03"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-klib-commonizer-api/1.9.22/kotlin-klib-commonizer-api-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-native-utils/1.9.22/kotlin-native-utils-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "786c127dd5535db2c39ae597cd0b0cad9e914b83e236f1db0251235cc9c652ac",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-native-utils/1.9.22/kotlin-native-utils-1.9.22.jar.sha1",
+            "value": "f8a640710af9828d08706f528f559b6775d8dbae"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-native-utils/1.9.22/kotlin-native-utils-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-native-utils/1.9.22/kotlin-native-utils-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "11c514c05eea3ae9e8e16ab49796f111df43c7348231e35faf4c428cc4f743ea",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-native-utils/1.9.22/kotlin-native-utils-1.9.22.pom.sha1",
+            "value": "2062e0de57c3029a650bbfeb521f46fc34784ce5"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-native-utils/1.9.22/kotlin-native-utils-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-project-model/1.9.22/kotlin-project-model-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "cc11d5c0b1909c5b0a08fd25ef0e754ffd2bf56caef665fb785122235e542a18",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-project-model/1.9.22/kotlin-project-model-1.9.22.jar.sha1",
+            "value": "08b00ec83de75c7ba587891f63ae2719b720aca5"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-project-model/1.9.22/kotlin-project-model-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-project-model/1.9.22/kotlin-project-model-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "eb9f4a16781bfc00ccec8030fbe5ee228e6f2b2771c50c267b3218feb0065b40",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-project-model/1.9.22/kotlin-project-model-1.9.22.pom.sha1",
+            "value": "7ea39bd3b97ec31da927cc9dbe305a76e3262b29"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-project-model/1.9.22/kotlin-project-model-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "3277ac102ae17aad10a55abec75ff5696c8d109790396434b496e75087854203",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar.sha1",
+            "value": "1cbe9c92c12a94eea200d23c2bbaedaf3daf5132"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "57905524274a00ae028aaccc27283f6bc5925a934a046c1cc5d06c8ee4d6d5a9",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.pom.sha1",
+            "value": "535560dfd5b3dba98f57b12f3e921c7a83d0aafe"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-script-runtime/1.9.22/kotlin-script-runtime-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b80670579f7f92d473d8d5834f0b124f7755c4598fe94b244183b02834834574",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/1.9.22/kotlin-script-runtime-1.9.22.jar.sha1",
+            "value": "f8139a46fc677ec9badc49ae954392f4f5e7e7c7"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/1.9.22/kotlin-script-runtime-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-script-runtime/1.9.22/kotlin-script-runtime-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "feb6b49ecf69106d4c1285e71f9a1bda7a127cef68302e3e9fdc8298a4e34795",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/1.9.22/kotlin-script-runtime-1.9.22.pom.sha1",
+            "value": "b6e47fb65babf8bb7646677061d0352be9cf32a0"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/1.9.22/kotlin-script-runtime-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-common/1.9.22/kotlin-scripting-common-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "fa500cbf034943ef8126f3d3dc65af09ff99dfffe44c5099b4fc2ed5bf2f5dc7",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/1.9.22/kotlin-scripting-common-1.9.22.jar.sha1",
+            "value": "afe984c6e35d6ac356dbdeb79926474ea68ca7d1"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/1.9.22/kotlin-scripting-common-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-common/1.9.22/kotlin-scripting-common-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "44e51123b0c27e6fd933fc266b4d0daf0f0684a62aed9fe6842e8da33f2a2b3f",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/1.9.22/kotlin-scripting-common-1.9.22.pom.sha1",
+            "value": "88e7c1a2339211eafad7b5fe18fd5c10357ce3ce"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/1.9.22/kotlin-scripting-common-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.9.22/kotlin-scripting-compiler-embeddable-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "223fec84830234499cd4c7a23ea1c92eba127c41b35d9bb1d4b61d24155aeb35",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.9.22/kotlin-scripting-compiler-embeddable-1.9.22.jar.sha1",
+            "value": "68ad2e5ddce3f436a154aab01459a52fee2f0d3b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.9.22/kotlin-scripting-compiler-embeddable-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.9.22/kotlin-scripting-compiler-embeddable-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "c1608f3fbcb2a9f7523ead33599c2eadce4c812161a9e066b9f4b005af7b431c",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.9.22/kotlin-scripting-compiler-embeddable-1.9.22.pom.sha1",
+            "value": "4c44d7fc6423b16d2e3fd9c00d81d454e1f630dc"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/1.9.22/kotlin-scripting-compiler-embeddable-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.9.22/kotlin-scripting-compiler-impl-embeddable-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "38991816a287ff76241f1a77e7f1116481d4e93a3db63259a657dde20e6d0f65",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.9.22/kotlin-scripting-compiler-impl-embeddable-1.9.22.jar.sha1",
+            "value": "6dbdc3dd777e0dd1f6a49ee66a199be3af088df8"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.9.22/kotlin-scripting-compiler-impl-embeddable-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.9.22/kotlin-scripting-compiler-impl-embeddable-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "82671c33a957b2e2a820d66a692c2fce63e3bf047f1cb25e6fb0391c5ddcf2e7",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.9.22/kotlin-scripting-compiler-impl-embeddable-1.9.22.pom.sha1",
+            "value": "d424e5c18983bb6027798ba068ce8d8d15b72074"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/1.9.22/kotlin-scripting-compiler-impl-embeddable-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-jvm/1.9.22/kotlin-scripting-jvm-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8d127d76fcfa0517c36c1ea0e228ece03d5a4682642a01f6479a6bbdc7312a29",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/1.9.22/kotlin-scripting-jvm-1.9.22.jar.sha1",
+            "value": "79c7960eb58c43865829cb2f420cf8806f59f8b1"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/1.9.22/kotlin-scripting-jvm-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-scripting-jvm/1.9.22/kotlin-scripting-jvm-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "701252ea1ba8ff87fc33476a61e3d5c6d9d2dda41baa98994dd6980ee13fbc6d",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/1.9.22/kotlin-scripting-jvm-1.9.22.pom.sha1",
+            "value": "3b3caa9cd58e1f6385d52611c95c0ed83a4daf2f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/1.9.22/kotlin-scripting-jvm-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/1.9.22/kotlin-serialization-compiler-plugin-embeddable-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "38547d000b1661b14b924671cfb17ab5200beb834e3a3da4277ee09062e9a500",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/1.9.22/kotlin-serialization-compiler-plugin-embeddable-1.9.22.jar.sha1",
+            "value": "42ec4c04d70432e25e0e546c93db4de7df94cf96"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/1.9.22/kotlin-serialization-compiler-plugin-embeddable-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/1.9.22/kotlin-serialization-compiler-plugin-embeddable-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8bc2e17a24cb6d0e023332e48caab97b73fe332b927555a11a302c6f5c5c3c64",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/1.9.22/kotlin-serialization-compiler-plugin-embeddable-1.9.22.pom.sha1",
+            "value": "0d9002085d5b98235fc36d3d0c0e7a5f93743951"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization-compiler-plugin-embeddable/1.9.22/kotlin-serialization-compiler-plugin-embeddable-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22-gradle82.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "01cae01043dd4f7b0b02db566d93c75688b096c340909f68d0e49572abc5e954",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22-gradle82.jar.sha1",
+            "value": "974994cbe64298b7dce5553d8bdd14abf18b9ef5"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22-gradle82.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "b3772e519160fe2b36b7d1ba324190614dbb94b159ce6064f4cd73f918615a22",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22.module.sha1",
+            "value": "5df141c2f84677240ec538df8555c8dbed004792"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "0fdc94b0f131d82b77469004074af47ffca7b467d57889fbeb6a1549683eacbd",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22.pom.sha1",
+            "value": "1103b8a1e6cbf977d2b79ceeb1fbe6be3a558e7a"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-serialization/1.9.22/kotlin-serialization-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.22/kotlin-stdlib-common-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f93c9e9abf8d52d8e8fd8e851aa802ecec55132161c4aeee7d3cd924bf794246",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.22/kotlin-stdlib-common-1.9.22.module.sha1",
+            "value": "ca923df03d37dbf956768397e8440bfd11431355"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.22/kotlin-stdlib-common-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.22/kotlin-stdlib-common-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d74936d6887564aeb710e84298b54207f53e9bcf23a52ad2bfa22c2086775767",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.22/kotlin-stdlib-common-1.9.22.pom.sha1",
+            "value": "6e65c712501870f7b7d122ee0563bf3e8728d0bf"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-common/1.9.22/kotlin-stdlib-common-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "6abe146c27864138b874ccccfe5f534e3eb923c99a1b7b5d45494ee5694f3e0a",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.jar.sha1",
+            "value": "d6c44cd08d8f3f9bece8101216dbe6553365c6e3"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f482314b5079c1455f6fb0d4257a745d101c6124ce961522ba86f9dc90901e47",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.module.sha1",
+            "value": "f2f3c4f5a132ab35b6c45bb7ba3ba1556fe226e6"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.module"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "cce2f15285ec8078a37746b57308a054042dd5cc25420c43f73b7857c2468f03",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.pom.sha1",
+            "value": "08b57899b44d8973fe6b5bac305a1cbe947b9027"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.22/kotlin-stdlib-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-tooling-core/1.9.22/kotlin-tooling-core-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8938eb97e36320daa3e6fb2a60fd2a05b232ff4a557173c5019f045b8832d9f4",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-tooling-core/1.9.22/kotlin-tooling-core-1.9.22.jar.sha1",
+            "value": "bdc01105250e7ecc8bbcf49a21805685cd557dda"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-tooling-core/1.9.22/kotlin-tooling-core-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-tooling-core/1.9.22/kotlin-tooling-core-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "14fc7f35c635e5fcd1bea537ab4fa44312e843252d5333519e36b125ea089b21",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-tooling-core/1.9.22/kotlin-tooling-core-1.9.22.pom.sha1",
+            "value": "9a778bb57776e5c5ab437e7a49e0f9bd1bcb7983"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-tooling-core/1.9.22/kotlin-tooling-core-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-util-io/1.9.22/kotlin-util-io-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "f6d7a58491a378b083ad1bead488a485e11d160b31e76c18c1ad520f1d28f46b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-io/1.9.22/kotlin-util-io-1.9.22.jar.sha1",
+            "value": "6810a00fa9f4616c07c5b0b82bef47aa57f22cb0"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-io/1.9.22/kotlin-util-io-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-util-io/1.9.22/kotlin-util-io-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "64fd6a20d6ec04013bb6d75627f6580bb73641d948909d5c1664e2e773106dee",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-io/1.9.22/kotlin-util-io-1.9.22.pom.sha1",
+            "value": "23397e40f353a7ed85922a6bd18e21d81bdf452b"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-io/1.9.22/kotlin-util-io-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-util-klib/1.9.22/kotlin-util-klib-1.9.22.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a679ee2f510f3ab92691818de5eb5b0902e86d88c97674e7db44dc4f2252c5f9",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-klib/1.9.22/kotlin-util-klib-1.9.22.jar.sha1",
+            "value": "e79ef1ef604c865c06b2c6dafec27cf8382de839"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-klib/1.9.22/kotlin-util-klib-1.9.22.jar"
+        },
+        "maven/org/jetbrains/kotlin/kotlin-util-klib/1.9.22/kotlin-util-klib-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "0dea7dfff0a2b74088ac997043cbc240835d2bff59b39fcc8b0cac6ea3eb3697",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-klib/1.9.22/kotlin-util-klib-1.9.22.pom.sha1",
+            "value": "f0db1c5f8138bdaf26ca0bae71d332ea854bd5e7"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-util-klib/1.9.22/kotlin-util-klib-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlin/plugin/serialization/org.jetbrains.kotlin.plugin.serialization.gradle.plugin/1.9.22/org.jetbrains.kotlin.plugin.serialization.gradle.plugin-1.9.22.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "4d701269e7585868da396999df24f4d2b2375e0a1e87e60af32346cb7439de9b",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/plugin/serialization/org.jetbrains.kotlin.plugin.serialization.gradle.plugin/1.9.22/org.jetbrains.kotlin.plugin.serialization.gradle.plugin-1.9.22.pom.sha1",
+            "value": "6b5a4529f21a7636142cd1e27ee9acbe6126421a"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/plugin/serialization/org.jetbrains.kotlin.plugin.serialization.gradle.plugin/1.9.22/org.jetbrains.kotlin.plugin.serialization.gradle.plugin-1.9.22.pom"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "78d6cc7135f84d692ff3752fcfd1fa1bbe0940d7df70652e4f1eaeec0c78afbb",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.jar.sha256",
+            "value": "78d6cc7135f84d692ff3752fcfd1fa1bbe0940d7df70652e4f1eaeec0c78afbb"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.jar"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "c885dd0281076c5843826de317e3cbcdc3d8859dbeef53ae1cfacd1b9c60f96e",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.module.sha256",
+            "value": "c885dd0281076c5843826de317e3cbcdc3d8859dbeef53ae1cfacd1b9c60f96e"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.module"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "53622e03778df8440fc012201a35bb4bdfe40164efec612bbefcdeecb2ffc2ab",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.pom.sha256",
+            "value": "53622e03778df8440fc012201a35bb4bdfe40164efec612bbefcdeecb2ffc2ab"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.5.0/kotlinx-coroutines-core-jvm-1.5.0.pom"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-bom/1.6.2/kotlinx-serialization-bom-1.6.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "7b0e1d75ee8621499cf95430ca12fdaa32f4a7f920d5c301bfe95fa187f27337",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-bom/1.6.2/kotlinx-serialization-bom-1.6.2.pom.sha256",
+            "value": "7b0e1d75ee8621499cf95430ca12fdaa32f4a7f920d5c301bfe95fa187f27337"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-bom/1.6.2/kotlinx-serialization-bom-1.6.2.pom"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8e6fc04e1a2efd2acbbc5503a1dc9d988166f99e4f1f51ef6b91c3a52077bdb1",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.jar.sha256",
+            "value": "8e6fc04e1a2efd2acbbc5503a1dc9d988166f99e4f1f51ef6b91c3a52077bdb1"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.jar"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "a114a34f64a302736432a58e08e63ca9e8695b2e82b7270efa5b66e01a66e032",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.module.sha256",
+            "value": "a114a34f64a302736432a58e08e63ca9e8695b2e82b7270efa5b66e01a66e032"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.module"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "68f828c9453a337c6e84dbfe7fd043671ac65a94417d14a128c7d1206faafafd",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.pom.sha256",
+            "value": "68f828c9453a337c6e84dbfe7fd043671ac65a94417d14a128c7d1206faafafd"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.6.2/kotlinx-serialization-core-jvm-1.6.2.pom"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-core/1.6.2/kotlinx-serialization-core-1.6.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "6abcf4813ac94df037012e3167368a3445070fdf8eab21d08d886d4ed9c2fb67",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core/1.6.2/kotlinx-serialization-core-1.6.2.module.sha256",
+            "value": "6abcf4813ac94df037012e3167368a3445070fdf8eab21d08d886d4ed9c2fb67"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core/1.6.2/kotlinx-serialization-core-1.6.2.module"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-core/1.6.2/kotlinx-serialization-core-1.6.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "0626dd7592c8530293a0e3e81e088196d351877a38db68476936374ba649f92f",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core/1.6.2/kotlinx-serialization-core-1.6.2.pom.sha256",
+            "value": "0626dd7592c8530293a0e3e81e088196d351877a38db68476936374ba649f92f"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core/1.6.2/kotlinx-serialization-core-1.6.2.pom"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8d2718bb042e830b12b7fb10af26d0fba43de1f1f9ffe0a6b131d4d251aac2cc",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.jar.sha256",
+            "value": "8d2718bb042e830b12b7fb10af26d0fba43de1f1f9ffe0a6b131d4d251aac2cc"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.jar"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "10f9f6bf92900b4587de15797a49c69f1fdd5f7d7572d380357fd46f0cdc48fa",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.module.sha256",
+            "value": "10f9f6bf92900b4587de15797a49c69f1fdd5f7d7572d380357fd46f0cdc48fa"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.module"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "1367077583222cf0c20d88aa14c005063600d160e75ddbc919ae3e83a02c3e6a",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.pom.sha256",
+            "value": "1367077583222cf0c20d88aa14c005063600d160e75ddbc919ae3e83a02c3e6a"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.6.2/kotlinx-serialization-json-jvm-1.6.2.pom"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-json/1.6.2/kotlinx-serialization-json-1.6.2.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "ddb0f04331b403440e3fc958c461bf1ee4b8e8ec7985e7885e31b9fda478016c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json/1.6.2/kotlinx-serialization-json-1.6.2.module.sha256",
+            "value": "ddb0f04331b403440e3fc958c461bf1ee4b8e8ec7985e7885e31b9fda478016c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json/1.6.2/kotlinx-serialization-json-1.6.2.module"
+        },
+        "maven/org/jetbrains/kotlinx/kotlinx-serialization-json/1.6.2/kotlinx-serialization-json-1.6.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "23eba4065584ce6cdfd684338163920039b50dc4da1ff1cd45814b6a76adca29",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json/1.6.2/kotlinx-serialization-json-1.6.2.pom.sha256",
+            "value": "23eba4065584ce6cdfd684338163920039b50dc4da1ff1cd45814b6a76adca29"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json/1.6.2/kotlinx-serialization-json-1.6.2.pom"
+        }
+      },
+      "evidence": "generated-maven-bundle",
+      "sha256": "b04089915e44c4303b7785236f75bfd87d2bc60f4802f464f9f97be6598429c2"
+    }
+  },
+  "neoforge-21.1.230": {
+    "neoforge-21.1.230-maven.zip": {
+      "components": {
+        "maven/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-installer.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "88f4a6efd54049b7c14f4588e879a964d1868688fd52efb64b29dd03ad991ef1",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-installer.jar.sha256",
+            "value": "88f4a6efd54049b7c14f4588e879a964d1868688fd52efb64b29dd03ad991ef1"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-installer.jar"
+        },
+        "maven/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-sources.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "31a960fc4fd5f0dc5501b3429e3a39c30d466019b2d6da06f19ceaf733e82e32",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-sources.jar.sha256",
+            "value": "31a960fc4fd5f0dc5501b3429e3a39c30d466019b2d6da06f19ceaf733e82e32"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-sources.jar"
+        },
+        "maven/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-universal.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "e36c18ddf28b86a50c224e6f7cde34275a403c2e327b1c90b4271ebee68bfc91",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-universal.jar.sha256",
+            "value": "e36c18ddf28b86a50c224e6f7cde34275a403c2e327b1c90b4271ebee68bfc91"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-universal.jar"
+        },
+        "maven/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-userdev.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "7fdb5f30aaf322fc951f5dcc8c9ff87cd38711239e0dc6fbaed110d8582a318a",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-userdev.jar.sha256",
+            "value": "7fdb5f30aaf322fc951f5dcc8c9ff87cd38711239e0dc6fbaed110d8582a318a"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230-userdev.jar"
+        },
+        "maven/net/neoforged/neoforge/21.1.230/neoforge-21.1.230.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "630ce53cfd55d52ad9bd09e57d3a5427a5ba2cdf2b3655b3c752bb4b945144cf",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230.module.sha256",
+            "value": "630ce53cfd55d52ad9bd09e57d3a5427a5ba2cdf2b3655b3c752bb4b945144cf"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230.module"
+        },
+        "maven/net/neoforged/neoforge/21.1.230/neoforge-21.1.230.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "56f1cc14bf5936ab3db421bcb4908bcb12d63ae60249a838b25e55d3c7ee5e8f",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230.pom.sha256",
+            "value": "56f1cc14bf5936ab3db421bcb4908bcb12d63ae60249a838b25e55d3c7ee5e8f"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.230/neoforge-21.1.230.pom"
+        }
+      },
+      "evidence": "generated-maven-bundle",
+      "sha256": "6a2de161a05d175438567be59f23261f74734988235c11d4e5cbfcb2b9a08964"
+    }
+  },
+  "neoforge-moddev-2.0.140": {
+    "neoforge-moddev-2.0.140-maven.zip": {
+      "components": {
+        "maven/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "4248e0882426c615182385d6086c3ef3262e769957189e29306280b85482b833",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom.sha1",
+            "value": "67ea6db077285dc50a9b0a627763764f0ef4a770"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom"
+        },
+        "maven/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar.sha1",
+            "value": "b3add478d4382b78ea20b1671390a858002feb6c"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar"
+        },
+        "maven/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom.sha1",
+            "value": "ce159faf33c1e665e1f3a785a5d678a2b20151bc"
+          },
+          "upstream_url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom"
+        },
+        "maven/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.2/gradle-idea-ext-1.2.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "662ae536d84e7b8447d10c246e83170a7f1fc14726ca80cd7a50947dfe58958f",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://plugins.gradle.org/m2/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.2/gradle-idea-ext-1.2.jar.sha1",
+            "value": "bba74ff0295a7e94b6332b06e1b8d8a81e5b7273"
+          },
+          "upstream_url": "https://plugins.gradle.org/m2/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.2/gradle-idea-ext-1.2.jar"
+        },
+        "maven/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.2/gradle-idea-ext-1.2.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "6379d92e203cb66af14629749483aef3f6530b8ec835e125d04fb59885c0b2d5",
+          "upstream_checksum": {
+            "algorithm": "sha1",
+            "url": "https://plugins.gradle.org/m2/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.2/gradle-idea-ext-1.2.pom.sha1",
+            "value": "4c9d8f062ed3f993b827c9f71874610c22396b82"
+          },
+          "upstream_url": "https://plugins.gradle.org/m2/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.2/gradle-idea-ext-1.2.pom"
+        },
+        "maven/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.jar": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "df07f287c4ef30c4b1a76cc9b2bb67d37d5485382a05a0dc8bfb7def9234ab5c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.jar.sha256",
+            "value": "df07f287c4ef30c4b1a76cc9b2bb67d37d5485382a05a0dc8bfb7def9234ab5c"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.jar"
+        },
+        "maven/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.module": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "9fe99b2b7dcaabe24f550cbb087f6e0f735aa044ad9d31f96be7d0844f9f061c",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.module.sha256",
+            "value": "9fe99b2b7dcaabe24f550cbb087f6e0f735aa044ad9d31f96be7d0844f9f061c"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.module"
+        },
+        "maven/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "15fa995f0be402bffa493c0ce0160d661e4f50ca7953babcaac29abbbeebf2f5",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.pom.sha256",
+            "value": "15fa995f0be402bffa493c0ce0160d661e4f50ca7953babcaac29abbbeebf2f5"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/moddev-gradle/2.0.140/moddev-gradle-2.0.140.pom"
+        },
+        "maven/net/neoforged/moddev/legacyforge/net.neoforged.moddev.legacyforge.gradle.plugin/2.0.140/net.neoforged.moddev.legacyforge.gradle.plugin-2.0.140.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "6c011b1360f2d07282eef8a39096c4a0fa439856cc4f76af8a71d86a27deda22",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/moddev/legacyforge/net.neoforged.moddev.legacyforge.gradle.plugin/2.0.140/net.neoforged.moddev.legacyforge.gradle.plugin-2.0.140.pom.sha256",
+            "value": "6c011b1360f2d07282eef8a39096c4a0fa439856cc4f76af8a71d86a27deda22"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/moddev/legacyforge/net.neoforged.moddev.legacyforge.gradle.plugin/2.0.140/net.neoforged.moddev.legacyforge.gradle.plugin-2.0.140.pom"
+        },
+        "maven/net/neoforged/moddev/net.neoforged.moddev.gradle.plugin/2.0.140/net.neoforged.moddev.gradle.plugin-2.0.140.pom": {
+          "evidence": "upstream-published-checksum",
+          "sha256": "8910de1fa59e3f84e743fe79ee03e5decb7a1976149f730d9eeb6766a04bb319",
+          "upstream_checksum": {
+            "algorithm": "sha256",
+            "url": "https://maven.neoforged.net/releases/net/neoforged/moddev/net.neoforged.moddev.gradle.plugin/2.0.140/net.neoforged.moddev.gradle.plugin-2.0.140.pom.sha256",
+            "value": "8910de1fa59e3f84e743fe79ee03e5decb7a1976149f730d9eeb6766a04bb319"
+          },
+          "upstream_url": "https://maven.neoforged.net/releases/net/neoforged/moddev/net.neoforged.moddev.gradle.plugin/2.0.140/net.neoforged.moddev.gradle.plugin-2.0.140.pom"
+        }
+      },
+      "evidence": "generated-maven-bundle",
+      "sha256": "bdb7220847c2466ffc18d0377a7d24051a370228e8266c8c85ae8f8aec001d1d"
+    }
+  },
+  "openmods-legacy-v1": {
+    "OpenCalc-LICENSE.txt": {
+      "evidence": "matched-upstream-download",
+      "sha256": "852bcc033a46c62f99fb5ffd43b3241ba2c0c440c6034aa2114505f2c4f03c4a",
+      "upstream_url": "https://raw.githubusercontent.com/boq/OpenCalc/417263680874b4b59efff4fca505146e64bc841b/LICENSE"
+    },
+    "OpenPeripheral-LICENSE.txt": {
+      "evidence": "matched-upstream-download",
+      "sha256": "4db2ff421ed60cf7a76312b8669867e5103f1fe22e7d402bcb134f972ba0f411",
+      "upstream_url": "https://raw.githubusercontent.com/OpenMods/OpenPeripheral/cc5f89e95bea49d10bb436dec8f248a8253150ba/LICENSE"
+    },
+    "OpenPeripheralCore-API-3.5-unstable.jar": {
+      "evidence": "matched-upstream-download",
+      "sha256": "711eb4836736bf014c77340fdebb3dcf28f479c71649ed9f7675786e7e3d3de5",
+      "upstream_url": "https://repo.openmods.info/artifactory/openmods/info/openmods/OpenPeripheralCore-API/3.5-unstable/OpenPeripheralCore-API-3.5-unstable.jar"
+    },
+    "OpenPeripheralCore-API-3.5-unstable.pom": {
+      "evidence": "matched-upstream-download",
+      "sha256": "b2b56ccf2d6077c51f903221180d9236e872d6aa2906b462225ff5b83701d075",
+      "upstream_url": "https://repo.openmods.info/artifactory/openmods/info/openmods/OpenPeripheralCore-API/3.5-unstable/OpenPeripheralCore-API-3.5-unstable.pom"
+    },
+    "calc-0.3.jar": {
+      "evidence": "matched-upstream-download",
+      "sha256": "4050ad2c0468fc16e156b866b8a5566bd53132ae768df1f4934addb0566fbe8c",
+      "upstream_url": "https://repo.openmods.info/artifactory/openmods/info/openmods/calc/0.3/calc-0.3.jar"
+    }
+  }
+}

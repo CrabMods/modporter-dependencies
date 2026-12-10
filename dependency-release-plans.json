@@ -1,21 +1,12 @@
 {
-  "kotlin-1.9.22": {
-    "kotlin-1.9.22-maven.zip": "b04089915e44c4303b7785236f75bfd87d2bc60f4802f464f9f97be6598429c2"
-  },
-  "foojay-1.0.0": {
-    "foojay-1.0.0-maven.zip": "2db11507c2915045bd48871557e540f905bf9f0f364566391905202c0c2c8be0"
+  "fabric-loom-1.14.4": {
+    "fabric-loom-1.14.4-maven.zip": "9d6a6ab7799323263b384ca24752eb325b953d739ed53b7ca9e65ac0fd8e6502"
   },
   "fabric-loom-1.8.13": {
     "fabric-loom-1.8.13-maven.zip": "9d25cc99824ecb6ecaa536d4446e006e9317b7aeecc9f9aa3dc39bc82b683f49"
   },
-  "fabric-loom-1.14.4": {
-    "fabric-loom-1.14.4-maven.zip": "9d6a6ab7799323263b384ca24752eb325b953d739ed53b7ca9e65ac0fd8e6502"
-  },
-  "neoforge-moddev-2.0.140": {
-    "neoforge-moddev-2.0.140-maven.zip": "bdb7220847c2466ffc18d0377a7d24051a370228e8266c8c85ae8f8aec001d1d"
-  },
-  "neoforge-21.1.230": {
-    "neoforge-21.1.230-maven.zip": "6a2de161a05d175438567be59f23261f74734988235c11d4e5cbfcb2b9a08964"
+  "foojay-1.0.0": {
+    "foojay-1.0.0-maven.zip": "2db11507c2915045bd48871557e540f905bf9f0f364566391905202c0c2c8be0"
   },
   "gradle-8.10.2": {
     "gradle-8.10.2-all.zip": "2ab88d6de2c23e6adae7363ae6e29cbdd2a709e992929b48b6530fd0c7133bd6",
@@ -61,5 +52,26 @@
     "gradle-8.9-bin.zip": "d725d707bfabd4dfdc958c624003b3c80accc03f7037b5122c4b1d0ef15cecab",
     "gradle-9.2.0-all.zip": "16f2b95838c1ddcf7242b1c39e7bbbb43c842f1f1a1a0dc4959b6d4d68abcac3",
     "gradle-9.2.1-all.zip": "f86344275d1b194688dd330abf9f6f2344cd02872ffee035f2d1ea2fd60cf7f3"
+  },
+  "gradle-distributions-v1": {
+    "gradle-8.14.4-bin.zip": "f1771298a70f6db5a29daf62378c4e18a17fc33c9ba6b14362e0cdf40610380d",
+    "gradle-9.2.0-bin.zip": "df67a32e86e3276d011735facb1535f64d0d88df84fa87521e90becc2d735444",
+    "gradle-9.2.1-bin.zip": "72f44c9f8ebcb1af43838f45ee5c4aa9c5444898b3468ab3f4af7b6076c5bc3f"
+  },
+  "kotlin-1.9.22": {
+    "kotlin-1.9.22-maven.zip": "b04089915e44c4303b7785236f75bfd87d2bc60f4802f464f9f97be6598429c2"
+  },
+  "neoforge-21.1.230": {
+    "neoforge-21.1.230-maven.zip": "6a2de161a05d175438567be59f23261f74734988235c11d4e5cbfcb2b9a08964"
+  },
+  "neoforge-moddev-2.0.140": {
+    "neoforge-moddev-2.0.140-maven.zip": "bdb7220847c2466ffc18d0377a7d24051a370228e8266c8c85ae8f8aec001d1d"
+  },
+  "openmods-legacy-v1": {
+    "OpenCalc-LICENSE.txt": "852bcc033a46c62f99fb5ffd43b3241ba2c0c440c6034aa2114505f2c4f03c4a",
+    "OpenPeripheral-LICENSE.txt": "4db2ff421ed60cf7a76312b8669867e5103f1fe22e7d402bcb134f972ba0f411",
+    "OpenPeripheralCore-API-3.5-unstable.jar": "711eb4836736bf014c77340fdebb3dcf28f479c71649ed9f7675786e7e3d3de5",
+    "OpenPeripheralCore-API-3.5-unstable.pom": "b2b56ccf2d6077c51f903221180d9236e872d6aa2906b462225ff5b83701d075",
+    "calc-0.3.jar": "4050ad2c0468fc16e156b866b8a5566bd53132ae768df1f4934addb0566fbe8c"
   }
 }
