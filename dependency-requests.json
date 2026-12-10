@@ -1,3 +1,31 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-javaparser-3.28.2",
+      "pipeline": "modporter-ci",
+      "note": "Current e6733d8 offline owner build with verified JDK17 and Shadow resolves to :backend-neoforge-2612:shadowJar. Actual missing exact parser and solver GAVs; original publisher assigns parent 3.28.2. Verify original Central checksum.",
+      "files": [
+        {
+          "coordinate": "com.github.javaparser:javaparser-core:3.28.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.pom"
+        },
+        {
+          "coordinate": "com.github.javaparser:javaparser-core:3.28.2",
+          "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.jar"
+        },
+        {
+          "coordinate": "com.github.javaparser:javaparser-symbol-solver-core:3.28.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-symbol-solver-core/3.28.2/javaparser-symbol-solver-core-3.28.2.pom"
+        },
+        {
+          "coordinate": "com.github.javaparser:javaparser-symbol-solver-core:3.28.2",
+          "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-symbol-solver-core/3.28.2/javaparser-symbol-solver-core-3.28.2.jar"
+        },
+        {
+          "coordinate": "com.github.javaparser:javaparser-parent:3.28.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-parent/3.28.2/javaparser-parent-3.28.2.pom"
+        }
+      ]
+    }
+  ]
 }
