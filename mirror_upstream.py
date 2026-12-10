@@ -220,7 +220,7 @@ def forgegradle_source(version, binary, folder):
             manifest = jar.read("META-INF/MANIFEST.MF").decode("utf-8")
         except KeyError:
             manifest = ""
-    match = re.search(rf"^Implementation-Version: {re.escape(version)}-g([a-f0-9]{{7,40}})\r?$",
+    match = re.search(rf"^Implementation-Version: {re.escape(version)}-g?([a-f0-9]{{7,40}})\r?$",
                       manifest, re.MULTILINE)
     if match:
         revision = match.group(1)
