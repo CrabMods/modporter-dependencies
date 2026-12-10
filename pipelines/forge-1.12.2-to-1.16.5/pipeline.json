@@ -6,5 +6,17 @@
     "forge-1.12.2-14.23.5.2860-installer.jar",
     "forge-1.16.5-36.2.42-mdk.zip",
     "forge-1.16.5-36.2.42-installer.jar"
+  ],
+  "maven": [
+    {
+      "url": "https://repo.openmods.info/artifactory/openmods/",
+      "hosted_url": "https://github.com/CrabMods/modporter-dependencies/releases/download/openmods-legacy-v1/",
+      "modules": ["info.openmods:calc", "info.openmods:OpenPeripheralCore-API"],
+      "files": {
+        "info/openmods/calc/0.3/calc-0.3.jar": "4050ad2c0468fc16e156b866b8a5566bd53132ae768df1f4934addb0566fbe8c",
+        "info/openmods/OpenPeripheralCore-API/3.5-unstable/OpenPeripheralCore-API-3.5-unstable.jar": "711eb4836736bf014c77340fdebb3dcf28f479c71649ed9f7675786e7e3d3de5",
+        "info/openmods/OpenPeripheralCore-API/3.5-unstable/OpenPeripheralCore-API-3.5-unstable.pom": "b2b56ccf2d6077c51f903221180d9236e872d6aa2906b462225ff5b83701d075"
+      }
+    }
   ]
 }

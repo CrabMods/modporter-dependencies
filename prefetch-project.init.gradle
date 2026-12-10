@@ -1,0 +1,59 @@
+def outputRoot = new File(System.getProperty('modporter.prefetch.buildRoot'))
+def mavenCachePath = System.getProperty('modporter.prefetch.mavenPath')
+def exclusiveModules = System.getProperty('modporter.prefetch.mavenModules', '').split(',').findAll()
+
+gradle.beforeProject { project ->
+    def subdirectory = project.path == ':' ? 'root' : project.path.substring(1).replace(':', '/')
+    project.layout.buildDirectory.set(new File(outputRoot, subdirectory))
+    if (mavenCachePath) {
+        project.repositories.maven {
+            url = new File(mavenCachePath).toURI()
+            metadataSources {
+                gradleMetadata()
+                mavenPom()
+                artifact()
+            }
+        }
+        if (exclusiveModules) {
+            def local = project.repositories.maven {
+                name = 'modporterExactLocalDependencies'
+                url = new File(mavenCachePath).toURI()
+            }
+            project.repositories.exclusiveContent {
+                forRepositories(local)
+                filter {
+                    exclusiveModules.each { coordinate ->
+                        def (group, name) = coordinate.split(':', 2)
+                        includeModule(group, name)
+                    }
+                }
+            }
+        }
+    }
+    project.tasks.register('prefetchModPorterDependencies') {
+        description = 'Downloads the files Gradle resolves for this build'
+        doLast {
+            def failures = []
+            project.configurations.findAll { it.canBeResolved }.each { configuration ->
+                def name = "${project.path} ${configuration.name}"
+                try {
+                    def artifacts = configuration.incoming.artifactView { lenient = true }.artifacts
+                    logger.lifecycle("PREFETCH ${name} ${artifacts.artifacts.size()} artifacts")
+                    artifacts.failures.each { error ->
+                        failures.add("${name}: ${error.message}")
+                        if (error.cause?.message && error.cause.message != error.message) {
+                            logger.lifecycle("PREFETCH CAUSE ${name}: ${error.cause.message}")
+                        }
+                    }
+                } catch (Exception error) {
+                    logger.info("Dependency resolution failed for ${name}", error)
+                    failures.add("${name}: ${error.message}")
+                }
+            }
+            if (!failures.empty) {
+                failures.each { logger.error("PREFETCH FAILED ${it}") }
+                throw new GradleException("Unresolved artifacts in ${failures.size()} dependency requests.")
+            }
+        }
+    }
+}

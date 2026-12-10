@@ -2,8 +2,28 @@ import org.gradle.util.GradleVersion
 
 def central = @CENTRAL@
 def portal = @PLUGIN_PORTAL@
+def routeRepositories = new groovy.json.JsonSlurper().parseText(@ROUTE_REPOSITORIES@)
 def version = GradleVersion.current()
 def projectRepositories = true
+def addRouteRepositories = { repositories ->
+    routeRepositories.each { route ->
+        repositories.maven {
+            url = route.url
+            if (version >= GradleVersion.version('5.1')) {
+                content {
+                    route.modules.each { coordinate ->
+                        def (group, artifact) = coordinate.split(':', 2)
+                        includeModule(group, artifact)
+                    }
+                }
+            }
+            metadataSources {
+                mavenPom()
+                artifact()
+            }
+        }
+    }
+}
 
 if (version >= GradleVersion.version('6.0')) {
     gradle.beforeSettings { settings ->
@@ -18,6 +38,7 @@ gradle.settingsEvaluated { settings ->
         def resolution = settings.dependencyResolutionManagement
         projectRepositories = resolution.repositoriesMode.get().name() == 'PREFER_PROJECT'
         if (!projectRepositories) {
+            addRouteRepositories(resolution.repositories)
             resolution.repositories.maven { url = central }
         }
     }
@@ -28,6 +49,7 @@ gradle.beforeProject { project ->
         maven { url = portal }
     }
     if (projectRepositories) {
+        addRouteRepositories(project.repositories)
         project.repositories.maven { url = central }
     }
 }

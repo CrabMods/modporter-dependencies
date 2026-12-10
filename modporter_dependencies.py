@@ -138,7 +138,7 @@ def select_repository(sources, selection, probes):
     raise RuntimeError(f"Could not verify Maven metadata at {contacted}")
 
 
-def write_init(destination, central, portal):
+def write_init(destination, central, portal, route_repositories=()):
     central_url = select_repository(CENTRAL, central, (
         (MARKER, "09cb02587fbe5fbe0719ae022265f6ba0befe643de6e7698d6fd81c02440049f"),
         (IMPLEMENTATION_POM, "037ef9d2d4aea40f4929d82513583e493c0e05156e0da8b1d7f523bab8686f27"),
@@ -149,7 +149,45 @@ def write_init(destination, central, portal):
     print(f"Maven Central: {central_url}\nGradle Plugin Portal: {portal_url}", flush=True)
     script = (ROOT / "repositories.init.gradle").read_text(encoding="utf-8")
     script = script.replace("@CENTRAL@", json.dumps(central_url)).replace("@PLUGIN_PORTAL@", json.dumps(portal_url))
+    script = script.replace("@ROUTE_REPOSITORIES@", json.dumps(json.dumps(route_repositories)))
     install_file(destination, lambda stream: stream.write(script.encode()))
+
+
+def stage_route_maven(directory, repositories):
+    root = (directory / "maven").resolve()
+    for repo in repositories:
+        for name, expected in repo["files"].items():
+            relative = PurePosixPath(name)
+            if relative.is_absolute() or ".." in relative.parts or ":" in name or "\\" in name:
+                raise ValueError(f"Invalid route Maven path: {name}")
+            destination = root.joinpath(*relative.parts)
+            if valid_archive(destination, expected):
+                print(f"Reused Maven artifact {name}", flush=True)
+                continue
+            sources = [urljoin(repo["url"], name)]
+            if repo.get("hosted_url"):
+                sources.insert(0, urljoin(repo["hosted_url"], relative.name))
+            errors = []
+            for source in sources:
+                if urlsplit(source).scheme != "https":
+                    raise ValueError(f"Invalid route Maven URL: {source}")
+
+                def download(stream):
+                    with urlopen(source, timeout=25) as response:
+                        if urlsplit(response.url).scheme != "https":
+                            raise ValueError("Download redirected outside HTTPS")
+                        shutil.copyfileobj(response, stream, length=256 * 1024)
+
+                try:
+                    install_file(destination, download, expected)
+                except (OSError, ValueError, HTTPException) as error:
+                    errors.append(f"{source}: {error}")
+                else:
+                    print(f"Verified Maven artifact {name} (SHA-256 {expected}) from {source}", flush=True)
+                    break
+            else:
+                raise RuntimeError(f"Could not fetch Maven artifact {name}: " + "; ".join(errors))
+    return [{"url": root.as_uri(), "modules": sorted({module for repo in repositories for module in repo["modules"]})}]
 
 
 def wrapper_cache_key(url):
@@ -218,6 +256,7 @@ def main():
     setup.add_argument("--inputs-dir", type=Path, help="Also fetch the selected pipeline's named inputs")
     archives = commands.add_parser("fetch", help="Download checksummed archives")
     archives.add_argument("--directory", type=Path, required=True)
+    archives.add_argument("--all-catalogued", action="store_true", help="Fetch every Gradle and Forge archive in the catalog")
     archives.add_argument("archives", nargs="*")
     init = commands.add_parser("init", help="Resolve Maven endpoints and write the Gradle init script")
     init.add_argument("--output", type=Path, required=True)
@@ -232,19 +271,24 @@ def main():
     args = parser.parse_args()
     try:
         pipeline = json.loads(PIPELINES[args.pipeline].read_text(encoding="utf-8")) if args.pipeline else {}
+        route_maven = pipeline.get("maven", ())
         if args.command == "describe":
             print(json.dumps(pipeline, indent=2))
             return
         if args.pipeline:
             print(f"Pipeline: {args.pipeline}", flush=True)
         if args.command == "fetch":
-            names = dict.fromkeys([*pipeline.get("archives", ()), *args.archives])
-            if not names:
-                raise ValueError("Specify a pipeline or one or more pinned archive names")
+            available = sorted(ARCHIVES["gradle"].keys() | ARCHIVES["forge"].keys()) if args.all_catalogued else []
+            names = dict.fromkeys([*available, *pipeline.get("archives", ()), *args.archives])
+            if not names and not route_maven:
+                raise ValueError("Specify --all-catalogued, a pipeline, or one or more pinned archive names")
             for name in names:
                 fetch(name, args.directory, args.archive_base)
+            if route_maven:
+                stage_route_maven(args.directory, route_maven)
         elif args.command == "init":
-            write_init(args.output, args.central, args.portal)
+            local_maven = stage_route_maven(args.output.parent / "modporter-inputs", route_maven) if route_maven else ()
+            write_init(args.output, args.central, args.portal, local_maven)
         else:
             wrappers = args.wrapper
             if args.project:
@@ -261,7 +305,8 @@ def main():
                     raise ValueError("--inputs-dir requires --pipeline")
                 for name in pipeline.get("archives", ()):
                     fetch(name, args.inputs_dir, args.archive_base)
-            write_init(gradle_home / "init.d" / "modporter-dependencies.gradle", args.central, args.portal)
+            local_maven = stage_route_maven(args.inputs_dir or gradle_home / "modporter-inputs", route_maven) if route_maven else ()
+            write_init(gradle_home / "init.d" / "modporter-dependencies.gradle", args.central, args.portal, local_maven)
     except (OSError, ValueError, KeyError, RuntimeError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"ModPorter dependencies: {error}\n")
 

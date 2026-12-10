@@ -31,4 +31,30 @@ python -B /path/to/modporter-dependencies/modporter_dependencies.py fetch \
 
 Add `--inputs-dir` to `prepare` to fetch the route's named inputs in the same call. Each archive pin is verified against the [Gradle release checksums](https://gradle.org/release-checksums/) or the [Forge download index](https://files.minecraftforge.net/). Minecraft game inputs come from authorized upstreams, and the loader build resolves its mappings and patches. CI uses the composite action's `prepare`, `fetch`, and `init` modes for the normal build and isolated release gate.
 
+Routes that declare Maven files stage them under `maven/` and preserve their published coordinates. The Forge 1.12.2 to 1.16.5 profile fetches the OpenBlocks dependencies from [the CrabMods OpenMods release](https://github.com/CrabMods/modporter-dependencies/releases/tag/openmods-legacy-v1) first. It verifies SHA-256 and can fall back to the original OpenMods repository. Calc 0.3 is available as a JAR, so the route enables artifact metadata fallback.
+
 Record the failing URL or Maven coordinate when a new source project exposes a dependency problem. Benchmark acceptance still requires its existing compile and native runtime checks.
+
+## Prefetch all shared inputs
+
+Use a dedicated local dependency cache. The prefetcher verifies the published digests and writes a separate receipt for each group of files. Re-running it verifies and reuses the downloaded bytes.
+
+```sh
+python -B modporter_dependencies.py fetch --all-catalogued --directory "$DEPENDENCY_CACHE"
+python -B prefetch_platform.py "$DEPENDENCY_CACHE" java
+python -B prefetch_platform.py "$DEPENDENCY_CACHE" minecraft
+python -B prefetch_platform.py "$DEPENDENCY_CACHE" loaders
+```
+
+The Java cache includes the Windows and Linux x64 JDKs for the current build matrix. The Minecraft command derives the game versions from `pipelines/` and downloads the official client/server files, mappings, libraries and asset objects into `local-runtime/`. Keep the game inputs local. The loader command follows the pinned installer and userdev manifests and fetches the mapping and patch tools they require.
+
+To download a specific mod's Gradle graph, prepare its Wrapper with an isolated `GRADLE_USER_HOME` and run the following in that project's existing checkout.
+
+```sh
+./gradlew prefetchModPorterDependencies --continue --no-configuration-cache \
+  --init-script /path/to/modporter-dependencies/prefetch-project.init.gradle \
+  --project-cache-dir "$DEPENDENCY_CACHE/project-cache" \
+  "-Dmodporter.prefetch.buildRoot=$DEPENDENCY_CACHE/build-output"
+```
+
+Give concurrent projects separate project-cache and build-output paths. Run the same task with `--offline` to verify the cached graph. Use `-Dmodporter.prefetch.mavenPath=/path/to/local/maven` to include a verified local Maven repository, such as a team's unpublished port artifacts.
