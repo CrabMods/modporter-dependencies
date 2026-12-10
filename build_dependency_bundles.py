@@ -6,15 +6,14 @@ from hashlib import sha1, sha256
 import json
 import os
 from pathlib import Path
-import shutil
 import subprocess
 from urllib.error import URLError
 from urllib.request import build_opener
 from zipfile import ZipFile
 
 from dependency_intake import coordinate_path, github, render_verification_files, upstream_checksum, verify_readback
-from mirror_upstream import MirrorRedirects, open_upstream, receive
-from modporter_dependencies import ROOT, write_init
+from mirror_upstream import MirrorRedirects, open_upstream, receive, small_response
+from modporter_dependencies import MAVEN_BUNDLES, ROOT, stage_maven_bundle, write_init
 from pack_maven_bundle import license_inventory, mvn_files, write_bundle
 
 CASES = json.loads((ROOT / "project-dependency-cases.json").read_text(encoding="utf-8"))
@@ -80,10 +79,14 @@ def run_gradle(gradle, work, home, log, tasks, offline=False):
         command.append("--offline")
     env = dict(os.environ, GRADLE_USER_HOME=str(home))
     with log.open("wb") as output:
-        result = subprocess.run(command, cwd=work, env=env, stdout=output, stderr=subprocess.STDOUT, timeout=600)
-    if result.returncode:
+        try:
+            result = subprocess.run(command, cwd=work, env=env, stdout=output, stderr=subprocess.STDOUT, timeout=600)
+            code = result.returncode
+        except subprocess.TimeoutExpired:
+            code = 124
+    if code:
         print(log.read_text(encoding="utf-8", errors="replace")[-14000:])
-    return result.returncode
+    return code
 
 
 def check_required(case, paths):
@@ -210,12 +213,62 @@ def publish(case_name, folder, repository, ref):
             raise ValueError("No offline proof for the expected dependency case")
         check_required(CASES[case_name], archive.namelist())
     verification = render_verification_files(case_name, {name: actual}, assets["assets"], folder)
-    github("release", "create", case_name, str(file), *[str(path) for path in verification.values()],
-           "--repo", repository, "--title", case_name, "--latest=false",
-           "--notes", f"Verified exact toolchain inputs from an empty Gradle cache using the package's Maven layout."
-                      f"\n\nProducer workflow commit: {ref}.\n\n"
-                      "The coverage receipt identifies the source pins, exact Gradle version, and checks performed.")
+    existing = subprocess.run(["gh", "api", f"repos/{repository}/releases/tags/{case_name}"],
+                              capture_output=True, encoding="utf-8")
+    if existing.returncode and "HTTP 404" in existing.stderr:
+        github("release", "create", case_name, str(file), *[str(path) for path in verification.values()],
+               "--repo", repository, "--title", case_name, "--latest=false",
+               "--notes", f"Verified exact toolchain inputs from an empty Gradle cache using the package's Maven layout."
+                          f"\n\nProducer workflow commit: {ref}.\n\n"
+                          "The coverage receipt identifies the source pins, exact Gradle version, and checks performed.")
+    else:
+        existing.check_returncode()
     verify_readback(repository, case_name, {name: actual, **{n: file_hash(p) for n, p in verification.items()}})
+
+
+def verify_project(case_name, source, root, gradle):
+    case = CASES[case_name]
+    check_pins(case, source)
+    root.mkdir(parents=True, exist_ok=True)
+    name = f"{case_name}-maven.zip"
+    release = f"https://github.com/CrabMods/modporter-dependencies/releases/download/{case_name}/"
+    published = json.loads(small_response(release + "PROVENANCE.json"))["assets"][name]
+    MAVEN_BUNDLES[case_name] = {"file": name, "release": case_name, "sha256": published["sha256"]}
+    home = root / "actual-gradle-home"
+    inputs = root / "download"
+    local = stage_maven_bundle(inputs, case_name)
+    write_init(home / "init.d" / "coverage-replay.gradle", "official", "official", plugin_repositories=[local])
+
+    archive = inputs / "maven-bundles" / case_name / name
+    with ZipFile(archive) as bundle:
+        expected = json.loads(bundle.read("SHA256SUMS.json"))
+    check_required(case, expected)
+    tasks = [
+        "prefetchModPorterDependencies", "compileJava",
+        "--init-script", str(ROOT / "prefetch-project.init.gradle"),
+        f"-Dmodporter.prefetch.buildRoot={root / 'build'}",
+    ]
+    result = run_gradle(gradle, source, home, root / "real-project.log", tasks)
+    cache = home / "caches/modules-2/files-2.1"
+    captured = mvn_files(cache) if any(cache.glob("*/*/*/*/*")) else {}
+    observed = {
+        name: sha256(data).hexdigest()
+        for name, data in captured.items()
+    }
+    game = {name: value for name, value in observed.items()
+            if name.startswith(("maven/com/mojang/", "maven/net/minecraft/"))}
+    gaps = {name: value for name, value in observed.items() if name not in game and expected.get(name) != value}
+    report = {
+        "case": case_name, "project": case["project"], "gradle": case["gradle"],
+        "tasks": ["prefetchModPorterDependencies", "compileJava"], "exit_code": result,
+        "covered": len(observed) - len(gaps) - len(game),
+        "additional_maven_files": gaps, "official_game_files": sorted(game),
+    }
+    (root / "PROJECT-COVERAGE.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    print(f"Actual project {case_name}: Gradle exit {result}, {len(gaps)} additional Maven files, "
+          f"{len(game)} upstream game files")
+    if result or gaps:
+        raise ValueError("Actual project is not covered by this bundle; see PROJECT-COVERAGE.json and real-project.log")
 
 
 def file_hash(path):
@@ -226,7 +279,7 @@ def file_hash(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("plan", "build", "publish"))
+    parser.add_argument("action", choices=("plan", "build", "publish", "verify-project"))
     parser.add_argument("--case", default="all")
     parser.add_argument("--source", type=Path)
     parser.add_argument("--directory", type=Path)
@@ -242,6 +295,8 @@ def main():
                           for name in names]))
     elif args.action == "build":
         make_bundle(args.case, args.source, args.directory, args.gradle)
+    elif args.action == "verify-project":
+        verify_project(args.case, args.source, args.directory, args.gradle)
     else:
         publish(args.case, args.directory, args.repository, args.ref)
 

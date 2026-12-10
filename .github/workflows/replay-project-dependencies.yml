@@ -1,0 +1,77 @@
+name: Replay source project dependencies
+on:
+  workflow_call:
+    inputs:
+      case:
+        type: string
+        default: all
+  workflow_dispatch:
+    inputs:
+      case:
+        type: choice
+        options: [all, leaf-userdev-7.1.4, algocraft-1.21.1-build-inputs]
+        default: all
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.pick.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - id: pick
+        env:
+          CASE: ${{ inputs.case }}
+        run: |
+          matrix=$(python -B build_dependency_bundles.py plan --case "$CASE" | jq -c 'map(select(.repository != ""))')
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: plan
+    if: needs.plan.outputs.matrix != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ matrix.repository }}
+          ref: ${{ matrix.ref }}
+          path: source-project
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v6
+        with:
+          java-version: ${{ matrix.java }}
+          distribution: temurin
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: ${{ matrix.gradle }}
+          cache-disabled: true
+      - name: Replay the actual source build and compare resolved Maven files
+        env:
+          CASE: ${{ matrix.case }}
+        run: |
+          python -B build_dependency_bundles.py verify-project --case "$CASE" \
+            --source source-project --directory "$RUNNER_TEMP/project-report"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ${{ matrix.case }}-project-report
+          path: |
+            ${{ runner.temp }}/project-report/PROJECT-COVERAGE.json
+            ${{ runner.temp }}/project-report/real-project.log
+          if-no-files-found: ignore

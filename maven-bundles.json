@@ -28,5 +28,23 @@
     "release": "neoforge-21.1.230",
     "file": "neoforge-21.1.230-maven.zip",
     "sha256": "6a2de161a05d175438567be59f23261f74734988235c11d4e5cbfcb2b9a08964"
+  },
+  "neoform-runtime-2.0.18": {
+    "release": "neoform-runtime-2.0.18",
+    "file": "neoform-runtime-2.0.18-maven.zip",
+    "sha256": "418b7db55a67c8e76b30c265041735a39acafaa360aed32c669c8fa70bcf601a",
+    "coverage_case": "neoform-runtime-2.0.18"
+  },
+  "leaf-userdev-7.1.4": {
+    "release": "leaf-userdev-7.1.4",
+    "file": "leaf-userdev-7.1.4-maven.zip",
+    "sha256": "bcd9e3ef9b108306a5e205e28fefcc427cc69a83cc341cffb54b82cc6a069ed3",
+    "coverage_case": "leaf-userdev-7.1.4"
+  },
+  "algocraft-1.21.1-build-inputs": {
+    "release": "algocraft-1.21.1-build-inputs",
+    "file": "algocraft-1.21.1-build-inputs-maven.zip",
+    "sha256": "5ceb2cd7cd3fb35b54338793a6b95fa83a27957aa0c8884e6fddf6efaf8abb36",
+    "coverage_case": "algocraft-1.21.1-build-inputs"
   }
 }

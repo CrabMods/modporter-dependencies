@@ -221,6 +221,10 @@ def stage_maven_bundle(directory, bundle_name):
         install_file(archive, download, bundle["sha256"])
         print(f"Verified Maven bundle {bundle_name} from {url}", flush=True)
     with ZipFile(archive) as package:
+        if case := bundle.get("coverage_case"):
+            receipt = json.loads(package.read("COVERAGE.json"))
+            if receipt.get("case") != case or receipt.get("verified_offline_fresh_cache") is not True:
+                raise ValueError(f"Missing offline dependency coverage for {case}")
         manifest = json.loads(package.read("SHA256SUMS.json"))
         for name, expected in manifest.items():
             relative = PurePosixPath(name)

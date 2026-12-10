@@ -111,3 +111,10 @@ jobs:
         run: |
           python -B build_dependency_bundles.py publish --case "$CASE" --directory "$RUNNER_TEMP/bundle" \
             --repository "$GITHUB_REPOSITORY" --ref "$GITHUB_SHA"
+  replay:
+    needs: publish
+    uses: ./.github/workflows/replay-project-dependencies.yml
+    with:
+      case: ${{ inputs.case }}
+    permissions:
+      contents: read
