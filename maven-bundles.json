@@ -132,5 +132,10 @@
     "release": "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8",
     "file": "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8-maven.zip",
     "sha256": "36641a362faec913fbb2dba7b985bf2ed8b0eac4bef2b0db0e8ed01113a0ff5e"
+  },
+  "forgegradle-4.1.7": {
+    "release": "upstream-forge-gradle-history-4.1.7-eb1b954623",
+    "file": "upstream-forge-gradle-history-4.1.7-eb1b954623-maven.zip",
+    "sha256": "05e86f1e83d7e8240e8e3083311d3131897280f1e641f401e790691d3434e546"
   }
 }
