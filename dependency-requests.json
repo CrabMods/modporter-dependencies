@@ -27,6 +27,37 @@
           "coordinate": "com.mojang:text2speech:1.17.9"
         }
       ]
+    },
+    {
+      "id": "modporter-tier1-2612-neoform-runtime-initial",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Native Linux :createMinecraftArtifacts against 5d8cb99 resolves compile classpath and now reports exactly these three missing RuntimeClasspath GAVs. Official NeoForge 26.1.2 metadata explicitly selects both Netty Linux classifiers. Verify original publisher checksums; do not synthesize plain native jar.",
+      "files": [
+        {
+          "coordinate": "org.lwjgl:lwjgl-bom:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-bom/3.4.1/lwjgl-bom-3.4.1.pom"
+        },
+        {
+          "coordinate": "net.neoforged:srgutils:1.0.10",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/srgutils/1.0.10/srgutils-1.0.10.jar"
+        },
+        {
+          "coordinate": "net.neoforged:srgutils:1.0.10@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/srgutils/1.0.10/srgutils-1.0.10.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-native-epoll:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-native-epoll:4.2.7.Final:linux-x86_64",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-x86_64.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-native-epoll:4.2.7.Final:linux-aarch_64",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-aarch_64.jar"
+        }
+      ]
     }
   ]
 }
