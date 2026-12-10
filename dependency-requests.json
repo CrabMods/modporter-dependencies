@@ -1,3 +1,75 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-shadow-8.1.1-runtime",
+      "pipeline": "modporter-ci",
+      "note": "Native e6733d8 producer build resolved original Shadow 8.1.1 marker/JAR and reports classpath unresolved; these exact eight ordinary GAVs are its publisher module runtime edges, not the all variant. Plexus version may exist in other official bundles but not in producer profile; deduplicate via supported existing canonical release. Verify all publisher checksums.",
+      "files": [
+        {
+          "coordinate": "org.ow2.asm:asm:9.4@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.4/asm-9.4.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm:9.4",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.4/asm-9.4.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-commons:9.4@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.4/asm-commons-9.4.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-commons:9.4",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.4/asm-commons-9.4.jar"
+        },
+        {
+          "coordinate": "org.jdom:jdom2:2.0.6.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.pom"
+        },
+        {
+          "coordinate": "org.jdom:jdom2:2.0.6.1",
+          "url": "https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar"
+        },
+        {
+          "coordinate": "commons-io:commons-io:2.11.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.pom"
+        },
+        {
+          "coordinate": "commons-io:commons-io:2.11.0",
+          "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar"
+        },
+        {
+          "coordinate": "org.apache.ant:ant:1.10.13@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/ant/ant/1.10.13/ant-1.10.13.pom"
+        },
+        {
+          "coordinate": "org.apache.ant:ant:1.10.13",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/ant/ant/1.10.13/ant-1.10.13.jar"
+        },
+        {
+          "coordinate": "org.codehaus.plexus:plexus-utils:3.5.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.pom"
+        },
+        {
+          "coordinate": "org.codehaus.plexus:plexus-utils:3.5.1",
+          "url": "https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.5.1/plexus-utils-3.5.1.jar"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-core:2.20.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.20.0/log4j-core-2.20.0.pom"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-core:2.20.0",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.20.0/log4j-core-2.20.0.jar"
+        },
+        {
+          "coordinate": "org.vafer:jdependency:2.8.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/vafer/jdependency/2.8.0/jdependency-2.8.0.pom"
+        },
+        {
+          "coordinate": "org.vafer:jdependency:2.8.0",
+          "url": "https://repo.maven.apache.org/maven2/org/vafer/jdependency/2.8.0/jdependency-2.8.0.jar"
+        }
+      ]
+    }
+  ]
 }
