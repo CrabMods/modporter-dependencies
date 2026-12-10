@@ -1,36 +1,3 @@
 {
-  "requests": [
-    {
-      "id": "neoforge-26.1.2-minecraft-metadata-and-logging",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Exact dependency failures from the original 26.1.2 createMinecraftArtifacts run. Mirror NeoForge's Gradle metadata and POM from mojang-meta. Stage Mojang Logging from the official runner Maven route.",
-      "files": [
-        {
-          "coordinate": "net.neoforged:minecraft-dependencies:26.1.2@module",
-          "url": "https://maven.neoforged.net/mojang-meta/net/neoforged/minecraft-dependencies/26.1.2/minecraft-dependencies-26.1.2.module",
-          "sha256": "88a4534d15b83206d9566b9b21883a6aa552a178c8c42e329dfaac1bbd539ae6"
-        },
-        {
-          "coordinate": "net.neoforged:minecraft-dependencies:26.1.2@pom",
-          "url": "https://maven.neoforged.net/mojang-meta/net/neoforged/minecraft-dependencies/26.1.2/minecraft-dependencies-26.1.2.pom",
-          "sha256": "b7e4855c508b108f95edc0eed72127b33798ca09a68063442ff447164b81b0ac"
-        },
-        {
-          "coordinate": "com.mojang:logging:1.1.1",
-          "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.jar",
-          "sha256": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c"
-        },
-        {
-          "coordinate": "com.mojang:logging:1.1.1@pom",
-          "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.pom",
-          "sha256": "2d327888bb173152fa5fdaf7d0de780fa26aaad22a7d6144d21d0e705e526f16"
-        },
-        {
-          "coordinate": "com.mojang:logging:1.1.1@module",
-          "url": "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.module",
-          "sha256": "d24d0f25ce70e7187c4d63dfe5ae36261e06420449c023137c97a4f2cbb2a440"
-        }
-      ]
-    }
-  ]
+  "requests": []
 }
