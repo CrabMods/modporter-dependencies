@@ -87,5 +87,10 @@
     "release": "requested-modporter-h1-foojay-gson-291-57d6c5f9b86f246e",
     "file": "requested-modporter-h1-foojay-gson-291-57d6c5f9b86f246e-maven.zip",
     "sha256": "a7ff99fd51a6b5a06c61fd4a5926e2dccfde5c360730ca6019a1530ae8f87184"
+  },
+  "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649": {
+    "release": "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649",
+    "file": "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649-maven.zip",
+    "sha256": "280e7dbed1ebaf6040127a6d4524af942180c9d3a046f51faf10be3279ad1237"
   }
 }
