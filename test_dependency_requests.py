@@ -8,6 +8,7 @@ from unittest.mock import patch
 from zipfile import ZipFile
 
 import check_dependency_requests as queue
+import modporter_dependencies as dependencies
 
 
 class DependencyRequestTests(unittest.TestCase):
@@ -72,6 +73,34 @@ class DependencyRequestTests(unittest.TestCase):
         pin = {"release": self.tag, "file": self.archive, "sha256": "0" * 64}
         with patch.dict(queue.MAVEN_BUNDLES, {"test": pin}):
             self.assertEqual(list(queue.candidates(target, {"maven_bundles": ["test"]}, assets)), [])
+
+    def test_runner_input_must_match_the_pipeline_pin(self):
+        coordinate = "com.mojang:logging:1.1.1@pom"
+        relative = queue.maven_member(coordinate).removeprefix("maven/")
+        digest = sha256(self.data).hexdigest()
+        repository = {"url": dependencies.MOJANG_MAVEN, "modules": ["com.mojang:logging"],
+                      "files": {relative: digest}}
+        manifest = self.root / "pipeline.json"
+        manifest.write_text(json.dumps({"runner_maven": [repository]}), encoding="utf-8")
+        matched = {"coordinate": coordinate, "url": dependencies.MOJANG_MAVEN + relative, "sha256": digest}
+        requests = [{"id": "ready", "pipeline": "test", "files": [matched]},
+                    {"id": "mismatch", "pipeline": "test", "files": [{**matched, "sha256": "0" * 64}]}]
+        with (patch.dict(queue.PIPELINES, {"test": manifest}),
+              patch.object(queue, "stage_runner_maven") as stage):
+            pending, rows = queue.audit(requests, {}, self.root)
+        self.assertEqual(pending, requests[1:])
+        self.assertEqual(rows[0]["files"][0]["source"], "runner-maven")
+        stage.assert_called_once()
+
+    def test_shared_fetch_does_not_stage_runner_maven_files(self):
+        manifest = self.root / "pipeline.json"
+        manifest.write_text(json.dumps({"archives": ["gradle-8.14.4-bin.zip"], "runner_maven": [{}]}), encoding="utf-8")
+        argv = ["dependencies", "fetch", "--pipeline", "test", "--directory", str(self.root)]
+        with (patch.dict(dependencies.PIPELINES, {"test": manifest}), patch("sys.argv", argv),
+              patch.object(dependencies, "fetch") as fetch, patch.object(dependencies, "stage_runner_maven") as stage):
+            dependencies.main()
+        fetch.assert_called_once()
+        stage.assert_not_called()
 
 
 if __name__ == "__main__":

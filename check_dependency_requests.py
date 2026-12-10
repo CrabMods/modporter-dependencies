@@ -14,7 +14,7 @@ from zipfile import BadZipFile, ZipFile
 
 from dependency_intake import ASSET, RELEASE, SHA256, VERIFICATION_ASSETS, coordinate_path, github, validate_provenance
 from mirror_upstream import open_upstream, small_response
-from modporter_dependencies import ARCHIVES, CRABMODS_RELEASES, MAVEN_BUNDLES, PIPELINES, ROOT, install_file
+from modporter_dependencies import ARCHIVES, CRABMODS_RELEASES, MAVEN_BUNDLES, PIPELINES, ROOT, install_file, stage_runner_maven
 
 REPOSITORY = urlsplit(CRABMODS_RELEASES).path.split("/releases/")[0].lstrip("/")
 
@@ -182,9 +182,30 @@ def audit(requests, releases, directory):
             result["release_errors"] = errors
         return result
 
+    def check_runner(item, pipeline_name):
+        if not pipeline_name or "coordinate" not in item or "release" in item:
+            return None
+        member = maven_member(item["coordinate"]).removeprefix("maven/")
+        repositories = pipelines[pipeline_name].get("runner_maven", ())
+        for repo in repositories:
+            if member not in repo["files"]:
+                continue
+            expected = repo["files"][member]
+            upstream = repo["url"] + member
+            try:
+                if item.get("sha256", expected) != expected or item.get("url", upstream) != upstream:
+                    raise ValueError("The request differs from the runner-local Maven pin")
+                stage_runner_maven(directory / "runner-maven" / pipeline_name, repositories)
+                return {"request": item, "state": "ready", "source": "runner-maven",
+                        "upstream": upstream, "sha256": expected}
+            except (OSError, ValueError, RuntimeError) as error:
+                return {"request": item, "state": "pending", "source": "runner-maven", "reason": str(error)}
+        return None
+
     pending, results = [], []
     for request, choices in zip(requests, selections, strict=True):
-        files = [check(item, selected) for item, selected in zip(request["files"], choices, strict=True)]
+        files = [check_runner(item, request.get("pipeline")) or check(item, selected)
+                 for item, selected in zip(request["files"], choices, strict=True)]
         ready = all(file["state"] == "ready" for file in files)
         results.append({"id": request["id"], "pipeline": request.get("pipeline"), "ready": ready, "files": files})
         if not ready:

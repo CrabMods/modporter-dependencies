@@ -24,6 +24,7 @@ CRABMODS_GRADLE_RELEASE = (
     "https://github.com/CrabMods/modporter-dependencies/releases/download/gradle-distributions-v1/"
 )
 CRABMODS_RELEASES = "https://github.com/CrabMods/modporter-dependencies/releases/download/"
+MOJANG_MAVEN = "https://libraries.minecraft.net/"
 CRABMODS_GRADLE_ARCHIVES = {
     "gradle-8.14.4-bin.zip",
     "gradle-9.2.0-bin.zip",
@@ -207,6 +208,15 @@ def stage_route_maven(directory, repositories):
     return [{"url": root.as_uri(), "modules": sorted({module for repo in repositories for module in repo["modules"]})}]
 
 
+def stage_runner_maven(directory, repositories):
+    if not repositories:
+        return []
+    for repo in repositories:
+        if repo["url"] != MOJANG_MAVEN or "hosted_url" in repo:
+            raise ValueError("Runner-local game dependencies must come from the official Mojang Maven repository")
+    return stage_route_maven(directory, repositories)
+
+
 def stage_maven_bundle(directory, bundle_name, shared_repository=None):
     bundle = MAVEN_BUNDLES[bundle_name]
     destination = (directory / "maven-bundles" / bundle_name).resolve()
@@ -342,6 +352,7 @@ def main():
     try:
         pipeline = json.loads(PIPELINES[args.pipeline].read_text(encoding="utf-8")) if args.pipeline else {}
         route_maven = pipeline.get("maven", ())
+        runner_maven = pipeline.get("runner_maven", ())
         if args.command == "describe":
             print(json.dumps(pipeline, indent=2))
             return
@@ -361,7 +372,9 @@ def main():
                 stage_maven_bundle(args.directory, bundle_name)
         elif args.command == "init":
             inputs = args.output.parent / "modporter-inputs"
-            local_maven = stage_route_maven(inputs, route_maven) if route_maven else ()
+            local_maven = stage_runner_maven(args.output.parent / "modporter-game-inputs", runner_maven)
+            if route_maven:
+                local_maven.extend(stage_route_maven(inputs, route_maven))
             plugin_repos = stage_maven_repository(inputs, bundle_names)
             write_init(args.output, args.central, args.portal, local_maven, plugin_repos)
         else:
@@ -381,7 +394,9 @@ def main():
                 for name in pipeline.get("archives", ()):
                     fetch(name, args.inputs_dir, args.archive_base)
             inputs = args.inputs_dir or gradle_home / "modporter-inputs"
-            local_maven = stage_route_maven(inputs, route_maven) if route_maven else ()
+            local_maven = stage_runner_maven(gradle_home / "modporter-game-inputs", runner_maven)
+            if route_maven:
+                local_maven.extend(stage_route_maven(inputs, route_maven))
             plugin_repos = stage_maven_repository(inputs, bundle_names)
             write_init(gradle_home / "init.d" / "modporter-dependencies.gradle",
                        args.central, args.portal, local_maven, plugin_repos)
