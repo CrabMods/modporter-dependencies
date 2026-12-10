@@ -128,6 +128,17 @@
           "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10.pom"
         }
       ]
+    },
+    {
+      "id": "modporter-ci-checker-qual-3.43.0-metadata",
+      "pipeline": "modporter-ci",
+      "note": "Exact Checker Qual 3.43.0 runtime dependency has publisher Gradle module metadata corroborated by an independent real Gradle build receipt. File absent root producer scope. Verify genuine Central checksums; no substitution.",
+      "files": [
+        {
+          "coordinate": "org.checkerframework:checker-qual:3.43.0@module",
+          "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.module"
+        }
+      ]
     }
   ]
 }
