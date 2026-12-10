@@ -3,7 +3,7 @@
     {
       "id": "modporter-ci-root-runtime-exact-jvm",
       "pipeline": "modporter-ci",
-      "note": "Actual e673 :shadowJar resolves separate backend JavaParser 3.28.2, then fails on six root runtime coordinates. Precise published selected JVM variants, POM parents/imports included; no guessed multiplatform root JARs or substitutions. Verify original Central checksums.",
+      "note": "Actual e673 :shadowJar resolves separate backend JavaParser 3.28.2, then fails on six root runtime coordinates. Precise published selected JVM variants, POM parents/imports included; no guessed multiplatform root JARs or substitutions. Verify original Central checksums. Split ordinary bytes from four Gradle metadata files after published Action 48638994606 hit upstream HTTP 429 on those four and timed out; no file requirements relaxed.",
       "files": [
         {
           "coordinate": "com.github.javaparser:javaparser-core:3.26.4",
@@ -30,10 +30,6 @@
           "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/clikt/clikt/4.2.2/clikt-4.2.2.pom"
         },
         {
-          "coordinate": "com.github.ajalt.clikt:clikt:4.2.2@module",
-          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/clikt/clikt/4.2.2/clikt-4.2.2.module"
-        },
-        {
           "coordinate": "com.github.ajalt.clikt:clikt-jvm:4.2.2",
           "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/clikt/clikt-jvm/4.2.2/clikt-jvm-4.2.2.jar"
         },
@@ -42,16 +38,8 @@
           "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/clikt/clikt-jvm/4.2.2/clikt-jvm-4.2.2.pom"
         },
         {
-          "coordinate": "com.github.ajalt.clikt:clikt-jvm:4.2.2@module",
-          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/clikt/clikt-jvm/4.2.2/clikt-jvm-4.2.2.module"
-        },
-        {
           "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3@pom",
           "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.7.3/kotlinx-coroutines-core-1.7.3.pom"
-        },
-        {
-          "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3@module",
-          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.7.3/kotlinx-coroutines-core-1.7.3.module"
         },
         {
           "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3",
@@ -60,10 +48,6 @@
         {
           "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3@pom",
           "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.7.3/kotlinx-coroutines-core-jvm-1.7.3.pom"
-        },
-        {
-          "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3@module",
-          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.7.3/kotlinx-coroutines-core-jvm-1.7.3.module"
         },
         {
           "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.7.3@pom",
@@ -96,6 +80,29 @@
         {
           "coordinate": "ch.qos.logback:logback-core:1.4.14@pom",
           "url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.pom"
+        }
+      ]
+    },
+    {
+      "id": "modporter-ci-root-runtime-kotlin-module-metadata",
+      "pipeline": "modporter-ci",
+      "note": "Companion to modporter-ci-root-runtime-exact-jvm. Four exact originally requested Gradle variant .module files; prior combined Action hit ordinary upstream 429/backoff. Preserve metadata and verify original checksums; do not synthesize, remove, or substitute.",
+      "files": [
+        {
+          "coordinate": "com.github.ajalt.clikt:clikt:4.2.2@module",
+          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/clikt/clikt/4.2.2/clikt-4.2.2.module"
+        },
+        {
+          "coordinate": "com.github.ajalt.clikt:clikt-jvm:4.2.2@module",
+          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/clikt/clikt-jvm/4.2.2/clikt-jvm-4.2.2.module"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3@module",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.7.3/kotlinx-coroutines-core-1.7.3.module"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3@module",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.7.3/kotlinx-coroutines-core-jvm-1.7.3.module"
         }
       ]
     }
