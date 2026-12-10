@@ -20,7 +20,11 @@
     "requested-modporter-ci-root-runtime-exact-jvm-4662945b7a938f56",
     "requested-modporter-ci-root-runtime-kotlin-module-metadata-7eba7a2d63a111c2",
     "requested-modporter-ci-root-runtime-followup-normal-d2036e3d57981f1e",
-    "requested-modporter-ci-root-runtime-followup-metadata-6c1cff7fd16cd930"
+    "requested-modporter-ci-root-runtime-followup-metadata-6c1cff7fd16cd930",
+    "requested-modporter-ci-mordant-guava-runtime-normal-2db46215ab5aa505",
+    "requested-modporter-ci-mordant-guava-runtime-metadata-c5789d1178ffd6de",
+    "requested-modporter-ci-kotlin-jdk7-companion-1.9.10-031464fd4ff3df34",
+    "requested-modporter-ci-checker-qual-3.43.0-metadata-2bb65d411145f195"
   ],
   "archives": [
     "gradle-8.14.4-bin.zip"

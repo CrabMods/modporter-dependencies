@@ -332,5 +332,25 @@
     "release": "requested-modporter-fabric-h1-typed-mapping-v2-100f39b47c661b00",
     "file": "requested-modporter-fabric-h1-typed-mapping-v2-100f39b47c661b00-maven.zip",
     "sha256": "5b69829935a545415ded184b08f7849f252617a416befb71b482599926fc73af"
+  },
+  "requested-modporter-ci-mordant-guava-runtime-normal-2db46215ab5aa505": {
+    "release": "requested-modporter-ci-mordant-guava-runtime-normal-2db46215ab5aa505",
+    "file": "requested-modporter-ci-mordant-guava-runtime-normal-2db46215ab5aa505-maven.zip",
+    "sha256": "f0cfc93c6dd92f6b3dc947899d01a836f72ba347fce8b6c93bccc602b6d11a1e"
+  },
+  "requested-modporter-ci-mordant-guava-runtime-metadata-c5789d1178ffd6de": {
+    "release": "requested-modporter-ci-mordant-guava-runtime-metadata-c5789d1178ffd6de",
+    "file": "requested-modporter-ci-mordant-guava-runtime-metadata-c5789d1178ffd6de-maven.zip",
+    "sha256": "538059c53206ca87b21d7367404d917a85c3f7d8d215ae7cae0eca8532e09ca6"
+  },
+  "requested-modporter-ci-kotlin-jdk7-companion-1.9.10-031464fd4ff3df34": {
+    "release": "requested-modporter-ci-kotlin-jdk7-companion-1.9.10-031464fd4ff3df34",
+    "file": "requested-modporter-ci-kotlin-jdk7-companion-1.9.10-031464fd4ff3df34-maven.zip",
+    "sha256": "2499a916d783de83fabb90effc9c9a9c5ebf0ac2de02e49529fc3c6996ebdc8a"
+  },
+  "requested-modporter-ci-checker-qual-3.43.0-metadata-2bb65d411145f195": {
+    "release": "requested-modporter-ci-checker-qual-3.43.0-metadata-2bb65d411145f195",
+    "file": "requested-modporter-ci-checker-qual-3.43.0-metadata-2bb65d411145f195-maven.zip",
+    "sha256": "8e825193be70e19fd48388b59dc23a6a2a761b1af7c70f2307444965554fc198"
   }
 }
