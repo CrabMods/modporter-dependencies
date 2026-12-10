@@ -6,6 +6,7 @@ from hashlib import sha1, sha256
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 from urllib.error import URLError
 from urllib.request import build_opener
@@ -84,7 +85,8 @@ def write_fixture(work, case):
 
 
 def run_gradle(gradle, work, home, log, tasks, offline=False):
-    command = [gradle, *tasks, "--no-daemon", "--no-configuration-cache", "--max-workers=2", "--console=plain"]
+    command = [gradle, *tasks, "--no-daemon", "--no-configuration-cache", "--max-workers=2", "--console=plain",
+               "--project-cache-dir", str(home / "project-cache")]
     if offline:
         command.append("--offline")
     env = dict(os.environ, GRADLE_USER_HOME=str(home))
@@ -182,13 +184,17 @@ def make_bundle(case_name, source, root, gradle):
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
     offline = root / "offline-home"
-    write_init(offline / "init.d" / "bundle.gradle", "official", "official",
-               plugin_repositories=[local_maven.resolve().as_uri()])
     # Use a new build tree as well as an empty dependency cache.
     if case.get("project_closure"):
+        # Preserve Gradle's repository provenance and the tool's private
+        # launcher metadata. Only verified Maven files are released below.
+        shutil.copytree(online_cache / "caches", offline / "caches",
+                        ignore=shutil.ignore_patterns("*.lock", "gc.properties", "journal-1"))
         replay = source
         tasks = ["prefetchModPorterDependencies", *project_tasks]
     else:
+        write_init(offline / "init.d" / "bundle.gradle", "official", "official",
+                   plugin_repositories=[local_maven.resolve().as_uri()])
         replay = root / "offline-fixture"
         write_fixture(replay, case)
         tasks = ["verifyDependencyInputs"]
@@ -213,6 +219,7 @@ def make_bundle(case_name, source, root, gradle):
     }
     if case.get("project_closure"):
         receipt["official_game_files_kept_in_the_runner"] = restricted
+        receipt["offline_resolution_source"] = "captured original repository metadata and authorized runner cache"
     entries["COVERAGE.json"] = (json.dumps(receipt, indent=2) + "\n").encode()
     manifest = {name: sha256(data).hexdigest() for name, data in sorted(entries.items())}
     entries["SHA256SUMS.json"] = (json.dumps(manifest, indent=2) + "\n").encode()
