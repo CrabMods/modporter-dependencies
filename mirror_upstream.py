@@ -160,6 +160,27 @@ def receive(url, target, expected=None, required=True):
     return {"sha256": actual, "upstream_url": url, **evidence}
 
 
+def forgegradle_source(version, binary, folder):
+    with ZipFile(binary) as jar:
+        try:
+            manifest = jar.read("META-INF/MANIFEST.MF").decode("utf-8")
+        except KeyError:
+            manifest = ""
+    match = re.search(rf"^Implementation-Version: {re.escape(version)}-g([a-f0-9]{{7,40}})\r?$",
+                      manifest, re.MULTILINE)
+    if not match:
+        raise ValueError(f"ForgeGradle {version} has no published sources JAR or source commit in its manifest")
+    revision = match.group(1)
+    commit = json.loads(small_response(
+        f"https://api.github.com/repos/MinecraftForge/ForgeGradle/commits/{revision}"
+    ))["sha"]
+    if not re.fullmatch(r"[a-f0-9]{40}", commit) or not commit.startswith(revision):
+        raise ValueError(f"ForgeGradle source commit did not resolve exactly: {revision}")
+    relative = f"sources/ForgeGradle-{version}-{commit}.zip"
+    record = receive(f"https://codeload.github.com/MinecraftForge/ForgeGradle/zip/{commit}", folder / relative)
+    return relative, {**record, "upstream_source_commit": commit}
+
+
 def verified_maven_version(tool, version, folder):
     entry = CATALOG[tool]
     records = {}
@@ -214,11 +235,16 @@ def verified_maven_version(tool, version, folder):
                 ("-userdev.jar", "-userdev3.jar", "-sources.jar")
             ):
                 continue
-            copy(name, required=primary and name.endswith("-sources.jar") and entry.get("requires_sources", False))
+            copy(name)
         if primary and model.findtext("./{*}packaging") != "pom" and not any(
                 path.startswith(f"maven/{root}/{stem}") and path.endswith(".jar")
                 and not path.endswith("-sources.jar") for path in records):
             raise ValueError(f"Missing binary for {module['module']} {version}")
+        if primary and entry.get("requires_sources") and f"maven/{root}/{stem}-sources.jar" not in records:
+            if tool != "forge-gradle":
+                raise ValueError(f"Missing corresponding upstream sources for {module['module']} {version}")
+            path, evidence = forgegradle_source(version, folder / "maven" / root / (stem + ".jar"), folder)
+            records[path] = evidence
 
         scope = entry.get("recursive_group")
         if scope:
