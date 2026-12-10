@@ -27,6 +27,17 @@
           "coordinate": "com.mojang:text2speech:1.17.9"
         }
       ]
+    },
+    {
+      "id": "modporter-tier1-2612-neoform-compile-fasterxml-parent",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Actual Linux :createMinecraftArtifacts at ac08fd4 consumed Jackson parent. This FasterXML OSS parent POM is the sole newly missing physical root after dedup against 30 official bundles. Verify original Central checksums.",
+      "files": [
+        {
+          "coordinate": "com.fasterxml:oss-parent:68@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/68/oss-parent-68.pom"
+        }
+      ]
     }
   ]
 }
