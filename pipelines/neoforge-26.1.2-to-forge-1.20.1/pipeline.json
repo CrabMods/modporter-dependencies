@@ -26,7 +26,10 @@
       "files": {
         "com/mojang/logging/1.1.1/logging-1.1.1.jar": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c",
         "com/mojang/logging/1.1.1/logging-1.1.1.pom": "2d327888bb173152fa5fdaf7d0de780fa26aaad22a7d6144d21d0e705e526f16",
-        "com/mojang/logging/1.1.1/logging-1.1.1.module": "d24d0f25ce70e7187c4d63dfe5ae36261e06420449c023137c97a4f2cbb2a440"
+        "com/mojang/logging/1.1.1/logging-1.1.1.module": "d24d0f25ce70e7187c4d63dfe5ae36261e06420449c023137c97a4f2cbb2a440",
+        "com/mojang/logging/1.2.7/logging-1.2.7.jar": "3dc3190204bac5f4184d8405bfe1f724f73a6a15a0d3f36ec7f69e6872c1a76c",
+        "com/mojang/logging/1.2.7/logging-1.2.7.pom": "4c06f87d39b934a3cda64db22214d83bc0fcc7e420610545a87f3657f0014694",
+        "com/mojang/logging/1.2.7/logging-1.2.7.module": "b3e0fdff2406e4aae6bec3b3367a0c7067f7414983a99745f908166d9f8e98a2"
       }
     }
   ]
