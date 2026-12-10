@@ -29,45 +29,6 @@
       ]
     },
     {
-      "id": "modporter-tier1-2612-neoform-linux-natives",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Native Linux :createMinecraftArtifacts at af5a375 gets through runtime metadata. These eight exact Central natives-linux JAR classifiers are reported absent; their normal POMs and JARs were already consumed. Verify original Central checksums.",
-      "files": [
-        {
-          "coordinate": "org.lwjgl:lwjgl:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.4.1/lwjgl-3.4.1-natives-linux.jar"
-        },
-        {
-          "coordinate": "org.lwjgl:lwjgl-freetype:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-freetype/3.4.1/lwjgl-freetype-3.4.1-natives-linux.jar"
-        },
-        {
-          "coordinate": "org.lwjgl:lwjgl-glfw:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.4.1/lwjgl-glfw-3.4.1-natives-linux.jar"
-        },
-        {
-          "coordinate": "org.lwjgl:lwjgl-jemalloc:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.1/lwjgl-jemalloc-3.4.1-natives-linux.jar"
-        },
-        {
-          "coordinate": "org.lwjgl:lwjgl-openal:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-openal/3.4.1/lwjgl-openal-3.4.1-natives-linux.jar"
-        },
-        {
-          "coordinate": "org.lwjgl:lwjgl-opengl:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.4.1/lwjgl-opengl-3.4.1-natives-linux.jar"
-        },
-        {
-          "coordinate": "org.lwjgl:lwjgl-stb:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-stb/3.4.1/lwjgl-stb-3.4.1-natives-linux.jar"
-        },
-        {
-          "coordinate": "org.lwjgl:lwjgl-tinyfd:3.4.1:natives-linux",
-          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.1/lwjgl-tinyfd-3.4.1-natives-linux.jar"
-        }
-      ]
-    },
-    {
       "id": "modporter-tier1-2612-jtracy-native-runner-only",
       "pipeline": "neoforge-1.21.1-to-26.1.2",
       "note": "The same native Linux build at af5a375 reports JTracy 1.0.37 natives-linux missing; ordinary JAR/POM and publisher module are already present. Official Mojang runner-local only; verify exact original publisher pin and retain native inside runner. Do not publish to Release or dependency-input artifact.",

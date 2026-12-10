@@ -242,5 +242,10 @@
     "release": "requested-modporter-tier1-2612-neoform-runtime-initial-b54430cf2a7dc524",
     "file": "requested-modporter-tier1-2612-neoform-runtime-initial-b54430cf2a7dc524-maven.zip",
     "sha256": "fc754815872cbee7ce43f2e2a78901e7497f780c830e540e39795abfc5cbf6e6"
+  },
+  "requested-modporter-tier1-2612-neoform-linux-natives-665840928705d4d3": {
+    "release": "requested-modporter-tier1-2612-neoform-linux-natives-665840928705d4d3",
+    "file": "requested-modporter-tier1-2612-neoform-linux-natives-665840928705d4d3-maven.zip",
+    "sha256": "5042ea807c0dae1b0342c96f80e98de53b8e43fe7699814a4931ace8ce5fa6e6"
   }
 }
