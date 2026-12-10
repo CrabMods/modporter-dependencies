@@ -187,5 +187,10 @@
     "release": "requested-modporter-tier1-2612-art-plain-runtime-d3d9251f6c414fd7",
     "file": "requested-modporter-tier1-2612-art-plain-runtime-d3d9251f6c414fd7-maven.zip",
     "sha256": "6e72b48f9cf8292e8434bcf0a76a76ac6587d9515411183b7521a3176aa3d2d8"
+  },
+  "requested-modporter-tier1-2612-neoform-compile-libraries-8ea80e3e97df6b29": {
+    "release": "requested-modporter-tier1-2612-neoform-compile-libraries-8ea80e3e97df6b29",
+    "file": "requested-modporter-tier1-2612-neoform-compile-libraries-8ea80e3e97df6b29-maven.zip",
+    "sha256": "1a1a6c871604297ea3d0ae3231d9020f9436a3238124b82fb8b1125b54f784d6"
   }
 }
