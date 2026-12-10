@@ -257,5 +257,10 @@
     "release": "requested-modporter-ci-shadow-8.1.1-runtime-4434673dc0a39d56",
     "file": "requested-modporter-ci-shadow-8.1.1-runtime-4434673dc0a39d56-maven.zip",
     "sha256": "4168dad0dbced0913f1989759bd9974fee55471cc2867d0247108a9534072d0f"
+  },
+  "requested-modporter-ci-shadow-runtime-direct-parents-67e40758e61dab2d": {
+    "release": "requested-modporter-ci-shadow-runtime-direct-parents-67e40758e61dab2d",
+    "file": "requested-modporter-ci-shadow-runtime-direct-parents-67e40758e61dab2d-maven.zip",
+    "sha256": "575440b7a8aff34aab0627b7b13af1564b778b98b22c662b8c304afd3eb76f57"
   }
 }
