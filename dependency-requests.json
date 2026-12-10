@@ -26,6 +26,21 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
+    },
+    {
+      "id": "modporter-tier1-2612-nfrt31-jst",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Current public NeoForge 26.1.2 validation harness with NeoForm Runtime 2.0.31: Gradle :help passes; :compileJava fails in :createMinecraftArtifacts resolving :neoFormRuntimeExternalTools. The exact runtime manifest requests the default (unclassified) JST 2.0.11 Maven artifact. Four other tool coordinates shown by that run are already present in a verified existing bundle.",
+      "files": [
+        {
+          "coordinate": "net.neoforged.jst:jst-cli-bundle:2.0.11",
+          "url": "https://repo.maven.apache.org/maven2/net/neoforged/jst/jst-cli-bundle/2.0.11/jst-cli-bundle-2.0.11.jar"
+        },
+        {
+          "coordinate": "net.neoforged.jst:jst-cli-bundle:2.0.11@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/neoforged/jst/jst-cli-bundle/2.0.11/jst-cli-bundle-2.0.11.pom"
+        }
+      ]
     }
   ]
 }
