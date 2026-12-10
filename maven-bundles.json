@@ -267,5 +267,10 @@
     "release": "requested-modporter-ci-shadow-runtime-log4j-and-parents-03641ffc88dc461d",
     "file": "requested-modporter-ci-shadow-runtime-log4j-and-parents-03641ffc88dc461d-maven.zip",
     "sha256": "d0bec5c77f9272347569eda56785d53ef223e7a94f59a87bce7356b30bf4afa4"
+  },
+  "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727": {
+    "release": "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727",
+    "file": "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727-maven.zip",
+    "sha256": "424065d373860966e4bcc82054cbd457b702a499b3156615776076dd8436cdda"
   }
 }
