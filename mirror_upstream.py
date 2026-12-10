@@ -353,6 +353,49 @@ def publish_mirror(tool, versions, release, repository, ref):
         verify_readback(repository, release, expected)
 
 
+def locate(tool, version, repository):
+    version = exact_version(version)
+    pages = json.loads(github("api", "--paginate", "--slurp", f"repos/{repository}/releases?per_page=100"))
+    direct = release_tag(tool, [version])
+    history = f"upstream-{tool}-history-"
+    for release in (item for page in pages for item in page if not item["draft"]):
+        tag = release["tag_name"]
+        assets = {asset["name"]: asset for asset in release["assets"]}
+        if not {"PROVENANCE.json", "SHA256SUMS"} <= assets.keys():
+            continue
+        if tool == "gradle":
+            names = [f"gradle-{version}-{kind}.zip" for kind in ("bin", "all") if f"gradle-{version}-{kind}.zip" in assets]
+        else:
+            if tag != direct and not tag.startswith(history):
+                continue
+            if tag != direct:
+                request = f"Requested {tool} versions: "
+                declared = (release.get("body") or "").split("\n", 1)[0]
+                if not declared.startswith(request) or version not in declared.removeprefix(request).rstrip(".").split(", "):
+                    continue
+            names = [name for name in assets if name.endswith("-maven.zip")]
+        if not names:
+            continue
+        verification = json.loads(small_response(assets["PROVENANCE.json"]["browser_download_url"]))
+        records = verification["assets"]
+        if tool != "gradle":
+            archive = records[names[0]]
+            default_versions = [version] if tag == direct else []
+            if version not in archive.get("available_versions", default_versions):
+                continue
+            if tool == "forge-userdev":
+                names = [name for name in assets if name.endswith(("-userdev.jar", "-userdev3.jar"))] + names
+        print(json.dumps({
+            "release": release["html_url"], "version": version,
+            "sha256sums": assets["SHA256SUMS"]["browser_download_url"],
+            "provenance": assets["PROVENANCE.json"]["browser_download_url"],
+            "assets": [{"file": name, "sha256": records[name]["sha256"],
+                        "download": assets[name]["browser_download_url"]} for name in names],
+        }, indent=2))
+        return
+    raise ValueError(f"No verified mirror for {tool} {version} in {repository}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     subcommands = parser.add_subparsers(dest="command", required=True)
@@ -366,9 +409,15 @@ def main():
     publish.add_argument("--release", required=True)
     publish.add_argument("--repository", required=True)
     publish.add_argument("--source-ref", required=True)
+    lookup = subcommands.add_parser("locate", help="Find a verified Release containing an exact version")
+    lookup.add_argument("--tool", choices=CATALOG, required=True)
+    lookup.add_argument("--version", required=True)
+    lookup.add_argument("--repository", default="CrabMods/modporter-dependencies")
     args = parser.parse_args()
     if args.command == "plan":
         print(json.dumps(plan(args.tool, args.versions, [exact_version(g.strip()) for g in args.games.split(",") if g.strip()])))
+    elif args.command == "locate":
+        locate(args.tool, args.version, args.repository)
     else:
         publish_mirror(args.tool, args.versions.split(","), args.release, args.repository, args.source_ref)
 
