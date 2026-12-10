@@ -9,6 +9,7 @@ import re
 import shutil
 import subprocess
 from tempfile import TemporaryDirectory
+from time import sleep
 from urllib.error import HTTPError
 from urllib.parse import quote, urlsplit
 from urllib.request import HTTPRedirectHandler, build_opener
@@ -47,12 +48,27 @@ def check_url(url):
 
 
 def small_response(url):
-    check_url(url)
-    with build_opener(MirrorRedirects()).open(maven_request(url), timeout=30) as response:
+    with open_upstream(url, 30) as response:
         data = response.read(4_000_001)
     if len(data) > 4_000_000:
         raise ValueError(f"Upstream metadata exceeds the size limit: {url}")
     return data
+
+
+def open_upstream(url, timeout):
+    check_url(url)
+    opener = build_opener(MirrorRedirects())
+    for attempt in range(4):
+        try:
+            return opener.open(maven_request(url), timeout=timeout)
+        except HTTPError as error:
+            if error.code not in {429, 502, 503, 504} or attempt == 3:
+                raise
+            retry_after = error.headers.get("Retry-After", "")
+            delay = min(120, int(retry_after)) if retry_after.isdecimal() else 10 * (2**attempt)
+            error.close()
+            print(f"Retrying upstream HTTP {error.code} in {delay}s: {url}", flush=True)
+            sleep(delay)
 
 
 def exact_version(value):
@@ -139,7 +155,7 @@ def receive(url, target, expected=None, required=True):
     legacy = hashlib.sha1(usedforsecurity=False)
     total = 0
     try:
-        response = opener.open(maven_request(url), timeout=45)
+        response = open_upstream(url, 45)
     except HTTPError as error:
         if error.code == 404 and not required:
             return None
