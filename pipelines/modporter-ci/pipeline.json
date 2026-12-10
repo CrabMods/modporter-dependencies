@@ -9,7 +9,8 @@
     "requested-modporter-ci-shadow-8.1.1-runtime-4434673dc0a39d56",
     "requested-modporter-ci-shadow-runtime-direct-parents-67e40758e61dab2d",
     "requested-modporter-ci-shadow-runtime-log4j-and-parents-03641ffc88dc461d",
-    "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727"
+    "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727",
+    "requested-modporter-ci-ee4j-parent-1.0.6-bb978f124627bee2"
   ],
   "archives": [
     "gradle-8.14.4-bin.zip"

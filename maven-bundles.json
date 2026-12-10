@@ -272,5 +272,10 @@
     "release": "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727",
     "file": "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727-maven.zip",
     "sha256": "424065d373860966e4bcc82054cbd457b702a499b3156615776076dd8436cdda"
+  },
+  "requested-modporter-ci-ee4j-parent-1.0.6-bb978f124627bee2": {
+    "release": "requested-modporter-ci-ee4j-parent-1.0.6-bb978f124627bee2",
+    "file": "requested-modporter-ci-ee4j-parent-1.0.6-bb978f124627bee2-maven.zip",
+    "sha256": "3861fca9053ebb8db3c4dfb44240f1bf1af470aea4ecc3955e21e25199eac3a6"
   }
 }

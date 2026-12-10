@@ -1,15 +1,3 @@
 {
-  "requests": [
-    {
-      "id": "modporter-ci-ee4j-parent-1.0.6",
-      "pipeline": "modporter-ci",
-      "note": "Physically verified original published Jakarta EE API parent 9.0.0 inherited by current Shadow→Log4j model requires EE4J 1.0.6; exact version absent in producer scope. Distinct from 1.0.7. Verify original Central checksum.",
-      "files": [
-        {
-          "coordinate": "org.eclipse.ee4j:project:1.0.6@pom",
-          "url": "https://repo.maven.apache.org/maven2/org/eclipse/ee4j/project/1.0.6/project-1.0.6.pom"
-        }
-      ]
-    }
-  ]
+  "requests": []
 }
