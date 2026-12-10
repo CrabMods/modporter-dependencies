@@ -307,5 +307,15 @@
     "release": "requested-modporter-ci-guava-26-parent-chain-c429df7fbc944289",
     "file": "requested-modporter-ci-guava-26-parent-chain-c429df7fbc944289-maven.zip",
     "sha256": "06b0745c00cc054701f45ab89c27a83059e30daf9be19346aa2de060cbde858c"
+  },
+  "requested-modporter-ci-root-runtime-exact-jvm-4662945b7a938f56": {
+    "release": "requested-modporter-ci-root-runtime-exact-jvm-4662945b7a938f56",
+    "file": "requested-modporter-ci-root-runtime-exact-jvm-4662945b7a938f56-maven.zip",
+    "sha256": "c86496f77ff1d045b68c3ebcb5a68cf3078e64b753a651b7f01c090b276bc7a7"
+  },
+  "requested-modporter-ci-root-runtime-kotlin-module-metadata-7eba7a2d63a111c2": {
+    "release": "requested-modporter-ci-root-runtime-kotlin-module-metadata-7eba7a2d63a111c2",
+    "file": "requested-modporter-ci-root-runtime-kotlin-module-metadata-7eba7a2d63a111c2-maven.zip",
+    "sha256": "6d0f49fdfc59d048df2f3d89f93182176b43ed491a5a31b102723609b56f2299"
   }
 }
