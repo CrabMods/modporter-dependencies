@@ -26,25 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-neoform-production",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Exact NeoForge 26.1.2.126 validation harness. After verified JST and external tool inputs were staged, Gradle :compileJava failed in :createMinecraftArtifacts loading :neoFormRuntimeDependenciesNeoForgeClasses on this exact NeoForm version only. NeoForge userdev specifies the ZIP and its module requires neoform-dependencies capability. Official NeoForged Maven index lists all three files and publisher checksum sidecars.",
-      "files": [
-        {
-          "coordinate": "net.neoforged:neoform:26.1.2-1@zip",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/neoform/26.1.2-1/neoform-26.1.2-1.zip"
-        },
-        {
-          "coordinate": "net.neoforged:neoform:26.1.2-1@pom",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/neoform/26.1.2-1/neoform-26.1.2-1.pom"
-        },
-        {
-          "coordinate": "net.neoforged:neoform:26.1.2-1@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/neoform/26.1.2-1/neoform-26.1.2-1.module"
-        }
-      ]
     }
   ]
 }
