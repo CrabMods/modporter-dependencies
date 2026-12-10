@@ -1,3 +1,67 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-tier1-2612-neoform-runtime-closure-next",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "After staging 20 verified bundles, actual Linux :createMinecraftArtifacts --stacktrace fails on these nine new root coordinates (four are parent POM only). Do not request already-staged children again. Verify publisher checksums and preserve resolved versions.",
+      "files": [
+        {
+          "coordinate": "org.apache.commons:commons-parent:48@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/48/commons-parent-48.pom"
+        },
+        {
+          "coordinate": "org.apache.commons:commons-parent:47@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/47/commons-parent-47.pom"
+        },
+        {
+          "coordinate": "org.sonatype.oss:oss-parent:7@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/7/oss-parent-7.pom"
+        },
+        {
+          "coordinate": "org.ow2:ow2:1.5.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm:9.9.1",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm:9.9.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.7",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.7@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.pom"
+        },
+        {
+          "coordinate": "net.neoforged.javadoctor:spec:2.0.17",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/javadoctor/spec/2.0.17/spec-2.0.17.jar"
+        },
+        {
+          "coordinate": "net.neoforged.javadoctor:spec:2.0.17@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/javadoctor/spec/2.0.17/spec-2.0.17.pom"
+        },
+        {
+          "coordinate": "trove:trove:1.0.2",
+          "url": "https://repo.maven.apache.org/maven2/trove/trove/1.0.2/trove-1.0.2.jar"
+        },
+        {
+          "coordinate": "trove:trove:1.0.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/trove/trove/1.0.2/trove-1.0.2.pom"
+        },
+        {
+          "coordinate": "net.neoforged.accesstransformers:at-parser:13.0.1",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/at-parser/13.0.1/at-parser-13.0.1.jar"
+        },
+        {
+          "coordinate": "net.neoforged.accesstransformers:at-parser:13.0.1@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/at-parser/13.0.1/at-parser-13.0.1.pom"
+        }
+      ]
+    }
+  ]
 }
