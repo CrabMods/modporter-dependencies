@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 from zipfile import ZipFile, ZipInfo, is_zipfile
 
-from build_dependency_bundles import GAME_MAVEN_PREFIXES
+from build_dependency_bundles import GAME_MAVEN_PREFIXES, MOJANG_META
 from check_dependency_requests import REPOSITORY, audit, maven_member, read_provenance, read_requests, release_assets
 from dependency_intake import ORIGINS, github, render_verification_files, upload_missing, verify_readback
 from mirror_upstream import MAX_ASSET_BYTES, exact_version, receive
@@ -38,6 +38,8 @@ def source(item):
             raise ValueError("Minecraft game inputs belong in the official runner-local cache")
         relative = member.removeprefix("maven/")
         allowed = [base + relative for base in ORIGINS.values()]
+        if relative.startswith("net/neoforged/minecraft-dependencies/") and relative.endswith((".module", ".pom")):
+            allowed.append(MOJANG_META + relative)
         expected = item.get("sha256")
     else:
         member = item["asset"]

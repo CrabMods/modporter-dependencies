@@ -35,6 +35,20 @@ class PublishDependencyRequestsTests(unittest.TestCase):
             publisher.source({"coordinate": "com.mojang:logging:1.1.1", "url":
                               "https://libraries.minecraft.net/com/mojang/logging/1.1.1/logging-1.1.1.jar"})
 
+    def test_neoforge_mojang_meta_accepts_only_minecraft_dependency_metadata(self):
+        base = "https://maven.neoforged.net/mojang-meta/"
+        path = "net/neoforged/minecraft-dependencies/26.1.2/minecraft-dependencies-26.1.2"
+        for extension in ("module", "pom"):
+            item = {"coordinate": f"net.neoforged:minecraft-dependencies:26.1.2@{extension}",
+                    "url": f"{base}{path}.{extension}"}
+            self.assertEqual(publisher.source(item), (f"maven/{path}.{extension}", None))
+        with self.assertRaisesRegex(ValueError, "configured upstream"):
+            publisher.source({"coordinate": "net.neoforged:minecraft-dependencies:26.1.2",
+                              "url": f"{base}{path}.jar"})
+        with self.assertRaisesRegex(ValueError, "configured upstream"):
+            publisher.source({"coordinate": "net.neoforged:other:26.1.2@pom",
+                              "url": f"{base}net/neoforged/other/26.1.2/other-26.1.2.pom"})
+
     def test_requires_an_upstream_checksum_or_a_pinned_sha256(self):
         with patch.object(publisher, "receive", side_effect=self.download):
             with self.assertRaisesRegex(ValueError, "no checksum sidecar"):

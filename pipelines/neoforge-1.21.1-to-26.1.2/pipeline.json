@@ -22,5 +22,18 @@
   "archives": [
     "gradle-9.2.0-bin.zip",
     "gradle-9.2.1-bin.zip"
+  ],
+  "runner_maven": [
+    {
+      "url": "https://libraries.minecraft.net/",
+      "modules": [
+        "com.mojang:logging"
+      ],
+      "files": {
+        "com/mojang/logging/1.1.1/logging-1.1.1.jar": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c",
+        "com/mojang/logging/1.1.1/logging-1.1.1.pom": "2d327888bb173152fa5fdaf7d0de780fa26aaad22a7d6144d21d0e705e526f16",
+        "com/mojang/logging/1.1.1/logging-1.1.1.module": "d24d0f25ce70e7187c4d63dfe5ae36261e06420449c023137c97a4f2cbb2a440"
+      }
+    }
   ]
 }
