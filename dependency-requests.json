@@ -1,3 +1,19 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "forge-1.16.5-36.2.34-author-forgegradle-4.1.7",
+      "pipeline": "forge-1.16.5-to-1.18.2",
+      "note": "Authentic original Construct's Armory 509d429 SDK replay: Java 8, exact real Gradle 6.8.1, Forge 1.16.5-36.2.34, MCP snapshot 20210309-1.16.5. Stock buildscript classpath fails on exact ForgeGradle 4.1.7 before SDK generation. The target Forge 1.18.2-40.3.0 named SDK already passed and is not requested. Preserve original Maven bytes/metadata and any publisher checksums. No 36.2.42 or newer build-plugin substitution.",
+      "files": [
+        {
+          "coordinate": "net.minecraftforge.gradle:ForgeGradle:4.1.7",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/gradle/ForgeGradle/4.1.7/ForgeGradle-4.1.7.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge.gradle:ForgeGradle:4.1.7@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/gradle/ForgeGradle/4.1.7/ForgeGradle-4.1.7.pom"
+        }
+      ]
+    }
+  ]
 }
