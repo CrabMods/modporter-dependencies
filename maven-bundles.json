@@ -147,5 +147,10 @@
     "release": "requested-neoforge-26.1.2-minecraft-metadata-and-logging-c65a9e62f6ce7a1b",
     "file": "requested-neoforge-26.1.2-minecraft-metadata-and-logging-c65a9e62f6ce7a1b-maven.zip",
     "sha256": "773aa81c60bc2de4c7b1d0dab1cc90bb8f8a57b3f82761145bf9f9f3b6fae0c3"
+  },
+  "requested-modporter-backport-neo230-minecraft-metadata-1211-c0b58c9c1e46fcc0": {
+    "release": "requested-modporter-backport-neo230-minecraft-metadata-1211-c0b58c9c1e46fcc0",
+    "file": "requested-modporter-backport-neo230-minecraft-metadata-1211-c0b58c9c1e46fcc0-maven.zip",
+    "sha256": "e1d1f8dbe9a10111c970f58f9556732bae011bee70dab9a3b825ec77f1bd41cb"
   }
 }

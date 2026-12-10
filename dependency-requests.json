@@ -1,15 +1,3 @@
 {
-  "requests": [
-    {
-      "id": "modporter-backport-neo230-minecraft-metadata-1211",
-      "pipeline": "neoforge-26.1.2-to-forge-1.20.1",
-      "note": "Reverse first-hop with NeoForge 21.1.230 failed at :createMinecraftArtifacts while resolving neoFormRuntimeDependenciesCompileClasspath. Exact target 1.21.1 module metadata; 26.1.2 is not a substitute. Validate against the publisher checksum before mirroring.",
-      "files": [
-        {
-          "coordinate": "net.neoforged:minecraft-dependencies:1.21.1@module",
-          "url": "https://maven.neoforged.net/mojang-meta/net/neoforged/minecraft-dependencies/1.21.1/minecraft-dependencies-1.21.1.module"
-        }
-      ]
-    }
-  ]
+  "requests": []
 }

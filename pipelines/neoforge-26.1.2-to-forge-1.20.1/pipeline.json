@@ -7,7 +7,8 @@
     "neoform-runtime-2.0.18",
     "neoforge-moddev-2.0.140",
     "neoforge-21.1.230",
-    "requested-modporter-backport-neo230-compile-classpath-2aa45aaf236a32fc"
+    "requested-modporter-backport-neo230-compile-classpath-2aa45aaf236a32fc",
+    "requested-modporter-backport-neo230-minecraft-metadata-1211-c0b58c9c1e46fcc0"
   ],
   "archives": [
     "gradle-9.2.1-bin.zip",
