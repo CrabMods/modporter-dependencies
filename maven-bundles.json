@@ -282,5 +282,30 @@
     "release": "requested-modporter-ci-commons-io-junit-bom-5.7.2-8c19a0fa232d56d8",
     "file": "requested-modporter-ci-commons-io-junit-bom-5.7.2-8c19a0fa232d56d8-maven.zip",
     "sha256": "b35e9ee9d7615e9d02add9518435116b094813757c827cd63e2a79433b3606b0"
+  },
+  "requested-modporter-ci-javaparser-3.28.2-d3ac216153c2fefe": {
+    "release": "requested-modporter-ci-javaparser-3.28.2-d3ac216153c2fefe",
+    "file": "requested-modporter-ci-javaparser-3.28.2-d3ac216153c2fefe-maven.zip",
+    "sha256": "23fe60c31eb80bef3f3599dcf9eac591faa99d533198afc7d7fa2a4f6f6cba85"
+  },
+  "requested-modporter-ci-javaparser-3.28.2-direct-db61dce0d5621bbf": {
+    "release": "requested-modporter-ci-javaparser-3.28.2-direct-db61dce0d5621bbf",
+    "file": "requested-modporter-ci-javaparser-3.28.2-direct-db61dce0d5621bbf-maven.zip",
+    "sha256": "ac84410a37d3c7898f46acc217f5eed365555b32ed5743c8503064f26a8b3707"
+  },
+  "requested-modporter-ci-guava-33.6.0-jre-runtime-241afdedb7f3c453": {
+    "release": "requested-modporter-ci-guava-33.6.0-jre-runtime-241afdedb7f3c453",
+    "file": "requested-modporter-ci-guava-33.6.0-jre-runtime-241afdedb7f3c453-maven.zip",
+    "sha256": "93f0af91a169b93d08adb7a434d5fb248f985b59c729e1088f5572712a2fb0ad"
+  },
+  "requested-modporter-ci-guava-runtime-parents-07da4a6561190c6f": {
+    "release": "requested-modporter-ci-guava-runtime-parents-07da4a6561190c6f",
+    "file": "requested-modporter-ci-guava-runtime-parents-07da4a6561190c6f-maven.zip",
+    "sha256": "140e6341b6bc86f21da1cd6cead37cbe5d31ba9c85786fd6b4fabeac6eacbec6"
+  },
+  "requested-modporter-ci-guava-26-parent-chain-c429df7fbc944289": {
+    "release": "requested-modporter-ci-guava-26-parent-chain-c429df7fbc944289",
+    "file": "requested-modporter-ci-guava-26-parent-chain-c429df7fbc944289-maven.zip",
+    "sha256": "06b0745c00cc054701f45ab89c27a83059e30daf9be19346aa2de060cbde858c"
   }
 }

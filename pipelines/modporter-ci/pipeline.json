@@ -11,7 +11,12 @@
     "requested-modporter-ci-shadow-runtime-log4j-and-parents-03641ffc88dc461d",
     "requested-modporter-ci-log4j-2.20-imported-bom-parents-c4b58a5ed15ac727",
     "requested-modporter-ci-ee4j-parent-1.0.6-bb978f124627bee2",
-    "requested-modporter-ci-commons-io-junit-bom-5.7.2-8c19a0fa232d56d8"
+    "requested-modporter-ci-commons-io-junit-bom-5.7.2-8c19a0fa232d56d8",
+    "requested-modporter-ci-javaparser-3.28.2-d3ac216153c2fefe",
+    "requested-modporter-ci-javaparser-3.28.2-direct-db61dce0d5621bbf",
+    "requested-modporter-ci-guava-33.6.0-jre-runtime-241afdedb7f3c453",
+    "requested-modporter-ci-guava-runtime-parents-07da4a6561190c6f",
+    "requested-modporter-ci-guava-26-parent-chain-c429df7fbc944289"
   ],
   "archives": [
     "gradle-8.14.4-bin.zip"
