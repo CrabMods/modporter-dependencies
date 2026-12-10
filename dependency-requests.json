@@ -1,20 +1,3 @@
 {
-  "requests": [
-    {
-      "id": "modporter-fabric-loader-0192-mixin",
-      "pipeline": "fabric-1.20.1-to-26.1.2",
-      "note": "Exact Fabric Loader 0.19.2 common Mixin dependency for the target 26.1.2 Fabric route. JAR digest from Loader installer metadata; verify POM against the published Fabric Maven sidecar.",
-      "files": [
-        {
-          "coordinate": "net.fabricmc:sponge-mixin:0.17.2+mixin.0.8.7",
-          "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.2%2Bmixin.0.8.7/sponge-mixin-0.17.2%2Bmixin.0.8.7.jar",
-          "sha256": "95cef6aebd9da1559cf9c4624eafae2ce1242d0167e3587d5d62c488e45b6999"
-        },
-        {
-          "coordinate": "net.fabricmc:sponge-mixin:0.17.2+mixin.0.8.7@pom",
-          "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.2%2Bmixin.0.8.7/sponge-mixin-0.17.2%2Bmixin.0.8.7.pom"
-        }
-      ]
-    }
-  ]
+  "requests": []
 }

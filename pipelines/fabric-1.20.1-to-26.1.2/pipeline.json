@@ -3,7 +3,11 @@
   "source": "fabric@1.20.1",
   "via": "fabric@1.21.1",
   "target": "fabric@26.1.2",
-  "maven_bundles": ["fabric-loom-1.8.13", "fabric-loom-1.14.4"],
+  "maven_bundles": [
+    "fabric-loom-1.8.13",
+    "fabric-loom-1.14.4",
+    "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8"
+  ],
   "archives": [
     "gradle-8.10.2-bin.zip",
     "gradle-8.14.4-bin.zip",

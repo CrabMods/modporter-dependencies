@@ -127,5 +127,10 @@
     "release": "requested-forge-1.18.2-40.3.0-modules-userdev-resolver-0d65a0668d3eecdb",
     "file": "requested-forge-1.18.2-40.3.0-modules-userdev-resolver-0d65a0668d3eecdb-maven.zip",
     "sha256": "719c16e6facdafcfd1a4782de7a3880dd186ee64d2f3938fec9fddabaa3a1fc6"
+  },
+  "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8": {
+    "release": "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8",
+    "file": "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8-maven.zip",
+    "sha256": "36641a362faec913fbb2dba7b985bf2ed8b0eac4bef2b0db0e8ed01113a0ff5e"
   }
 }
