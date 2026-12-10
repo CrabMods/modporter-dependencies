@@ -1,3 +1,434 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-tier1-2612-neoform-compile-libraries",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Actual Linux :createMinecraftArtifacts passed externalTools and next fails in neoFormRuntimeDependenciesCompileClasspath. The exact official graph reports these unclassified libraries absent in the local 23-bundle repository. Verify authentic publisher checksums; do not add native classifiers or choose substitute versions.",
+      "files": [
+        {
+          "coordinate": "com.electronwill.night-config:core:3.8.3",
+          "url": "https://repo.maven.apache.org/maven2/com/electronwill/night-config/core/3.8.3/core-3.8.3.jar"
+        },
+        {
+          "coordinate": "com.electronwill.night-config:core:3.8.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/electronwill/night-config/core/3.8.3/core-3.8.3.pom"
+        },
+        {
+          "coordinate": "com.electronwill.night-config:toml:3.8.3",
+          "url": "https://repo.maven.apache.org/maven2/com/electronwill/night-config/toml/3.8.3/toml-3.8.3.jar"
+        },
+        {
+          "coordinate": "com.electronwill.night-config:toml:3.8.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/electronwill/night-config/toml/3.8.3/toml-3.8.3.pom"
+        },
+        {
+          "coordinate": "net.jodah:typetools:0.6.3",
+          "url": "https://repo.maven.apache.org/maven2/net/jodah/typetools/0.6.3/typetools-0.6.3.jar"
+        },
+        {
+          "coordinate": "net.jodah:typetools:0.6.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/jodah/typetools/0.6.3/typetools-0.6.3.pom"
+        },
+        {
+          "coordinate": "net.minecrell:terminalconsoleappender:1.3.0",
+          "url": "https://repo.maven.apache.org/maven2/net/minecrell/terminalconsoleappender/1.3.0/terminalconsoleappender-1.3.0.jar"
+        },
+        {
+          "coordinate": "net.minecrell:terminalconsoleappender:1.3.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/minecrell/terminalconsoleappender/1.3.0/terminalconsoleappender-1.3.0.pom"
+        },
+        {
+          "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar"
+        },
+        {
+          "coordinate": "com.google.code.findbugs:jsr305:3.0.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom"
+        },
+        {
+          "coordinate": "ca.weblite:java-objc-bridge:1.1",
+          "url": "https://repo.maven.apache.org/maven2/ca/weblite/java-objc-bridge/1.1/java-objc-bridge-1.1.jar"
+        },
+        {
+          "coordinate": "ca.weblite:java-objc-bridge:1.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/ca/weblite/java-objc-bridge/1.1/java-objc-bridge-1.1.pom"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-api:2.25.2",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.jar"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-api:2.25.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.pom"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-core:2.25.2",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-core:2.25.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.pom"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-slf4j2-impl:2.25.2",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.jar"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-slf4j2-impl:2.25.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.pom"
+        },
+        {
+          "coordinate": "com.google.guava:guava:33.5.0-jre",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar"
+        },
+        {
+          "coordinate": "com.google.guava:guava:33.5.0-jre@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.pom"
+        },
+        {
+          "coordinate": "com.google.guava:failureaccess:1.0.3",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar"
+        },
+        {
+          "coordinate": "com.google.guava:failureaccess:1.0.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.pom"
+        },
+        {
+          "coordinate": "com.google.code.gson:gson:2.13.2",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar"
+        },
+        {
+          "coordinate": "com.google.code.gson:gson:2.13.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.13.2/gson-2.13.2.pom"
+        },
+        {
+          "coordinate": "org.apache.commons:commons-lang3:3.19.0",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar"
+        },
+        {
+          "coordinate": "org.apache.commons:commons-lang3:3.19.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.pom"
+        },
+        {
+          "coordinate": "org.apache.commons:commons-compress:1.28.0",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar"
+        },
+        {
+          "coordinate": "org.apache.commons:commons-compress:1.28.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.pom"
+        },
+        {
+          "coordinate": "org.slf4j:slf4j-api:2.0.17",
+          "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar"
+        },
+        {
+          "coordinate": "org.slf4j:slf4j-api:2.0.17@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.pom"
+        },
+        {
+          "coordinate": "at.yawk.lz4:lz4-java:1.10.1",
+          "url": "https://repo.maven.apache.org/maven2/at/yawk/lz4/lz4-java/1.10.1/lz4-java-1.10.1.jar"
+        },
+        {
+          "coordinate": "at.yawk.lz4:lz4-java:1.10.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/at/yawk/lz4/lz4-java/1.10.1/lz4-java-1.10.1.pom"
+        },
+        {
+          "coordinate": "com.azure:azure-json:1.4.0",
+          "url": "https://repo.maven.apache.org/maven2/com/azure/azure-json/1.4.0/azure-json-1.4.0.jar"
+        },
+        {
+          "coordinate": "com.azure:azure-json:1.4.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/azure/azure-json/1.4.0/azure-json-1.4.0.pom"
+        },
+        {
+          "coordinate": "com.github.oshi:oshi-core:6.9.0",
+          "url": "https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar"
+        },
+        {
+          "coordinate": "com.github.oshi:oshi-core:6.9.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.pom"
+        },
+        {
+          "coordinate": "com.ibm.icu:icu4j:77.1",
+          "url": "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/77.1/icu4j-77.1.jar"
+        },
+        {
+          "coordinate": "com.ibm.icu:icu4j:77.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/77.1/icu4j-77.1.pom"
+        },
+        {
+          "coordinate": "com.microsoft.azure:msal4j:1.23.1",
+          "url": "https://repo.maven.apache.org/maven2/com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.jar"
+        },
+        {
+          "coordinate": "com.microsoft.azure:msal4j:1.23.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.pom"
+        },
+        {
+          "coordinate": "commons-codec:commons-codec:1.19.0",
+          "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar"
+        },
+        {
+          "coordinate": "commons-codec:commons-codec:1.19.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.pom"
+        },
+        {
+          "coordinate": "commons-io:commons-io:2.20.0",
+          "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar"
+        },
+        {
+          "coordinate": "commons-io:commons-io:2.20.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-buffer:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-buffer:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-codec-base:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-codec-base:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-codec-compression:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-codec-compression:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-codec-http:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-codec-http:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-common:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-common:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-handler:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-handler:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-resolver:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-resolver:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-classes-epoll:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-classes-epoll:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-classes-kqueue:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-classes-kqueue:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-native-unix-common:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-transport-native-unix-common:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-transport:4.2.7.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-transport:4.2.7.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.pom"
+        },
+        {
+          "coordinate": "it.unimi.dsi:fastutil:8.5.18",
+          "url": "https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar"
+        },
+        {
+          "coordinate": "it.unimi.dsi:fastutil:8.5.18@pom",
+          "url": "https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.pom"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna:5.17.0",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna:5.17.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.pom"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna-platform:5.17.0",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna-platform:5.17.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.pom"
+        },
+        {
+          "coordinate": "net.sf.jopt-simple:jopt-simple:5.0.4",
+          "url": "https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar"
+        },
+        {
+          "coordinate": "net.sf.jopt-simple:jopt-simple:5.0.4@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.pom"
+        },
+        {
+          "coordinate": "org.jcraft:jorbis:0.0.17",
+          "url": "https://repo.maven.apache.org/maven2/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar"
+        },
+        {
+          "coordinate": "org.jcraft:jorbis:0.0.17@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.pom"
+        },
+        {
+          "coordinate": "org.joml:joml:1.10.8",
+          "url": "https://repo.maven.apache.org/maven2/org/joml/joml/1.10.8/joml-1.10.8.jar"
+        },
+        {
+          "coordinate": "org.joml:joml:1.10.8@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/joml/joml/1.10.8/joml-1.10.8.pom"
+        },
+        {
+          "coordinate": "org.jspecify:jspecify:1.0.0",
+          "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar"
+        },
+        {
+          "coordinate": "org.jspecify:jspecify:1.0.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.4.1/lwjgl-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.4.1/lwjgl-3.4.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-freetype:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-freetype/3.4.1/lwjgl-freetype-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-freetype:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-freetype/3.4.1/lwjgl-freetype-3.4.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-glfw:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.4.1/lwjgl-glfw-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-glfw:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.4.1/lwjgl-glfw-3.4.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-jemalloc:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.1/lwjgl-jemalloc-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-jemalloc:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-jemalloc/3.4.1/lwjgl-jemalloc-3.4.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-openal:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-openal/3.4.1/lwjgl-openal-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-openal:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-openal/3.4.1/lwjgl-openal-3.4.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-opengl:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.4.1/lwjgl-opengl-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-opengl:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.4.1/lwjgl-opengl-3.4.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-stb:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-stb/3.4.1/lwjgl-stb-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-stb:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-stb/3.4.1/lwjgl-stb-3.4.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-tinyfd:3.4.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.1/lwjgl-tinyfd-3.4.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-tinyfd:3.4.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-tinyfd/3.4.1/lwjgl-tinyfd-3.4.1.pom"
+        },
+        {
+          "coordinate": "net.neoforged:bus:8.0.5",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/bus/8.0.5/bus-8.0.5.jar"
+        },
+        {
+          "coordinate": "net.neoforged:bus:8.0.5@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/bus/8.0.5/bus-8.0.5.pom"
+        }
+      ]
+    },
+    {
+      "id": "modporter-tier1-2612-neoform-mojang-compile-runner",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "Actual Linux :createMinecraftArtifacts reached neoFormRuntimeDependenciesCompileClasspath; these exact Mojang libraries are missing. Official libraries.minecraft.net and runner-local staging only; never publish or redistribute, including their metadata. Verify the exact files and SHA-256 before extending the runner pins; keep the existing distinct logging:1.1.1.",
+      "files": [
+        {
+          "coordinate": "com.mojang:logging:1.6.11"
+        },
+        {
+          "coordinate": "com.mojang:authlib:7.0.63"
+        },
+        {
+          "coordinate": "com.mojang:brigadier:1.3.10"
+        },
+        {
+          "coordinate": "com.mojang:datafixerupper:9.0.19"
+        },
+        {
+          "coordinate": "com.mojang:jtracy:1.0.37"
+        },
+        {
+          "coordinate": "com.mojang:blocklist:1.0.10"
+        },
+        {
+          "coordinate": "com.mojang:patchy:2.2.10"
+        },
+        {
+          "coordinate": "com.mojang:text2speech:1.18.11"
+        }
+      ]
+    }
+  ]
 }
