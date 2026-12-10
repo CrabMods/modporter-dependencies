@@ -26,6 +26,41 @@
           "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-parent/3.28.2/javaparser-parent-3.28.2.pom"
         }
       ]
+    },
+    {
+      "id": "modporter-ci-javaparser-3.28.2-direct",
+      "pipeline": "modporter-ci",
+      "note": "Source of truth published JavaParser Core/Solver and parent 3.28.2 POMs declare these exact ordinary active dependencies/import; physically absent in both current repos. Verify original Central hashes; no optional/test artifacts.",
+      "files": [
+        {
+          "coordinate": "org.javassist:javassist:3.31.0-GA@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.31.0-GA/javassist-3.31.0-GA.pom"
+        },
+        {
+          "coordinate": "org.javassist:javassist:3.31.0-GA",
+          "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.31.0-GA/javassist-3.31.0-GA.jar"
+        },
+        {
+          "coordinate": "com.google.guava:guava:33.6.0-jre@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.pom"
+        },
+        {
+          "coordinate": "com.google.guava:guava:33.6.0-jre",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.jar"
+        },
+        {
+          "coordinate": "org.checkerframework:checker-qual:3.55.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.55.1/checker-qual-3.55.1.pom"
+        },
+        {
+          "coordinate": "org.checkerframework:checker-qual:3.55.1",
+          "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.55.1/checker-qual-3.55.1.jar"
+        },
+        {
+          "coordinate": "org.junit:junit-bom:5.14.4@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom"
+        }
+      ]
     }
   ]
 }
