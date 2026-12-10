@@ -326,7 +326,9 @@ def verified_maven_version(tool, version, folder):
     for module in entry.get("additional", ()):
         module_files(module, version)
     for marker in entry.get("markers", ()):
-        candidates = tuple(dict.fromkeys((entry["primary"]["origin"], "https://plugins.gradle.org/m2/")))
+        candidates = (entry["primary"]["origin"],)
+        if tool != "forge-gradle":
+            candidates = tuple(dict.fromkeys((*candidates, "https://plugins.gradle.org/m2/")))
         for origin in candidates:
             path = f"maven/{marker.replace('.', '/')}/{marker}.gradle.plugin/{version}/{marker}.gradle.plugin-{version}.pom"
             module_files({"group": marker, "module": f"{marker}.gradle.plugin", "origin": origin}, version)
