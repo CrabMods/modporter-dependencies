@@ -1,3 +1,55 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-shadow-runtime-direct-parents",
+      "pipeline": "modporter-ci",
+      "note": "After actual current producer classpath failure, original published Shadow runtime dependency POM and authoritative original owner tags identify these concrete ordinary missing direct dependencies or POM parents. No optional/test or excluded ASM variants; verify original Central checksums and deduplicate against current profile.",
+      "files": [
+        {
+          "coordinate": "org.ow2:ow2:1.5.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.4@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.4/asm-tree-9.4.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.4",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.4/asm-tree-9.4.jar"
+        },
+        {
+          "coordinate": "org.apache.commons:commons-parent:52@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/52/commons-parent-52.pom"
+        },
+        {
+          "coordinate": "org.apache.ant:ant-parent:1.10.13@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/ant/ant-parent/1.10.13/ant-parent-1.10.13.pom"
+        },
+        {
+          "coordinate": "org.apache.ant:ant-launcher:1.10.13@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/ant/ant-launcher/1.10.13/ant-launcher-1.10.13.pom"
+        },
+        {
+          "coordinate": "org.apache.ant:ant-launcher:1.10.13",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/ant/ant-launcher/1.10.13/ant-launcher-1.10.13.jar"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-api:2.20.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.20.0/log4j-api-2.20.0.pom"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j-api:2.20.0",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.20.0/log4j-api-2.20.0.jar"
+        },
+        {
+          "coordinate": "org.apache.logging.log4j:log4j:2.20.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j/2.20.0/log4j-2.20.0.pom"
+        },
+        {
+          "coordinate": "org.apache.logging:logging-parent:7@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/logging/logging-parent/7/logging-parent-7.pom"
+        }
+      ]
+    }
+  ]
 }
