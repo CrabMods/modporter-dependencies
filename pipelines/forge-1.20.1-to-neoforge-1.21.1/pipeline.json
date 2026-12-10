@@ -1,6 +1,7 @@
 {
   "source": "forge@1.20.1",
   "target": "neoforge@1.21.1",
+  "maven_bundles": ["foojay-1.0.0", "neoforge-moddev-2.0.140", "neoforge-21.1.230"],
   "archives": [
     "forge-1.20.1-47.1.33-mdk.zip",
     "forge-1.20.1-47.1.33-installer.jar",

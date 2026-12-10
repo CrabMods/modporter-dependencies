@@ -19,6 +19,9 @@ inputs:
   directory:
     description: Archive output directory for fetch
     default: ""
+  inputs-directory:
+    description: Reuse inputs downloaded from a verified workflow artifact during prepare
+    default: ""
   archives:
     description: Space-separated names of pinned archives for fetch
     default: ""
@@ -36,6 +39,7 @@ runs:
         DEPENDENCIES_WRAPPER: ${{ inputs.wrapper }}
         DEPENDENCIES_CENTRAL: ${{ inputs.central }}
         DEPENDENCIES_DIRECTORY: ${{ inputs.directory }}
+        DEPENDENCIES_INPUTS_DIRECTORY: ${{ inputs.inputs-directory }}
         DEPENDENCIES_ARCHIVES: ${{ inputs.archives }}
         DEPENDENCIES_OUTPUT: ${{ inputs.output }}
       run: |
@@ -47,6 +51,9 @@ runs:
               wrappers=(--wrapper "$DEPENDENCIES_WRAPPER")
             else
               wrappers=(--project "$DEPENDENCIES_PROJECT")
+            fi
+            if [[ -n "$DEPENDENCIES_INPUTS_DIRECTORY" ]]; then
+              wrappers+=(--inputs-dir "$DEPENDENCIES_INPUTS_DIRECTORY" --archive-cache "$DEPENDENCIES_INPUTS_DIRECTORY")
             fi
             python -B "$script" prepare --pipeline "$DEPENDENCIES_PIPELINE" "${wrappers[@]}" \
               --gradle-home "$gradle_home" --central "$DEPENDENCIES_CENTRAL"

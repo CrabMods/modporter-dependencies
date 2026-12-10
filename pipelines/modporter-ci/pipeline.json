@@ -3,6 +3,7 @@
   "wrappers": [
     "gradle/wrapper/gradle-wrapper.properties"
   ],
+  "maven_bundles": ["kotlin-1.9.22"],
   "archives": [
     "gradle-8.14.4-bin.zip"
   ]

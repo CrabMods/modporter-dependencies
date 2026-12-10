@@ -20,6 +20,8 @@ The setup keeps each wrapper's Gradle version and original URL. It checks the di
 
 [The CrabMods Gradle release](https://github.com/CrabMods/modporter-dependencies/releases/tag/gradle-distributions-v1) serves the original Gradle 8.14.4, 9.2.0, and 9.2.1 binary ZIPs. The bootstrap tries those assets before upstreams and verifies them against Gradle's published SHA-256. Each ZIP keeps Gradle's original license and notices.
 
+Gradle 8.10.2 has [its own release](https://github.com/CrabMods/modporter-dependencies/releases/tag/gradle-8.10.2). The other pinned distributions are in the [Gradle archive catalog release](https://github.com/CrabMods/modporter-dependencies/releases/tag/gradle-catalog-v2). Maven bundles have one release per tool and version. See [maven-bundles.json](maven-bundles.json) for the exact package names and checksums.
+
 The Gradle init script chooses Maven Central and Plugin Portal routes using known Kotlin 1.9.22 metadata. Gradle then resolves the plugin marker, implementation, and transitive dependencies through those repositories. For runners with distinct network policies, use `--central official|google` or `--portal official|aliyun` to select a route explicitly. Loader and mod repositories remain declared by their respective builds.
 
 ## Prepare a Forge sample
@@ -58,3 +60,16 @@ To download a specific mod's Gradle graph, prepare its Wrapper with an isolated 
 ```
 
 Give concurrent projects separate project-cache and build-output paths. Run the same task with `--offline` to verify the cached graph. Use `-Dmodporter.prefetch.mavenPath=/path/to/local/maven` to include a verified local Maven repository, such as a team's unpublished port artifacts.
+
+## Request or prepare dependencies in GitHub Actions
+
+Run **Prepare dependencies** with a pipeline name or Maven bundle name. It restores matching cached inputs, verifies them against the checksums in Git, and uploads a `dependency-inputs` artifact. A developer restricted to Actions artifact downloads can import this output with the run ID and reuse its ZIPs and Maven files.
+
+```sh
+gh workflow run prepare-dependencies.yml -R CrabMods/modporter-dependencies -f maven_bundle=kotlin-1.9.22
+gh run download RUN_ID -R CrabMods/modporter-dependencies -n dependency-inputs -D dependency-inputs
+```
+
+For a missing Maven coordinate, run **Prepare dependencies** with its origin and exact coordinate. For a Maven POM or Gradle module descriptor, append `@pom` or `@module`. The run checks the upstream file and returns its URL, size, and SHA-256 as a receipt. Add approved files to a pipeline manifest and pin their exact names and checksums in [dependency-release-plans.json](dependency-release-plans.json) before promoting them. Use **Release approved dependencies** with the approved release key and a run containing the files. It reuses matching Release attachments and verifies their digests after upload.
+
+Pass `inputs-directory: dependency-inputs` to the composite Action to reuse the downloaded artifact. With the Python CLI, use `--inputs-dir dependency-inputs --archive-cache dependency-inputs` with the project's Wrapper and Gradle home. Reproduce the exact Wrapper, settings plugins and build plugins on an empty cache when adding a coverage claim. Offline execution also requires the project's full build and game input graph.

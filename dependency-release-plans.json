@@ -1,0 +1,65 @@
+{
+  "kotlin-1.9.22": {
+    "kotlin-1.9.22-maven.zip": "b04089915e44c4303b7785236f75bfd87d2bc60f4802f464f9f97be6598429c2"
+  },
+  "foojay-1.0.0": {
+    "foojay-1.0.0-maven.zip": "2db11507c2915045bd48871557e540f905bf9f0f364566391905202c0c2c8be0"
+  },
+  "fabric-loom-1.8.13": {
+    "fabric-loom-1.8.13-maven.zip": "9d25cc99824ecb6ecaa536d4446e006e9317b7aeecc9f9aa3dc39bc82b683f49"
+  },
+  "fabric-loom-1.14.4": {
+    "fabric-loom-1.14.4-maven.zip": "9d6a6ab7799323263b384ca24752eb325b953d739ed53b7ca9e65ac0fd8e6502"
+  },
+  "neoforge-moddev-2.0.140": {
+    "neoforge-moddev-2.0.140-maven.zip": "bdb7220847c2466ffc18d0377a7d24051a370228e8266c8c85ae8f8aec001d1d"
+  },
+  "neoforge-21.1.230": {
+    "neoforge-21.1.230-maven.zip": "6a2de161a05d175438567be59f23261f74734988235c11d4e5cbfcb2b9a08964"
+  },
+  "gradle-8.10.2": {
+    "gradle-8.10.2-all.zip": "2ab88d6de2c23e6adae7363ae6e29cbdd2a709e992929b48b6530fd0c7133bd6",
+    "gradle-8.10.2-bin.zip": "31c55713e40233a8303827ceb42ca48a47267a0ad4bab9177123121e71524c26"
+  },
+  "gradle-catalog-v2": {
+    "gradle-2.0-all.zip": "11c32ed95c0ed44e091154391d69008ac5ec25ad897bc881547e6942a03aeb13",
+    "gradle-2.0-bin.zip": "a1eb880c8755333c4d33c4351b269bebe517002532d3142c0b6164c9e8c081c3",
+    "gradle-2.14.1-all.zip": "88a910cdf2e03ebbb5fe90f7ecf534fc9ac22e12112dc9a2fee810c598a76091",
+    "gradle-2.14.1-bin.zip": "cfc61eda71f2d12a572822644ce13d2919407595c2aec3e3566d2aab6f97ef39",
+    "gradle-2.7-all.zip": "2ba0aaa11a3e96ec0af31d532d808e1f09cc6dcad0954e637902a1ab544b9e60",
+    "gradle-2.7-bin.zip": "cde43b90945b5304c43ee36e58aab4cc6fb3a3d5f9bd9449bb1709a68371cb06",
+    "gradle-4.10.3-all.zip": "336b6898b491f6334502d8074a6b8c2d73ed83b92123106bd4bf837f04111043",
+    "gradle-4.10.3-bin.zip": "8626cbf206b4e201ade7b87779090690447054bc93f052954c78480fa6ed186e",
+    "gradle-4.9-all.zip": "39e2d5803bbd5eaf6c8efe07067b0e5a00235e8c71318642b2ed262920b27721",
+    "gradle-4.9-bin.zip": "e66e69dce8173dd2004b39ba93586a184628bc6c28461bc771d6835f7f9b0d28",
+    "gradle-6.8.1-all.zip": "3db89524a3981819ff28c3f979236c1274a726e146ced0c8a2020417f9bc0782",
+    "gradle-6.8.1-bin.zip": "fd591a34af7385730970399f473afabdb8b28d57fd97d6625c388d090039d6fd",
+    "gradle-6.9.4-all.zip": "84b50e7b380e9dc9bbc81e30a8eb45371527010cf670199596c86875f774b8b0",
+    "gradle-6.9.4-bin.zip": "3e240228538de9f18772a574e99a0ba959e83d6ef351014381acd9631781389a",
+    "gradle-7.3.3-all.zip": "c9490e938b221daf0094982288e4038deed954a3f12fb54cbf270ddf4e37d879",
+    "gradle-7.3.3-bin.zip": "b586e04868a22fd817c8971330fec37e298f3242eb85c374181b12d637f80302",
+    "gradle-7.4.2-all.zip": "e6d864e3b5bc05cc62041842b306383fc1fefcec359e70cebb1d470a6094ca82",
+    "gradle-7.4.2-bin.zip": "29e49b10984e585d8118b7d0bc452f944e386458df27371b49b4ac1dec4b7fda",
+    "gradle-7.5.1-all.zip": "db9c8211ed63f61f60292c69e80d89196f9eb36665e369e7f00ac4cc841c2219",
+    "gradle-7.5.1-bin.zip": "f6b8596b10cce501591e92f229816aa4046424f3b24d771751b06779d58c8ec4",
+    "gradle-7.6.4-all.zip": "fe696c020f241a5f69c30f763c5a7f38eec54b490db19cd2b0962dda420d7d12",
+    "gradle-7.6.4-bin.zip": "bed1da33cca0f557ab13691c77f38bb67388119e4794d113e051039b80af9bb1",
+    "gradle-8.1.1-all.zip": "5625a0ae20fe000d9225d000b36909c7a0e0e8dda61c19b12da769add847c975",
+    "gradle-8.1.1-bin.zip": "e111cb9948407e26351227dabce49822fb88c37ee72f1d1582a69c68af2e702f",
+    "gradle-8.11.1-all.zip": "89d4e70e4e84e2d2dfbb63e4daa53e21b25017cc70c37e4eea31ee51fb15098a",
+    "gradle-8.11.1-bin.zip": "f397b287023acdba1e9f6fc5ea72d22dd63669d59ed4a289a29b1a76eee151c6",
+    "gradle-8.12-all.zip": "7ebdac923867a3cec0098302416d1e3c6c0c729fc4e2e05c10637a8af33a76c5",
+    "gradle-8.12-bin.zip": "7a00d51fb93147819aab76024feece20b6b84e420694101f276be952e08bef03",
+    "gradle-8.14.3-all.zip": "ed1a8d686605fd7c23bdf62c7fc7add1c5b23b2bbc3721e661934ef4a4911d7c",
+    "gradle-8.14.3-bin.zip": "bd71102213493060956ec229d946beee57158dbd89d0e62b91bca0fa2c5f3531",
+    "gradle-8.14.4-all.zip": "e571f9dc2cafeabaf6319756838042bb27c3c1aad307d41c1400cb12dec7b9e0",
+    "gradle-8.4-all.zip": "f2b9ed0faf8472cbe469255ae6c86eddb77076c75191741b4a462f33128dd419",
+    "gradle-8.4-bin.zip": "3e1af3ae886920c3ac87f7a91f816c0c7c436f276a6eefdb3da152100fef72ae",
+    "gradle-8.8-all.zip": "f8b4f4772d302c8ff580bc40d0f56e715de69b163546944f787c87abf209c961",
+    "gradle-8.8-bin.zip": "a4b4158601f8636cdeeab09bd76afb640030bb5b144aafe261a5e8af027dc612",
+    "gradle-8.9-all.zip": "258e722ec21e955201e31447b0aed14201765a3bfbae296a46cf60b70e66db70",
+    "gradle-8.9-bin.zip": "d725d707bfabd4dfdc958c624003b3c80accc03f7037b5122c4b1d0ef15cecab",
+    "gradle-9.2.0-all.zip": "16f2b95838c1ddcf7242b1c39e7bbbb43c842f1f1a1a0dc4959b6d4d68abcac3",
+    "gradle-9.2.1-all.zip": "f86344275d1b194688dd330abf9f6f2344cd02872ffee035f2d1ea2fd60cf7f3"
+  }
+}

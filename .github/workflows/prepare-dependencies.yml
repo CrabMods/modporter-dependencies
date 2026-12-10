@@ -1,0 +1,72 @@
+name: Prepare dependencies
+run-name: Prepare ${{ inputs.coordinate || inputs.pipeline || inputs.maven_bundle }}
+on:
+  workflow_dispatch:
+    inputs:
+      pipeline:
+        description: Pipeline directory to download
+        type: string
+      maven_bundle:
+        description: Approved Maven bundle to download
+        type: string
+      coordinate:
+        description: Exact Maven coordinate to inspect, including classifier or extension if needed
+        type: string
+      origin:
+        description: Repository for a coordinate request
+        type: choice
+        options: [central, fabric, forge, neoforge, openmods, plugin-portal]
+        default: central
+      sha256:
+        description: Expected SHA-256 for a coordinate, when known
+        type: string
+permissions:
+  contents: read
+jobs:
+  prepare:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Restore approved dependency files
+        if: inputs.coordinate == '' && (inputs.pipeline != '' || inputs.maven_bundle != '')
+        uses: actions/cache@v5
+        with:
+          path: ${{ runner.temp }}/dependency-inputs
+          key: dependency-inputs-v1-${{ inputs.pipeline }}-${{ inputs.maven_bundle }}-${{ hashFiles('archives.json', 'maven-bundles.json', 'pipelines/*/pipeline.json') }}
+      - name: Prepare selected inputs or verify a candidate
+        env:
+          PROFILE: ${{ inputs.pipeline }}
+          BUNDLE: ${{ inputs.maven_bundle }}
+          COORDINATE: ${{ inputs.coordinate }}
+          ORIGIN: ${{ inputs.origin }}
+          SHA256: ${{ inputs.sha256 }}
+        run: |
+          if [[ -n "$COORDINATE" ]]; then
+            if [[ -n "$PROFILE" || -n "$BUNDLE" ]]; then
+              echo 'Submit either a coordinate request or an approved pipeline/bundle.'
+              exit 1
+            fi
+            python -B dependency_intake.py request --origin "$ORIGIN" --coordinate "$COORDINATE" \
+              --sha256 "$SHA256" --output "$RUNNER_TEMP/dependency-inputs/coordinate.json"
+          else
+            arguments=()
+            if [[ -n "$PROFILE" ]]; then arguments+=(--pipeline "$PROFILE"); fi
+            if [[ -n "$BUNDLE" ]]; then arguments+=(--maven-bundle "$BUNDLE"); fi
+            python -B modporter_dependencies.py fetch --directory "$RUNNER_TEMP/dependency-inputs" "${arguments[@]}"
+          fi
+      - name: Upload approved inputs or coordinate receipt
+        uses: actions/upload-artifact@v7
+        with:
+          name: dependency-inputs
+          path: |
+            ${{ runner.temp }}/dependency-inputs/**
+            !${{ runner.temp }}/dependency-inputs/maven-bundles/*/maven/**
+          if-no-files-found: error
+          compression-level: 0

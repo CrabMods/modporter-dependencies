@@ -11,15 +11,19 @@ import subprocess
 from tempfile import NamedTemporaryFile
 from urllib.parse import urljoin, urlsplit
 from urllib.request import urlopen
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
 ARCHIVES = json.loads((ROOT / "archives.json").read_text(encoding="utf-8"))
+MAVEN_BUNDLES_PATH = ROOT / "maven-bundles.json"
+MAVEN_BUNDLES = json.loads(MAVEN_BUNDLES_PATH.read_text(encoding="utf-8")) if MAVEN_BUNDLES_PATH.exists() else {}
 PIPELINES = {
     manifest.parent.name: manifest for manifest in sorted((ROOT / "pipelines").glob("*/pipeline.json"))
 }
 CRABMODS_GRADLE_RELEASE = (
     "https://github.com/CrabMods/modporter-dependencies/releases/download/gradle-distributions-v1/"
 )
+CRABMODS_RELEASES = "https://github.com/CrabMods/modporter-dependencies/releases/download/"
 CRABMODS_GRADLE_ARCHIVES = {
     "gradle-8.14.4-bin.zip",
     "gradle-9.2.0-bin.zip",
@@ -88,6 +92,9 @@ def fetch(name, directory, additional_source=None, wrapper_url=None, wrapper_has
             sources.insert(0, wrapper_url)
         if name in CRABMODS_GRADLE_ARCHIVES:
             sources.insert(0, urljoin(CRABMODS_GRADLE_RELEASE, name))
+        elif name in ARCHIVES["gradle"]:
+            tag = "gradle-8.10.2" if name.startswith("gradle-8.10.2-") else "gradle-catalog-v2"
+            sources.insert(0, urljoin(CRABMODS_RELEASES, f"{tag}/{name}"))
     else:
         raise ValueError(f"No verified archive for {name}. Pin its official SHA-256 first.")
 
@@ -138,18 +145,26 @@ def select_repository(sources, selection, probes):
     raise RuntimeError(f"Could not verify Maven metadata at {contacted}")
 
 
-def write_init(destination, central, portal, route_repositories=()):
-    central_url = select_repository(CENTRAL, central, (
-        (MARKER, "09cb02587fbe5fbe0719ae022265f6ba0befe643de6e7698d6fd81c02440049f"),
-        (IMPLEMENTATION_POM, "037ef9d2d4aea40f4929d82513583e493c0e05156e0da8b1d7f523bab8686f27"),
-    ))
-    portal_url = select_repository(PLUGIN_PORTAL, portal, (
-        (MARKER, "1cb4ecb933c919b2fbfd765efca5fe4907a08712e8c9942c33a208b2b169b18c"),
-    ))
+def write_init(destination, central, portal, route_repositories=(), plugin_repositories=()):
+    try:
+        central_url = select_repository(CENTRAL, central, (
+            (MARKER, "09cb02587fbe5fbe0719ae022265f6ba0befe643de6e7698d6fd81c02440049f"),
+            (IMPLEMENTATION_POM, "037ef9d2d4aea40f4929d82513583e493c0e05156e0da8b1d7f523bab8686f27"),
+        ))
+        portal_url = select_repository(PLUGIN_PORTAL, portal, (
+            (MARKER, "1cb4ecb933c919b2fbfd765efca5fe4907a08712e8c9942c33a208b2b169b18c"),
+        ))
+    except RuntimeError:
+        if not plugin_repositories:
+            raise
+        central_url = CENTRAL["official"]
+        portal_url = PLUGIN_PORTAL["official"]
+        print("Using verified local Maven bundles first; upstream Maven probes were unavailable.", flush=True)
     print(f"Maven Central: {central_url}\nGradle Plugin Portal: {portal_url}", flush=True)
     script = (ROOT / "repositories.init.gradle").read_text(encoding="utf-8")
     script = script.replace("@CENTRAL@", json.dumps(central_url)).replace("@PLUGIN_PORTAL@", json.dumps(portal_url))
     script = script.replace("@ROUTE_REPOSITORIES@", json.dumps(json.dumps(route_repositories)))
+    script = script.replace("@PLUGIN_REPOSITORIES@", json.dumps(json.dumps(plugin_repositories)))
     install_file(destination, lambda stream: stream.write(script.encode()))
 
 
@@ -188,6 +203,39 @@ def stage_route_maven(directory, repositories):
             else:
                 raise RuntimeError(f"Could not fetch Maven artifact {name}: " + "; ".join(errors))
     return [{"url": root.as_uri(), "modules": sorted({module for repo in repositories for module in repo["modules"]})}]
+
+
+def stage_maven_bundle(directory, bundle_name):
+    bundle = MAVEN_BUNDLES[bundle_name]
+    destination = (directory / "maven-bundles" / bundle_name).resolve()
+    archive = destination / bundle["file"]
+    if not valid_archive(archive, bundle["sha256"]):
+        url = urljoin(CRABMODS_RELEASES, f"{bundle['release']}/{bundle['file']}")
+
+        def download(stream):
+            with urlopen(url, timeout=60) as response:
+                if urlsplit(response.url).scheme != "https":
+                    raise ValueError("Bundle download redirected outside HTTPS")
+                shutil.copyfileobj(response, stream, length=1024 * 1024)
+
+        install_file(archive, download, bundle["sha256"])
+        print(f"Verified Maven bundle {bundle_name} from {url}", flush=True)
+    with ZipFile(archive) as package:
+        manifest = json.loads(package.read("SHA256SUMS.json"))
+        for name, expected in manifest.items():
+            relative = PurePosixPath(name)
+            if not relative.parts or relative.parts[0] != "maven":
+                continue
+            if ".." in relative.parts or ":" in name or "\\" in name:
+                raise ValueError(f"Invalid Maven bundle path: {name}")
+            path = destination.joinpath(*relative.parts)
+            if not valid_archive(path, expected):
+                def extract(stream):
+                    with package.open(name) as source:
+                        shutil.copyfileobj(source, stream, length=256 * 1024)
+
+                install_file(path, extract, expected)
+    return (destination / "maven").as_uri()
 
 
 def wrapper_cache_key(url):
@@ -263,6 +311,8 @@ def main():
     describe = commands.add_parser("describe", help="Display the manifest for a pipeline")
     for command in (setup, archives, init, describe):
         command.add_argument("--pipeline", choices=PIPELINES, required=command is describe)
+    for command in (setup, archives, init):
+        command.add_argument("--maven-bundle", choices=MAVEN_BUNDLES, action="append", default=[])
     for command in (setup, archives):
         command.add_argument("--archive-base", default=os.getenv("MODPORTER_ARCHIVE_BASE"))
     for command in (setup, init):
@@ -275,20 +325,25 @@ def main():
         if args.command == "describe":
             print(json.dumps(pipeline, indent=2))
             return
+        bundle_names = dict.fromkeys([*pipeline.get("maven_bundles", ()), *args.maven_bundle])
         if args.pipeline:
             print(f"Pipeline: {args.pipeline}", flush=True)
         if args.command == "fetch":
             available = sorted(ARCHIVES["gradle"].keys() | ARCHIVES["forge"].keys()) if args.all_catalogued else []
             names = dict.fromkeys([*available, *pipeline.get("archives", ()), *args.archives])
-            if not names and not route_maven:
+            if not names and not route_maven and not bundle_names:
                 raise ValueError("Specify --all-catalogued, a pipeline, or one or more pinned archive names")
             for name in names:
                 fetch(name, args.directory, args.archive_base)
             if route_maven:
                 stage_route_maven(args.directory, route_maven)
+            for bundle_name in bundle_names:
+                stage_maven_bundle(args.directory, bundle_name)
         elif args.command == "init":
-            local_maven = stage_route_maven(args.output.parent / "modporter-inputs", route_maven) if route_maven else ()
-            write_init(args.output, args.central, args.portal, local_maven)
+            inputs = args.output.parent / "modporter-inputs"
+            local_maven = stage_route_maven(inputs, route_maven) if route_maven else ()
+            plugin_repos = [stage_maven_bundle(inputs, name) for name in bundle_names]
+            write_init(args.output, args.central, args.portal, local_maven, plugin_repos)
         else:
             wrappers = args.wrapper
             if args.project:
@@ -305,8 +360,11 @@ def main():
                     raise ValueError("--inputs-dir requires --pipeline")
                 for name in pipeline.get("archives", ()):
                     fetch(name, args.inputs_dir, args.archive_base)
-            local_maven = stage_route_maven(args.inputs_dir or gradle_home / "modporter-inputs", route_maven) if route_maven else ()
-            write_init(gradle_home / "init.d" / "modporter-dependencies.gradle", args.central, args.portal, local_maven)
+            inputs = args.inputs_dir or gradle_home / "modporter-inputs"
+            local_maven = stage_route_maven(inputs, route_maven) if route_maven else ()
+            plugin_repos = [stage_maven_bundle(inputs, name) for name in bundle_names]
+            write_init(gradle_home / "init.d" / "modporter-dependencies.gradle",
+                       args.central, args.portal, local_maven, plugin_repos)
     except (OSError, ValueError, KeyError, RuntimeError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"ModPorter dependencies: {error}\n")
 

@@ -1,0 +1,49 @@
+name: Release approved dependencies
+run-name: Release ${{ inputs.release }}
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Release key in dependency-release-plans.json
+        required: true
+        type: string
+      run_id:
+        description: GitHub Actions run containing the prepared files
+        required: true
+        type: string
+      artifact:
+        description: Workflow artifact containing the prepared files
+        required: true
+        default: dependency-inputs
+        type: string
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: dependency-release-${{ inputs.release }}
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v8
+        with:
+          name: ${{ inputs.artifact }}
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/dependency-inputs
+      - name: Verify exact hashes and publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPENDENCY_RELEASE: ${{ inputs.release }}
+        run: |
+          python -B dependency_intake.py publish --release "$DEPENDENCY_RELEASE" \
+            --directory "$RUNNER_TEMP/dependency-inputs" --repository "$GITHUB_REPOSITORY" --source-ref "$GITHUB_SHA"

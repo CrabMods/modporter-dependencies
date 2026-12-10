@@ -3,8 +3,12 @@ import org.gradle.util.GradleVersion
 def central = @CENTRAL@
 def portal = @PLUGIN_PORTAL@
 def routeRepositories = new groovy.json.JsonSlurper().parseText(@ROUTE_REPOSITORIES@)
+def pluginRepositories = new groovy.json.JsonSlurper().parseText(@PLUGIN_REPOSITORIES@)
 def version = GradleVersion.current()
 def projectRepositories = true
+def addPluginRepositories = { repositories ->
+    pluginRepositories.each { localUrl -> repositories.maven { url = localUrl } }
+}
 def addRouteRepositories = { repositories ->
     routeRepositories.each { route ->
         repositories.maven {
@@ -28,6 +32,7 @@ def addRouteRepositories = { repositories ->
 if (version >= GradleVersion.version('6.0')) {
     gradle.beforeSettings { settings ->
         settings.pluginManagement.repositories {
+            addPluginRepositories(delegate)
             maven { url = central }
             maven { url = portal }
         }
@@ -38,6 +43,7 @@ gradle.settingsEvaluated { settings ->
         def resolution = settings.dependencyResolutionManagement
         projectRepositories = resolution.repositoriesMode.get().name() == 'PREFER_PROJECT'
         if (!projectRepositories) {
+            addPluginRepositories(resolution.repositories)
             addRouteRepositories(resolution.repositories)
             resolution.repositories.maven { url = central }
         }
@@ -45,10 +51,12 @@ gradle.settingsEvaluated { settings ->
 }
 gradle.beforeProject { project ->
     project.buildscript.repositories {
+        addPluginRepositories(delegate)
         maven { url = central }
         maven { url = portal }
     }
     if (projectRepositories) {
+        addPluginRepositories(project.repositories)
         addRouteRepositories(project.repositories)
         project.repositories.maven { url = central }
     }
