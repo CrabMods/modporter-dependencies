@@ -162,5 +162,10 @@
     "release": "requested-modporter-tier1-2612-neoform-external-tool-metadata-1288221125bfeda0",
     "file": "requested-modporter-tier1-2612-neoform-external-tool-metadata-1288221125bfeda0-maven.zip",
     "sha256": "5b1a3a05425a2e661d93db6253796ca556248b047a0a5e32e40874875b3dd0c9"
+  },
+  "requested-modporter-tier1-2612-neoform-external-runtime-d6ab1740ffa607fa": {
+    "release": "requested-modporter-tier1-2612-neoform-external-runtime-d6ab1740ffa607fa",
+    "file": "requested-modporter-tier1-2612-neoform-external-runtime-d6ab1740ffa607fa-maven.zip",
+    "sha256": "24088e31ee9ba3e4aabfb4a330738df18d3a718bf9be71a9e07cd8b84fdd97f8"
   }
 }
