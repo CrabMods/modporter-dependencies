@@ -6,5 +6,8 @@
     "forge-1.16.5-36.2.42-installer.jar",
     "forge-1.18.2-40.3.0-mdk.zip",
     "forge-1.18.2-40.3.0-installer.jar"
+  ],
+  "maven_bundles": [
+    "requested-forge-1.18.2-40.3.0-modules-userdev-resolver-0d65a0668d3eecdb"
   ]
 }
