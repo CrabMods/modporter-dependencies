@@ -1,3 +1,27 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-shadow-8.1.1-plugin",
+      "pipeline": "modporter-ci",
+      "note": "Genuine e6733d8 Linux mod-build.ps1 build shadowJar failed resolving exact Gradle Plugin Portal marker. Both tier producers pin this version. Verify original publisher files; no version or classifier substitution.",
+      "files": [
+        {
+          "coordinate": "com.github.johnrengelman.shadow:com.github.johnrengelman.shadow.gradle.plugin:8.1.1@pom",
+          "url": "https://plugins.gradle.org/m2/com/github/johnrengelman/shadow/com.github.johnrengelman.shadow.gradle.plugin/8.1.1/com.github.johnrengelman.shadow.gradle.plugin-8.1.1.pom"
+        },
+        {
+          "coordinate": "com.github.johnrengelman:shadow:8.1.1",
+          "url": "https://plugins.gradle.org/m2/com/github/johnrengelman/shadow/8.1.1/shadow-8.1.1.jar"
+        },
+        {
+          "coordinate": "com.github.johnrengelman:shadow:8.1.1@pom",
+          "url": "https://plugins.gradle.org/m2/com/github/johnrengelman/shadow/8.1.1/shadow-8.1.1.pom"
+        },
+        {
+          "coordinate": "com.github.johnrengelman:shadow:8.1.1@module",
+          "url": "https://plugins.gradle.org/m2/com/github/johnrengelman/shadow/8.1.1/shadow-8.1.1.module"
+        }
+      ]
+    }
+  ]
 }
