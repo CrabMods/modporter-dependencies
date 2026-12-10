@@ -67,5 +67,10 @@
     "release": "requested-modporter-tier1-2612-neoform-production-06a9433f8ccda5a1",
     "file": "requested-modporter-tier1-2612-neoform-production-06a9433f8ccda5a1-maven.zip",
     "sha256": "6ec7425d59182341d4752c6049b7b1b48a95ffad3f7d007669fabca0e9815704"
+  },
+  "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0": {
+    "release": "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0",
+    "file": "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0-maven.zip",
+    "sha256": "9d36e85c182354d8a58e577da9e323b3ed151b26360f6c9d3fbdf8f383b16c2f"
   }
 }

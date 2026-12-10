@@ -7,7 +7,8 @@
     "neoforge-21.1.230",
     "requested-modporter-tier1-neoforge-2612-target-bootstrap-5ce0d302dea8971c",
     "requested-modporter-tier1-2612-nfrt31-jst-01fcede57d9fbd73",
-    "requested-modporter-tier1-2612-neoform-production-06a9433f8ccda5a1"
+    "requested-modporter-tier1-2612-neoform-production-06a9433f8ccda5a1",
+    "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",

@@ -26,45 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-neoform-data-tools",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "Real :compileJava after verifying NeoForm 26.1.2-1: :createMinecraftArtifacts cannot resolve these three selected neoformData dependencies in :neoFormRuntimeDependenciesNeoForgeClasses. NeoForm pins InstallerTools fatjar classifier and default Vineflower and Vineflower Plugins. Ordinary dependency metadata included; no upstream Minecraft game binaries.",
-      "files": [
-        {
-          "coordinate": "net.neoforged.installertools:installertools:4.0.16@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/installertools/4.0.16/installertools-4.0.16.module"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:installertools:4.0.16@pom",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/installertools/4.0.16/installertools-4.0.16.pom"
-        },
-        {
-          "coordinate": "net.neoforged.installertools:installertools:4.0.16:fatjar",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/installertools/4.0.16/installertools-4.0.16-fatjar.jar"
-        },
-        {
-          "coordinate": "org.vineflower:vineflower:1.11.2@pom",
-          "url": "https://repo.maven.apache.org/maven2/org/vineflower/vineflower/1.11.2/vineflower-1.11.2.pom"
-        },
-        {
-          "coordinate": "org.vineflower:vineflower:1.11.2",
-          "url": "https://repo.maven.apache.org/maven2/org/vineflower/vineflower/1.11.2/vineflower-1.11.2.jar"
-        },
-        {
-          "coordinate": "net.neoforged:vineflower-plugins:0.1.5@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/vineflower-plugins/0.1.5/vineflower-plugins-0.1.5.module"
-        },
-        {
-          "coordinate": "net.neoforged:vineflower-plugins:0.1.5@pom",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/vineflower-plugins/0.1.5/vineflower-plugins-0.1.5.pom"
-        },
-        {
-          "coordinate": "net.neoforged:vineflower-plugins:0.1.5",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/vineflower-plugins/0.1.5/vineflower-plugins-0.1.5.jar"
-        }
-      ]
     }
   ]
 }
