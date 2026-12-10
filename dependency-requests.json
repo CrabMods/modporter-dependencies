@@ -57,6 +57,21 @@
           "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-framework-bom/5.3.39/spring-framework-bom-5.3.39.pom"
         }
       ]
+    },
+    {
+      "id": "modporter-tier1-2612-jakarta-bom-parents",
+      "pipeline": "neoforge-1.21.1-to-26.1.2",
+      "note": "The exact Central Jakarta BOM previously reported missing in actual NeoForm Gradle compile classpath directly inherits jakartaee-api-parent 9.1.0, which inherits EE4J project 1.0.7. Both official parent POMs are absent from all 31 current bundles. Verify original checksums; no test-only deps or JARs.",
+      "files": [
+        {
+          "coordinate": "jakarta.platform:jakartaee-api-parent:9.1.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/jakarta/platform/jakartaee-api-parent/9.1.0/jakartaee-api-parent-9.1.0.pom"
+        },
+        {
+          "coordinate": "org.eclipse.ee4j:project:1.0.7@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/eclipse/ee4j/project/1.0.7/project-1.0.7.pom"
+        }
+      ]
     }
   ]
 }
