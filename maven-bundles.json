@@ -92,5 +92,10 @@
     "release": "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649",
     "file": "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649-maven.zip",
     "sha256": "280e7dbed1ebaf6040127a6d4524af942180c9d3a046f51faf10be3279ad1237"
+  },
+  "requested-modporter-tier1-2612-compile-parents-ec0ad984f3fb12b4": {
+    "release": "requested-modporter-tier1-2612-compile-parents-ec0ad984f3fb12b4",
+    "file": "requested-modporter-tier1-2612-compile-parents-ec0ad984f3fb12b4-maven.zip",
+    "sha256": "1f27c1d425b47dc38f81338ea0adccde391626d609eb8f97ceb6b668aff5902b"
   }
 }

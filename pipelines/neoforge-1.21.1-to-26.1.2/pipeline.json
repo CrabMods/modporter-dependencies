@@ -11,7 +11,8 @@
     "requested-modporter-tier1-2612-neoform-data-tools-4ae98ad6789989d0",
     "requested-modporter-tier1-2612-installertools-transitive-4a5d3d064d903b13",
     "requested-modporter-tier1-2612-neoforge126-sources-5d40c8cb0bf206c7",
-    "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649"
+    "requested-modporter-tier1-2612-compile-classpath-standard-644a816cf11b3649",
+    "requested-modporter-tier1-2612-compile-parents-ec0ad984f3fb12b4"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",

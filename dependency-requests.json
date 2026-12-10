@@ -26,37 +26,6 @@
           "sha256": "ccba91c3ad44b04749e232e79abe6a2e2ae52ec19f66ce8010167304eab54f6c"
         }
       ]
-    },
-    {
-      "id": "modporter-tier1-2612-compile-parents",
-      "pipeline": "neoforge-1.21.1-to-26.1.2",
-      "note": "New exact compile classpath closure from real Gradle :compileJava after previous standard bundle. Reuse all checked local parents and authentic Gson 2.10 from the verified Gradle distribution; only these three observed standard dependencies are still absent. Mojang inputs and repositories explicitly excluded.",
-      "files": [
-        {
-          "coordinate": "org.apache.maven:maven:3.9.9@pom",
-          "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven/3.9.9/maven-3.9.9.pom"
-        },
-        {
-          "coordinate": "org.apache.commons:commons-lang3:3.12.0",
-          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar"
-        },
-        {
-          "coordinate": "org.apache.commons:commons-lang3:3.12.0@pom",
-          "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom"
-        },
-        {
-          "coordinate": "net.neoforged.accesstransformers:at-parser:11.0.2",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/at-parser/11.0.2/at-parser-11.0.2.jar"
-        },
-        {
-          "coordinate": "net.neoforged.accesstransformers:at-parser:11.0.2@pom",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/at-parser/11.0.2/at-parser-11.0.2.pom"
-        },
-        {
-          "coordinate": "net.neoforged.accesstransformers:at-parser:11.0.2@module",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/accesstransformers/at-parser/11.0.2/at-parser-11.0.2.module"
-        }
-      ]
     }
   ]
 }
