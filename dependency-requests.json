@@ -61,6 +61,61 @@
           "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.14.4/junit-bom-5.14.4.pom"
         }
       ]
+    },
+    {
+      "id": "modporter-ci-guava-33.6.0-jre-runtime",
+      "pipeline": "modporter-ci",
+      "note": "Verified JavaParser solver's official Guava 33.6.0-jre parent and standard variant dependencies. Author release attaches the Gradle module; verify exact publisher checksum for all, and reuse only matching official catalog assets when present. All files absent from current producer profile; no Android variant artifacts.",
+      "files": [
+        {
+          "coordinate": "com.google.guava:guava:33.6.0-jre@module",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.module"
+        },
+        {
+          "coordinate": "com.google.guava:guava-parent:33.6.0-jre@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.6.0-jre/guava-parent-33.6.0-jre.pom"
+        },
+        {
+          "coordinate": "com.google.guava:failureaccess:1.0.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.pom"
+        },
+        {
+          "coordinate": "com.google.guava:failureaccess:1.0.3",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar"
+        },
+        {
+          "coordinate": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom"
+        },
+        {
+          "coordinate": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+        },
+        {
+          "coordinate": "org.jspecify:jspecify:1.0.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom"
+        },
+        {
+          "coordinate": "org.jspecify:jspecify:1.0.0",
+          "url": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_annotations:2.47.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.47.0/error_prone_annotations-2.47.0.pom"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_annotations:2.47.0",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.47.0/error_prone_annotations-2.47.0.jar"
+        },
+        {
+          "coordinate": "com.google.j2objc:j2objc-annotations:3.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.pom"
+        },
+        {
+          "coordinate": "com.google.j2objc:j2objc-annotations:3.1",
+          "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar"
+        }
+      ]
     }
   ]
 }
