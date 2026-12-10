@@ -135,6 +135,17 @@
           "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.47.0/error_prone_parent-2.47.0.pom"
         }
       ]
+    },
+    {
+      "id": "modporter-ci-guava-26-parent-chain",
+      "pipeline": "modporter-ci",
+      "note": "Verified published historic Guava parent 26.0-android pulled by listenablefuture inherits Sonatype OSS parent 9; producer has 7 not 9. Original Central POM only; reuse canonical public release where appropriate.",
+      "files": [
+        {
+          "coordinate": "org.sonatype.oss:oss-parent:9@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom"
+        }
+      ]
     }
   ]
 }
