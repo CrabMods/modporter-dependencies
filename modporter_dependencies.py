@@ -351,12 +351,12 @@ def main():
     args = parser.parse_args()
     try:
         pipeline = json.loads(PIPELINES[args.pipeline].read_text(encoding="utf-8")) if args.pipeline else {}
-        route_maven = pipeline.get("maven", ())
         runner_maven = pipeline.get("runner_maven", ())
         if args.command == "describe":
             print(json.dumps(pipeline, indent=2))
             return
         bundle_names = dict.fromkeys([*pipeline.get("maven_bundles", ()), *args.maven_bundle])
+        route_maven = [repo for repo in pipeline.get("maven", ()) if repo.get("fallback_for_bundle") not in bundle_names]
         if args.pipeline:
             print(f"Pipeline: {args.pipeline}", flush=True)
         if args.command == "fetch":

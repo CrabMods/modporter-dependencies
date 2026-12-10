@@ -102,6 +102,23 @@ class DependencyRequestTests(unittest.TestCase):
         fetch.assert_called_once()
         stage.assert_not_called()
 
+    def test_maven_fallback_is_skipped_when_its_bundle_is_pinned(self):
+        manifest = self.root / "pipeline.json"
+        fallback = {"fallback_for_bundle": "published-metadata"}
+        manifest.write_text(json.dumps({"maven": [fallback]}), encoding="utf-8")
+        argv = ["dependencies", "init", "--pipeline", "test", "--output", str(self.root / "init.gradle")]
+        with (patch.dict(dependencies.PIPELINES, {"test": manifest}), patch("sys.argv", argv),
+              patch.object(dependencies, "stage_route_maven", return_value=[]) as direct,
+              patch.object(dependencies, "stage_maven_repository", return_value=[]),
+              patch.object(dependencies, "write_init")):
+            dependencies.main()
+            self.assertEqual(direct.call_args.args[1], [fallback])
+            direct.reset_mock()
+            manifest.write_text(json.dumps({"maven": [fallback], "maven_bundles": ["published-metadata"]}),
+                                encoding="utf-8")
+            dependencies.main()
+            direct.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

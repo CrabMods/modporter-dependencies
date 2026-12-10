@@ -35,5 +35,18 @@
         "com/mojang/logging/1.1.1/logging-1.1.1.module": "d24d0f25ce70e7187c4d63dfe5ae36261e06420449c023137c97a4f2cbb2a440"
       }
     }
+  ],
+  "maven": [
+    {
+      "url": "https://maven.neoforged.net/mojang-meta/",
+      "fallback_for_bundle": "requested-neoforge-26.1.2-minecraft-metadata-and-logging-c65a9e62f6ce7a1b",
+      "modules": [
+        "net.neoforged:minecraft-dependencies"
+      ],
+      "files": {
+        "net/neoforged/minecraft-dependencies/26.1.2/minecraft-dependencies-26.1.2.module": "88a4534d15b83206d9566b9b21883a6aa552a178c8c42e329dfaac1bbd539ae6",
+        "net/neoforged/minecraft-dependencies/26.1.2/minecraft-dependencies-26.1.2.pom": "b7e4855c508b108f95edc0eed72127b33798ca09a68063442ff447164b81b0ac"
+      }
+    }
   ]
 }
