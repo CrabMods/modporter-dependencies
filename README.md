@@ -1,0 +1,32 @@
+# ModPorter dependencies
+
+Shared Gradle and Maven setup for ModPorter, CI, and the real mod projects used in migration benchmarks. Python 3.11 or newer is required. Use the Java version required by the project being built.
+
+All configurations live on the default branch. Each [pipeline directory](pipelines/) contains its inputs and endpoints for that build or migration route. Use the directory name as `--pipeline`. To see its contents without downloading anything, run `python -B modporter_dependencies.py describe --pipeline <name>`.
+
+## Prepare a build
+
+Check out the dependency repository at the same revision pinned by the ModPorter CI workflow. Use a separate Gradle user home for each concurrent agent.
+
+```sh
+export GRADLE_USER_HOME="$PWD/.gradle-modporter"
+python -B /path/to/modporter-dependencies/modporter_dependencies.py prepare \
+  --pipeline modporter-ci --project /path/to/modporter --gradle-home "$GRADLE_USER_HOME"
+```
+
+For a generated project or a source mod, use `--wrapper /path/to/gradle/wrapper/gradle-wrapper.properties` in place of `--project`. Repeat `--wrapper` for additional projects. Run the usual build using the same `GRADLE_USER_HOME`.
+
+The setup keeps each wrapper's Gradle version and original URL. It checks the distribution ZIP against the pinned SHA-256, tries alternate sources on failure, and puts the verified ZIP in the location expected by that wrapper. A wrapper version outside the catalog needs a SHA-256 in the wrapper properties. `--archive-cache` lets agents reuse verified downloads while keeping separate Gradle homes. Set `MODPORTER_ARCHIVE_BASE` to an HTTPS archive endpoint reachable by your runner if its network requires one.
+
+The Gradle init script chooses Maven Central and Plugin Portal routes using known Kotlin 1.9.22 metadata. Gradle then resolves the plugin marker, implementation, and transitive dependencies through those repositories. For runners with distinct network policies, use `--central official|google` or `--portal official|aliyun` to select a route explicitly. Loader and mod repositories remain declared by their respective builds.
+
+## Prepare a Forge sample
+
+```sh
+python -B /path/to/modporter-dependencies/modporter_dependencies.py fetch \
+  --pipeline forge-1.16.5-to-1.18.2 --directory "$PWD/forge-inputs"
+```
+
+Add `--inputs-dir` to `prepare` to fetch the route's named inputs in the same call. Each archive pin is verified against the [Gradle release checksums](https://gradle.org/release-checksums/) or the [Forge download index](https://files.minecraftforge.net/). Minecraft game inputs come from authorized upstreams, and the loader build resolves its mappings and patches. CI uses the composite action's `prepare`, `fetch`, and `init` modes for the normal build and isolated release gate.
+
+Record the failing URL or Maven coordinate when a new source project exposes a dependency problem. Benchmark acceptance still requires its existing compile and native runtime checks.

@@ -1,0 +1,10 @@
+{
+  "source": "forge@1.7.10",
+  "target": "forge@1.8.9",
+  "archives": [
+    "forge-1.7.10-10.13.4.1614-1.7.10-src.zip",
+    "forge-1.7.10-10.13.4.1614-1.7.10-installer.jar",
+    "forge-1.8.9-11.15.1.2318-1.8.9-mdk.zip",
+    "forge-1.8.9-11.15.1.2318-1.8.9-installer.jar"
+  ]
+}

@@ -1,0 +1,68 @@
+name: ModPorter dependencies
+description: Prepare the exact Gradle distributions and Maven sources used by a ModPorter build
+inputs:
+  mode:
+    description: "Dependency operation. Use prepare, fetch, or init."
+    default: prepare
+  pipeline:
+    description: Pipeline directory name under pipelines/
+    required: true
+  project:
+    description: Git checkout whose tracked Gradle wrappers will be prepared
+    default: .
+  wrapper:
+    description: Exact wrapper properties file to prepare when a job builds a single project
+    default: ""
+  central:
+    description: Maven Central route for prepare or init
+    default: auto
+  directory:
+    description: Archive output directory for fetch
+    default: ""
+  archives:
+    description: Space-separated names of pinned archives for fetch
+    default: ""
+  output:
+    description: Gradle init script output path for init
+    default: ""
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        DEPENDENCIES_MODE: ${{ inputs.mode }}
+        DEPENDENCIES_PIPELINE: ${{ inputs.pipeline }}
+        DEPENDENCIES_PROJECT: ${{ inputs.project }}
+        DEPENDENCIES_WRAPPER: ${{ inputs.wrapper }}
+        DEPENDENCIES_CENTRAL: ${{ inputs.central }}
+        DEPENDENCIES_DIRECTORY: ${{ inputs.directory }}
+        DEPENDENCIES_ARCHIVES: ${{ inputs.archives }}
+        DEPENDENCIES_OUTPUT: ${{ inputs.output }}
+      run: |
+        script="$GITHUB_ACTION_PATH/modporter_dependencies.py"
+        case "$DEPENDENCIES_MODE" in
+          prepare)
+            gradle_home=$(python -c 'import os; from pathlib import Path; print(Path(os.environ.get("GRADLE_USER_HOME") or Path.home() / ".gradle").resolve())')
+            if [[ -n "$DEPENDENCIES_WRAPPER" ]]; then
+              wrappers=(--wrapper "$DEPENDENCIES_WRAPPER")
+            else
+              wrappers=(--project "$DEPENDENCIES_PROJECT")
+            fi
+            python -B "$script" prepare --pipeline "$DEPENDENCIES_PIPELINE" "${wrappers[@]}" \
+              --gradle-home "$gradle_home" --central "$DEPENDENCIES_CENTRAL"
+            echo "GRADLE_USER_HOME=$gradle_home" >> "$GITHUB_ENV"
+            ;;
+          fetch)
+            read -r -a archives <<< "$DEPENDENCIES_ARCHIVES"
+            python -B "$script" fetch --pipeline "$DEPENDENCIES_PIPELINE" \
+              --directory "$DEPENDENCIES_DIRECTORY" "${archives[@]}"
+            ;;
+          init)
+            python -B "$script" init --pipeline "$DEPENDENCIES_PIPELINE" \
+              --output "$DEPENDENCIES_OUTPUT" --central "$DEPENDENCIES_CENTRAL"
+            ;;
+          *)
+            echo "Unknown dependency operation: $DEPENDENCIES_MODE" >&2
+            exit 1
+            ;;
+        esac

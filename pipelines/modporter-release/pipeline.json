@@ -1,0 +1,7 @@
+{
+  "description": "Build and verify a release from isolated Gradle homes.",
+  "archives": [
+    "gradle-8.14.4-bin.zip",
+    "gradle-9.2.1-bin.zip"
+  ]
+}

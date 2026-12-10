@@ -1,0 +1,8 @@
+{
+  "source": "neoforge@1.21.1",
+  "target": "neoforge@26.1.2",
+  "archives": [
+    "gradle-9.2.0-bin.zip",
+    "gradle-9.2.1-bin.zip"
+  ]
+}

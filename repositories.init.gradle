@@ -1,0 +1,33 @@
+import org.gradle.util.GradleVersion
+
+def central = @CENTRAL@
+def portal = @PLUGIN_PORTAL@
+def version = GradleVersion.current()
+def projectRepositories = true
+
+if (version >= GradleVersion.version('6.0')) {
+    gradle.beforeSettings { settings ->
+        settings.pluginManagement.repositories {
+            maven { url = central }
+            maven { url = portal }
+        }
+    }
+}
+gradle.settingsEvaluated { settings ->
+    if (version >= GradleVersion.version('6.8')) {
+        def resolution = settings.dependencyResolutionManagement
+        projectRepositories = resolution.repositoriesMode.get().name() == 'PREFER_PROJECT'
+        if (!projectRepositories) {
+            resolution.repositories.maven { url = central }
+        }
+    }
+}
+gradle.beforeProject { project ->
+    project.buildscript.repositories {
+        maven { url = central }
+        maven { url = portal }
+    }
+    if (projectRepositories) {
+        project.repositories.maven { url = central }
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Build and test the ModPorter producer on Windows and Ubuntu.",
+  "wrappers": [
+    "gradle/wrapper/gradle-wrapper.properties"
+  ],
+  "archives": [
+    "gradle-8.14.4-bin.zip"
+  ]
+}

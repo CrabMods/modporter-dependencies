@@ -1,0 +1,110 @@
+{
+  "gradle": {
+    "gradle-2.0-bin.zip": "a1eb880c8755333c4d33c4351b269bebe517002532d3142c0b6164c9e8c081c3",
+    "gradle-2.0-all.zip": "11c32ed95c0ed44e091154391d69008ac5ec25ad897bc881547e6942a03aeb13",
+    "gradle-2.7-bin.zip": "cde43b90945b5304c43ee36e58aab4cc6fb3a3d5f9bd9449bb1709a68371cb06",
+    "gradle-2.7-all.zip": "2ba0aaa11a3e96ec0af31d532d808e1f09cc6dcad0954e637902a1ab544b9e60",
+    "gradle-2.14.1-bin.zip": "cfc61eda71f2d12a572822644ce13d2919407595c2aec3e3566d2aab6f97ef39",
+    "gradle-2.14.1-all.zip": "88a910cdf2e03ebbb5fe90f7ecf534fc9ac22e12112dc9a2fee810c598a76091",
+    "gradle-4.9-bin.zip": "e66e69dce8173dd2004b39ba93586a184628bc6c28461bc771d6835f7f9b0d28",
+    "gradle-4.9-all.zip": "39e2d5803bbd5eaf6c8efe07067b0e5a00235e8c71318642b2ed262920b27721",
+    "gradle-4.10.3-bin.zip": "8626cbf206b4e201ade7b87779090690447054bc93f052954c78480fa6ed186e",
+    "gradle-4.10.3-all.zip": "336b6898b491f6334502d8074a6b8c2d73ed83b92123106bd4bf837f04111043",
+    "gradle-6.8.1-bin.zip": "fd591a34af7385730970399f473afabdb8b28d57fd97d6625c388d090039d6fd",
+    "gradle-6.8.1-all.zip": "3db89524a3981819ff28c3f979236c1274a726e146ced0c8a2020417f9bc0782",
+    "gradle-6.9.4-bin.zip": "3e240228538de9f18772a574e99a0ba959e83d6ef351014381acd9631781389a",
+    "gradle-6.9.4-all.zip": "84b50e7b380e9dc9bbc81e30a8eb45371527010cf670199596c86875f774b8b0",
+    "gradle-7.3.3-bin.zip": "b586e04868a22fd817c8971330fec37e298f3242eb85c374181b12d637f80302",
+    "gradle-7.3.3-all.zip": "c9490e938b221daf0094982288e4038deed954a3f12fb54cbf270ddf4e37d879",
+    "gradle-7.4.2-bin.zip": "29e49b10984e585d8118b7d0bc452f944e386458df27371b49b4ac1dec4b7fda",
+    "gradle-7.4.2-all.zip": "e6d864e3b5bc05cc62041842b306383fc1fefcec359e70cebb1d470a6094ca82",
+    "gradle-7.5.1-bin.zip": "f6b8596b10cce501591e92f229816aa4046424f3b24d771751b06779d58c8ec4",
+    "gradle-7.5.1-all.zip": "db9c8211ed63f61f60292c69e80d89196f9eb36665e369e7f00ac4cc841c2219",
+    "gradle-7.6.4-bin.zip": "bed1da33cca0f557ab13691c77f38bb67388119e4794d113e051039b80af9bb1",
+    "gradle-7.6.4-all.zip": "fe696c020f241a5f69c30f763c5a7f38eec54b490db19cd2b0962dda420d7d12",
+    "gradle-8.4-bin.zip": "3e1af3ae886920c3ac87f7a91f816c0c7c436f276a6eefdb3da152100fef72ae",
+    "gradle-8.4-all.zip": "f2b9ed0faf8472cbe469255ae6c86eddb77076c75191741b4a462f33128dd419",
+    "gradle-8.8-bin.zip": "a4b4158601f8636cdeeab09bd76afb640030bb5b144aafe261a5e8af027dc612",
+    "gradle-8.8-all.zip": "f8b4f4772d302c8ff580bc40d0f56e715de69b163546944f787c87abf209c961",
+    "gradle-8.10.2-bin.zip": "31c55713e40233a8303827ceb42ca48a47267a0ad4bab9177123121e71524c26",
+    "gradle-8.10.2-all.zip": "2ab88d6de2c23e6adae7363ae6e29cbdd2a709e992929b48b6530fd0c7133bd6",
+    "gradle-8.14.4-bin.zip": "f1771298a70f6db5a29daf62378c4e18a17fc33c9ba6b14362e0cdf40610380d",
+    "gradle-8.14.4-all.zip": "e571f9dc2cafeabaf6319756838042bb27c3c1aad307d41c1400cb12dec7b9e0",
+    "gradle-9.2.0-bin.zip": "df67a32e86e3276d011735facb1535f64d0d88df84fa87521e90becc2d735444",
+    "gradle-9.2.0-all.zip": "16f2b95838c1ddcf7242b1c39e7bbbb43c842f1f1a1a0dc4959b6d4d68abcac3",
+    "gradle-9.2.1-bin.zip": "72f44c9f8ebcb1af43838f45ee5c4aa9c5444898b3468ab3f4af7b6076c5bc3f",
+    "gradle-9.2.1-all.zip": "f86344275d1b194688dd330abf9f6f2344cd02872ffee035f2d1ea2fd60cf7f3"
+  },
+  "forge": {
+    "forge-1.12.2-14.23.5.2860-installer.jar": {
+      "sha256": "ea7c33ba95e3993a98d0e9e38168c0759ec323a18675a71d938e1f3f70e6e8e7",
+      "official_sha1": "5e8a91f71ef3d1f77de3f8d3261aedcc2f551c9d",
+      "maven_path": "net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-installer.jar"
+    },
+    "forge-1.12.2-14.23.5.2860-mdk.zip": {
+      "sha256": "d0de63c4109becaacff68308720ff99edb2534877853d3e34165c04341826461",
+      "official_sha1": "76570ae728d487f23ce16d514e1202201b7501a3",
+      "maven_path": "net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-mdk.zip"
+    },
+    "forge-1.16.5-36.2.42-installer.jar": {
+      "sha256": "dfa90c681f30be2406548b6429bccb68d95af4f64ab19b8c58f6128fd50ff857",
+      "official_sha1": "e09ecf910e4d5eae12fb3564d9b7de212c1958b2",
+      "maven_path": "net/minecraftforge/forge/1.16.5-36.2.42/forge-1.16.5-36.2.42-installer.jar"
+    },
+    "forge-1.16.5-36.2.42-mdk.zip": {
+      "sha256": "02774cc07855111ee58936319bc39416c31df899b649748f089afd7ec51d5568",
+      "official_sha1": "3d95dac7c4f3ec7a0bdafed3f3c5cb6d284cec06",
+      "maven_path": "net/minecraftforge/forge/1.16.5-36.2.42/forge-1.16.5-36.2.42-mdk.zip"
+    },
+    "forge-1.18.2-40.3.0-installer.jar": {
+      "sha256": "9434c29790504dcd11ce97cb30dd8891b4b18848982357bc1b5abfa79fb95103",
+      "official_sha1": "d267e3dbd2df4e6849bdb2a81aa0b920c354efa6",
+      "maven_path": "net/minecraftforge/forge/1.18.2-40.3.0/forge-1.18.2-40.3.0-installer.jar"
+    },
+    "forge-1.18.2-40.3.0-mdk.zip": {
+      "sha256": "b2691f2aa4a0e8de06c9bcf7c0cb167abedecf17ea90b0ec943b002d0a2f3e2b",
+      "official_sha1": "333e61b146ea3ef2b7a0ac9bf5e31cb63ac424b1",
+      "maven_path": "net/minecraftforge/forge/1.18.2-40.3.0/forge-1.18.2-40.3.0-mdk.zip"
+    },
+    "forge-1.19.2-43.5.0-installer.jar": {
+      "sha256": "4869e60456321e99eb5120ae39171c382c27a05858cdfd4b90ff123e3750e681",
+      "official_sha1": "0a45a1d96388403c5f16556df81165ba4d96987a",
+      "maven_path": "net/minecraftforge/forge/1.19.2-43.5.0/forge-1.19.2-43.5.0-installer.jar"
+    },
+    "forge-1.19.2-43.5.0-mdk.zip": {
+      "sha256": "d569d5f09db2146bbb60f396ef7fc4d1802f1e8b21898bc37f491cec0290060b",
+      "official_sha1": "6ab341eccdbf89ee3ef911afb43a890ed31d1f65",
+      "maven_path": "net/minecraftforge/forge/1.19.2-43.5.0/forge-1.19.2-43.5.0-mdk.zip"
+    },
+    "forge-1.20.1-47.1.33-installer.jar": {
+      "sha256": "2c16efa1ed8393c7b7b37635daf419df480719c0719459529a55c03a2ac6b623",
+      "official_sha1": "79cf84af4b3f70f2232c97835b459f6e437d286e",
+      "maven_path": "net/minecraftforge/forge/1.20.1-47.1.33/forge-1.20.1-47.1.33-installer.jar"
+    },
+    "forge-1.20.1-47.1.33-mdk.zip": {
+      "sha256": "396e1bad2e354a96c3332b851bc876f6f803e6e45aaed9be9d7fce1e34ffa316",
+      "official_sha1": "f0f74b0062258ab789508a3667993b3e56a23485",
+      "maven_path": "net/minecraftforge/forge/1.20.1-47.1.33/forge-1.20.1-47.1.33-mdk.zip"
+    },
+    "forge-1.7.10-10.13.4.1614-1.7.10-installer.jar": {
+      "sha256": "a5d60757d8b305939233a942d5097fa78816d116ef9082c03066fe669e010c7f",
+      "official_sha1": "fccafccf8ad4ce6d9f008e786b48ff53172bf9de",
+      "maven_path": "net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-installer.jar"
+    },
+    "forge-1.7.10-10.13.4.1614-1.7.10-src.zip": {
+      "sha256": "42acb31587d37ee2c87afef38a74e4ca6704bcdc609c68bd26e6216b204e4f71",
+      "official_sha1": "61545c90e7f5f5d90ef00b7ea75e6a9be3168481",
+      "maven_path": "net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-src.zip"
+    },
+    "forge-1.8.9-11.15.1.2318-1.8.9-installer.jar": {
+      "sha256": "f9fdf4945ca02d73ec6cc46300942f4e199e4add068877d517157b3677563656",
+      "official_sha1": "ec0293ff0776b8831f2ed90511bab76e635dda0c",
+      "maven_path": "net/minecraftforge/forge/1.8.9-11.15.1.2318-1.8.9/forge-1.8.9-11.15.1.2318-1.8.9-installer.jar"
+    },
+    "forge-1.8.9-11.15.1.2318-1.8.9-mdk.zip": {
+      "sha256": "5a9a798b14676f9f8a5782aced4bbbca30f6ab5bca545fd2d320c356c1a9afae",
+      "official_sha1": "58756308abbd2a7e29ad634862bcdc378682b708",
+      "maven_path": "net/minecraftforge/forge/1.8.9-11.15.1.2318-1.8.9/forge-1.8.9-11.15.1.2318-1.8.9-mdk.zip"
+    }
+  }
+}
