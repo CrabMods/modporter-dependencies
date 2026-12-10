@@ -1,3 +1,118 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-mordant-guava-runtime-normal",
+      "pipeline": "modporter-ci",
+      "note": "Actual 0b6f07f e673 producer Gradle dependency-tree verifies nine distinct missing exact runtime roots after last six cleared. Original publisher-selected JVM roles and verified ErrorProne POM parent included, metadata separated. Verify original Central sidecars; no common fat jar or other variants.",
+      "files": [
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10.jar"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10.pom"
+        },
+        {
+          "coordinate": "com.google.guava:failureaccess:1.0.2",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar"
+        },
+        {
+          "coordinate": "com.google.guava:failureaccess:1.0.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.pom"
+        },
+        {
+          "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar"
+        },
+        {
+          "coordinate": "com.google.code.findbugs:jsr305:3.0.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom"
+        },
+        {
+          "coordinate": "org.checkerframework:checker-qual:3.43.0",
+          "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.jar"
+        },
+        {
+          "coordinate": "org.checkerframework:checker-qual:3.43.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.pom"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_annotations:2.36.0",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.36.0/error_prone_annotations-2.36.0.jar"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_annotations:2.36.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.36.0/error_prone_annotations-2.36.0.pom"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_parent:2.36.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.36.0/error_prone_parent-2.36.0.pom"
+        },
+        {
+          "coordinate": "com.google.j2objc:j2objc-annotations:3.0.0",
+          "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar"
+        },
+        {
+          "coordinate": "com.google.j2objc:j2objc-annotations:3.0.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.pom"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna:5.13.0",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar"
+        },
+        {
+          "coordinate": "net.java.dev.jna:jna:5.13.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.13.0/jna-5.13.0.pom"
+        },
+        {
+          "coordinate": "com.github.ajalt.colormath:colormath:3.3.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/colormath/colormath/3.3.1/colormath-3.3.1.pom"
+        },
+        {
+          "coordinate": "com.github.ajalt.colormath:colormath-jvm:3.3.1",
+          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/colormath/colormath-jvm/3.3.1/colormath-jvm-3.3.1.jar"
+        },
+        {
+          "coordinate": "com.github.ajalt.colormath:colormath-jvm:3.3.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/colormath/colormath-jvm/3.3.1/colormath-jvm-3.3.1.pom"
+        },
+        {
+          "coordinate": "org.jetbrains:markdown:0.5.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/markdown/0.5.2/markdown-0.5.2.pom"
+        },
+        {
+          "coordinate": "org.jetbrains:markdown-jvm:0.5.2",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/markdown-jvm/0.5.2/markdown-jvm-0.5.2.jar"
+        },
+        {
+          "coordinate": "org.jetbrains:markdown-jvm:0.5.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/markdown-jvm/0.5.2/markdown-jvm-0.5.2.pom"
+        }
+      ]
+    },
+    {
+      "id": "modporter-ci-mordant-guava-runtime-metadata",
+      "pipeline": "modporter-ci",
+      "note": "Actual 0b6f07f e673 producer Gradle dependency-tree verifies nine distinct missing exact runtime roots after last six cleared. Original publisher-selected JVM roles and verified ErrorProne POM parent included, metadata separated. Verify original Central sidecars; no common fat jar or other variants.",
+      "files": [
+        {
+          "coordinate": "com.github.ajalt.colormath:colormath:3.3.1@module",
+          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/colormath/colormath/3.3.1/colormath-3.3.1.module"
+        },
+        {
+          "coordinate": "com.github.ajalt.colormath:colormath-jvm:3.3.1@module",
+          "url": "https://repo.maven.apache.org/maven2/com/github/ajalt/colormath/colormath-jvm/3.3.1/colormath-jvm-3.3.1.module"
+        },
+        {
+          "coordinate": "org.jetbrains:markdown:0.5.2@module",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/markdown/0.5.2/markdown-0.5.2.module"
+        },
+        {
+          "coordinate": "org.jetbrains:markdown-jvm:0.5.2@module",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/markdown-jvm/0.5.2/markdown-jvm-0.5.2.module"
+        }
+      ]
+    }
+  ]
 }
