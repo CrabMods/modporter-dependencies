@@ -222,5 +222,20 @@
     "release": "requested-modporter-tier1-2612-neoform-compile-fasterxml-parent-42bf4ff8ee1d5a4b",
     "file": "requested-modporter-tier1-2612-neoform-compile-fasterxml-parent-42bf4ff8ee1d5a4b-maven.zip",
     "sha256": "7b92bfee4f83b3e213e83041a8f7cc54a655c1adbe62ffd34b4983e31da6b6cb"
+  },
+  "requested-modporter-tier1-2612-neoform-compile-jakarta-bom-bc8bad4aeeeb3fba": {
+    "release": "requested-modporter-tier1-2612-neoform-compile-jakarta-bom-bc8bad4aeeeb3fba",
+    "file": "requested-modporter-tier1-2612-neoform-compile-jakarta-bom-bc8bad4aeeeb3fba-maven.zip",
+    "sha256": "c72384912af52305d7e0b7b06512118635145603015879c8656a71b84d577afa"
+  },
+  "requested-modporter-tier1-2612-log4j-direct-bom-imports-2a36fe5257132b8b": {
+    "release": "requested-modporter-tier1-2612-log4j-direct-bom-imports-2a36fe5257132b8b",
+    "file": "requested-modporter-tier1-2612-log4j-direct-bom-imports-2a36fe5257132b8b-maven.zip",
+    "sha256": "65f57094219c8f581c1cc755112ee2ff77bb9793bc133422cb3b0cc63974bb71"
+  },
+  "requested-modporter-tier1-2612-jakarta-bom-parents-8d5876870ab2e7f2": {
+    "release": "requested-modporter-tier1-2612-jakarta-bom-parents-8d5876870ab2e7f2",
+    "file": "requested-modporter-tier1-2612-jakarta-bom-parents-8d5876870ab2e7f2-maven.zip",
+    "sha256": "ba12b0b1db3de4a40c7cbb9f4013d3842bc260507976a49615a5444f52b5277f"
   }
 }

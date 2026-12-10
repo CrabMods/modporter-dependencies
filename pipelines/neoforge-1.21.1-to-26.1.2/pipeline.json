@@ -32,7 +32,10 @@
     "requested-modporter-tier1-2612-neoform-compile-bom-parents-e1326ce1ba4c5d68",
     "requested-modporter-tier1-2612-neoform-compile-jackson-jline-cb6a0345189490c7",
     "requested-modporter-tier1-2612-neoform-compile-jackson-parent-82adab6a890baf1c",
-    "requested-modporter-tier1-2612-neoform-compile-fasterxml-parent-42bf4ff8ee1d5a4b"
+    "requested-modporter-tier1-2612-neoform-compile-fasterxml-parent-42bf4ff8ee1d5a4b",
+    "requested-modporter-tier1-2612-neoform-compile-jakarta-bom-bc8bad4aeeeb3fba",
+    "requested-modporter-tier1-2612-log4j-direct-bom-imports-2a36fe5257132b8b",
+    "requested-modporter-tier1-2612-jakarta-bom-parents-8d5876870ab2e7f2"
   ],
   "archives": [
     "gradle-9.2.0-bin.zip",
