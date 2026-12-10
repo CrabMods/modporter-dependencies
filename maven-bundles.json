@@ -177,5 +177,10 @@
     "release": "requested-modporter-tier1-2612-neoform-runtime-closure-next-9da3d1aed7ddcedf",
     "file": "requested-modporter-tier1-2612-neoform-runtime-closure-next-9da3d1aed7ddcedf-maven.zip",
     "sha256": "312a10a9505026b2c2982a4aa2f2b3227b774a105157634e52e8d6d212a00830"
+  },
+  "requested-modporter-tier1-2612-neoform-apache-asm-closure-182e28e2e5f16184": {
+    "release": "requested-modporter-tier1-2612-neoform-apache-asm-closure-182e28e2e5f16184",
+    "file": "requested-modporter-tier1-2612-neoform-apache-asm-closure-182e28e2e5f16184-maven.zip",
+    "sha256": "52bc561325ea62a5afe4acca363b97f7362f3e609d987bea0e8fa13d675c7210"
   }
 }
