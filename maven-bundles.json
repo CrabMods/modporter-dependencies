@@ -397,5 +397,10 @@
     "release": "requested-modporter-fabric-error-prone-loom-ancestor-6e786bd9743c584a",
     "file": "requested-modporter-fabric-error-prone-loom-ancestor-6e786bd9743c584a-maven.zip",
     "sha256": "e91687e3bfa750d4172b4c9bfba91c661e13005f8b1bfe7e7f469356f7e7d101"
+  },
+  "requested-modporter-fabric-ferritecore-historical-vanillagradle-direct-56e4d8aaa444fd4f": {
+    "release": "requested-modporter-fabric-ferritecore-historical-vanillagradle-direct-56e4d8aaa444fd4f",
+    "file": "requested-modporter-fabric-ferritecore-historical-vanillagradle-direct-56e4d8aaa444fd4f-maven.zip",
+    "sha256": "376cbe0a51653d1330d5bfc285f134b7121a4960cc20982e0ce93702a9c08cf7"
   }
 }
