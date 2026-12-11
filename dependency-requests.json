@@ -1,3 +1,55 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-backport-neo230-neoform-sdk-tools",
+      "pipeline": "neoforge-26.1.2-to-forge-1.20.1",
+      "note": "Actual candidate-free reverse H1 NeoForge 21.1.230 :createMinecraftArtifacts with supplied official NeoForm ZIP/POM/GMM now reaches four exact neoformData tool dependencies. Classifiers and transitive exclusions come from official .module. No game binaries.",
+      "files": [
+        {
+          "coordinate": "org.vineflower:vineflower:1.10.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/vineflower/vineflower/1.10.1/vineflower-1.10.1.pom"
+        },
+        {
+          "coordinate": "org.vineflower:vineflower:1.10.1",
+          "url": "https://repo.maven.apache.org/maven2/org/vineflower/vineflower/1.10.1/vineflower-1.10.1.jar"
+        },
+        {
+          "coordinate": "net.neoforged:mergetool:2.0.3@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.3/mergetool-2.0.3.pom"
+        },
+        {
+          "coordinate": "net.neoforged:mergetool:2.0.3@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.3/mergetool-2.0.3.module"
+        },
+        {
+          "coordinate": "net.neoforged:mergetool:2.0.3:fatjar",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.3/mergetool-2.0.3-fatjar.jar"
+        },
+        {
+          "coordinate": "net.neoforged:AutoRenamingTool:2.0.3@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.3/AutoRenamingTool-2.0.3.pom"
+        },
+        {
+          "coordinate": "net.neoforged:AutoRenamingTool:2.0.3@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.3/AutoRenamingTool-2.0.3.module"
+        },
+        {
+          "coordinate": "net.neoforged:AutoRenamingTool:2.0.3:all",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/AutoRenamingTool/2.0.3/AutoRenamingTool-2.0.3-all.jar"
+        },
+        {
+          "coordinate": "net.neoforged.installertools:installertools:2.1.2@pom",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.pom"
+        },
+        {
+          "coordinate": "net.neoforged.installertools:installertools:2.1.2@module",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.module"
+        },
+        {
+          "coordinate": "net.neoforged.installertools:installertools:2.1.2:fatjar",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2-fatjar.jar"
+        }
+      ]
+    }
+  ]
 }
