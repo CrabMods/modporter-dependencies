@@ -12,7 +12,8 @@
     "requested-modporter-fabric-ferritecore-historical-loom-three-runtime-t-858cb55a7006a3de",
     "requested-modporter-fabric-ferritecore-remaining-loom-classpath-c85b54ad6d0a5dae",
     "requested-modporter-fabric-ferritecore-loom-classpath-remaining-parent-6fb6b623bda23cdd",
-    "requested-modporter-fabric-ferritecore-historical-loom-lock-recovery-f219762e42215a26"
+    "requested-modporter-fabric-ferritecore-historical-loom-lock-recovery-f219762e42215a26",
+    "requested-modporter-fabric-error-prone-loom-ancestor-6e786bd9743c584a"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",

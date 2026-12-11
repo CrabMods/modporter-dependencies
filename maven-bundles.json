@@ -392,5 +392,10 @@
     "release": "requested-modporter-fabric-ferritecore-historical-loom-lock-recovery-f219762e42215a26",
     "file": "requested-modporter-fabric-ferritecore-historical-loom-lock-recovery-f219762e42215a26-maven.zip",
     "sha256": "538f49c5ca595e6021eda9651770a983cd6f421b1e122b672a551fcd0047bd48"
+  },
+  "requested-modporter-fabric-error-prone-loom-ancestor-6e786bd9743c584a": {
+    "release": "requested-modporter-fabric-error-prone-loom-ancestor-6e786bd9743c584a",
+    "file": "requested-modporter-fabric-error-prone-loom-ancestor-6e786bd9743c584a-maven.zip",
+    "sha256": "e91687e3bfa750d4172b4c9bfba91c661e13005f8b1bfe7e7f469356f7e7d101"
   }
 }
