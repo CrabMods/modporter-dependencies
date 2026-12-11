@@ -1,3 +1,147 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-fabric-ferritecore-historical-loom-lock-recovery",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Exact historical Loom classpath files previously verified directly or identified by actual Gradle. Restored Linux cloud snapshot lost originally staged publisher caches; current verified broker five-archive replay does not contain these exact files. Request reproducible approved dependency Action ingress.",
+      "files": [
+        {
+          "coordinate": "com.fasterxml.jackson.core:jackson-annotations:2.13.3",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.13.3/jackson-annotations-2.13.3.jar"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson.core:jackson-annotations:2.13.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.13.3/jackson-annotations-2.13.3.pom"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson.core:jackson-databind:2.13.3",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.13.3/jackson-databind-2.13.3.jar"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson.core:jackson-databind:2.13.3@module",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.13.3/jackson-databind-2.13.3.module"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson.core:jackson-databind:2.13.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.13.3/jackson-databind-2.13.3.pom"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson:jackson-base:2.13.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-base/2.13.3/jackson-base-2.13.3.pom"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson:jackson-bom:2.13.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-bom/2.13.3/jackson-bom-2.13.3.pom"
+        },
+        {
+          "coordinate": "com.fasterxml.jackson:jackson-parent:2.13@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.13/jackson-parent-2.13.pom"
+        },
+        {
+          "coordinate": "com.fasterxml:oss-parent:43@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/43/oss-parent-43.pom"
+        },
+        {
+          "coordinate": "com.google.code.gson:gson:2.9.0",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.9.0/gson-2.9.0.jar"
+        },
+        {
+          "coordinate": "com.google.code.gson:gson:2.9.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.9.0/gson-2.9.0.pom"
+        },
+        {
+          "coordinate": "com.google.guava:guava:31.1-jre",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar"
+        },
+        {
+          "coordinate": "com.google.guava:guava:31.1-jre@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/31.1-jre/guava-31.1-jre.pom"
+        },
+        {
+          "coordinate": "commons-io:commons-io:2.11.0",
+          "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar"
+        },
+        {
+          "coordinate": "commons-io:commons-io:2.11.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.pom"
+        },
+        {
+          "coordinate": "net.fabricmc:cfr:0.1.1",
+          "url": "https://maven.fabricmc.net/net/fabricmc/cfr/0.1.1/cfr-0.1.1.jar"
+        },
+        {
+          "coordinate": "net.fabricmc:cfr:0.1.1@pom",
+          "url": "https://maven.fabricmc.net/net/fabricmc/cfr/0.1.1/cfr-0.1.1.pom"
+        },
+        {
+          "coordinate": "net.fabricmc:fabric-fernflower:1.5.0",
+          "url": "https://maven.fabricmc.net/net/fabricmc/fabric-fernflower/1.5.0/fabric-fernflower-1.5.0.jar"
+        },
+        {
+          "coordinate": "net.fabricmc:fabric-fernflower:1.5.0@pom",
+          "url": "https://maven.fabricmc.net/net/fabricmc/fabric-fernflower/1.5.0/fabric-fernflower-1.5.0.pom"
+        },
+        {
+          "coordinate": "net.fabricmc:mapping-io:0.2.1",
+          "url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.2.1/mapping-io-0.2.1.jar"
+        },
+        {
+          "coordinate": "net.fabricmc:mapping-io:0.2.1@pom",
+          "url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.2.1/mapping-io-0.2.1.pom"
+        },
+        {
+          "coordinate": "net.fabricmc:mercury:0.3.0@pom",
+          "url": "https://maven.fabricmc.net/net/fabricmc/mercury/0.3.0/mercury-0.3.0.pom"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlinx:kotlinx-metadata-jvm:0.4.2",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.4.2/kotlinx-metadata-jvm-0.4.2.jar"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlinx:kotlinx-metadata-jvm:0.4.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-metadata-jvm/0.4.2/kotlinx-metadata-jvm-0.4.2.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-analysis:9.3",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.3/asm-analysis-9.3.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-analysis:9.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.3/asm-analysis-9.3.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-commons:9.3",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.3/asm-commons-9.3.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-commons:9.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.3/asm-commons-9.3.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.3",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.3/asm-tree-9.3.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.3/asm-tree-9.3.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-util:9.3",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.3/asm-util-9.3.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-util:9.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.3/asm-util-9.3.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm:9.3",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.3/asm-9.3.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm:9.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.3/asm-9.3.pom"
+        }
+      ]
+    }
+  ]
 }
