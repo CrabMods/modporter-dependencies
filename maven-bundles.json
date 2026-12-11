@@ -362,5 +362,10 @@
     "release": "requested-modporter-ci-gson-2.10.1-compile-f20979bc878d6027",
     "file": "requested-modporter-ci-gson-2.10.1-compile-f20979bc878d6027-maven.zip",
     "sha256": "a57e1a0acb8d0d6acb618830762e168f5e41a881459d9087c8faeb2a2c89aeec"
+  },
+  "requested-modporter-ci-kotest-slf4j-jacoco-test-d7ad98e9ac8520b9": {
+    "release": "requested-modporter-ci-kotest-slf4j-jacoco-test-d7ad98e9ac8520b9",
+    "file": "requested-modporter-ci-kotest-slf4j-jacoco-test-d7ad98e9ac8520b9-maven.zip",
+    "sha256": "3b19fdb3270d630ccb804373ee68ca1c17bc25a298a62ee03cdf021c49d94912"
   }
 }
