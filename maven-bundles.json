@@ -432,5 +432,10 @@
     "release": "requested-modporter-backport-neo230-neoform-sdk-b023e975f6c49a2f",
     "file": "requested-modporter-backport-neo230-neoform-sdk-b023e975f6c49a2f-maven.zip",
     "sha256": "5a926f92a57d1dd0a571af621bb6b77b31a6906e095dc97ce49ea00f00ed1e6d"
+  },
+  "requested-modporter-backport-neo230-neoform-sdk-tools-afeba851b2f266e5": {
+    "release": "requested-modporter-backport-neo230-neoform-sdk-tools-afeba851b2f266e5",
+    "file": "requested-modporter-backport-neo230-neoform-sdk-tools-afeba851b2f266e5-maven.zip",
+    "sha256": "df127f4eb609551ebd5f5ae51282d88a9387b6d86c05529f603c48b2bde2e1ac"
   }
 }
