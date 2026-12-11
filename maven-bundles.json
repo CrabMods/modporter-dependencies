@@ -372,5 +372,10 @@
     "release": "requested-modporter-fabric-appleskin-h1-pinned-jei-a9da568ce121bcad",
     "file": "requested-modporter-fabric-appleskin-h1-pinned-jei-a9da568ce121bcad-maven.zip",
     "sha256": "935a32d55274d3f8bc62ec4bdb5c21104d550004385005f0933af816eb9dddc8"
+  },
+  "requested-modporter-fabric-ferritecore-historical-loom-three-runtime-t-858cb55a7006a3de": {
+    "release": "requested-modporter-fabric-ferritecore-historical-loom-three-runtime-t-858cb55a7006a3de",
+    "file": "requested-modporter-fabric-ferritecore-historical-loom-three-runtime-t-858cb55a7006a3de-maven.zip",
+    "sha256": "551c87d1442ade500db00a7ae99773f9f2d8a7368d0cd5a901f6229974a6e074"
   }
 }
