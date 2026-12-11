@@ -462,5 +462,10 @@
     "release": "requested-modporter-fabric-common-vg022-idea-ext-d09d9aed3bee3383",
     "file": "requested-modporter-fabric-common-vg022-idea-ext-d09d9aed3bee3383-maven.zip",
     "sha256": "b980898cb61222341e78100e198371399e9831c9b5360da50f4387d6418694ec"
+  },
+  "requested-modporter-fabric-common-vg022-exact-parent-closure-6aa0f1c4cacebc95": {
+    "release": "requested-modporter-fabric-common-vg022-exact-parent-closure-6aa0f1c4cacebc95",
+    "file": "requested-modporter-fabric-common-vg022-exact-parent-closure-6aa0f1c4cacebc95-maven.zip",
+    "sha256": "bf3dfc47926a26e936fd708061addd0f26381e7b23c970fecb72f6b9b7774f36"
   }
 }
