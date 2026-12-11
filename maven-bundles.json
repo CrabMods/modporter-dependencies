@@ -382,5 +382,10 @@
     "release": "requested-modporter-fabric-ferritecore-remaining-loom-classpath-c85b54ad6d0a5dae",
     "file": "requested-modporter-fabric-ferritecore-remaining-loom-classpath-c85b54ad6d0a5dae-maven.zip",
     "sha256": "8a026c10a98a7945cacfb9142d41bc82d4e7387af00303995eadf8f3a35d1f2d"
+  },
+  "requested-modporter-fabric-ferritecore-loom-classpath-remaining-parent-6fb6b623bda23cdd": {
+    "release": "requested-modporter-fabric-ferritecore-loom-classpath-remaining-parent-6fb6b623bda23cdd",
+    "file": "requested-modporter-fabric-ferritecore-loom-classpath-remaining-parent-6fb6b623bda23cdd-maven.zip",
+    "sha256": "57835345069a321449418df648d999ac417699b6ad5eb06d82a7518b440926cf"
   }
 }
