@@ -14,7 +14,8 @@
     "requested-modporter-fabric-ferritecore-loom-classpath-remaining-parent-6fb6b623bda23cdd",
     "requested-modporter-fabric-ferritecore-historical-loom-lock-recovery-f219762e42215a26",
     "requested-modporter-fabric-error-prone-loom-ancestor-6e786bd9743c584a",
-    "requested-modporter-fabric-ferritecore-historical-vanillagradle-direct-56e4d8aaa444fd4f"
+    "requested-modporter-fabric-ferritecore-historical-vanillagradle-direct-56e4d8aaa444fd4f",
+    "requested-modporter-fabric-ferritecore-vanillagradle-runtime-parents-ae2df0a1b0a964d6"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",
