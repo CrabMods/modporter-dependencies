@@ -357,5 +357,10 @@
     "release": "requested-modporter-ci-pinned-junit-5.10.1-259d65c5e5037159",
     "file": "requested-modporter-ci-pinned-junit-5.10.1-259d65c5e5037159-maven.zip",
     "sha256": "e3ff7c3f1fb2dd2b47cefdf701da18c899bf648530ef061928144fbfe4a4fda5"
+  },
+  "requested-modporter-ci-gson-2.10.1-compile-f20979bc878d6027": {
+    "release": "requested-modporter-ci-gson-2.10.1-compile-f20979bc878d6027",
+    "file": "requested-modporter-ci-gson-2.10.1-compile-f20979bc878d6027-maven.zip",
+    "sha256": "a57e1a0acb8d0d6acb618830762e168f5e41a881459d9087c8faeb2a2c89aeec"
   }
 }

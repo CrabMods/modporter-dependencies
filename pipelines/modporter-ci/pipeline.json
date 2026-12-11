@@ -25,7 +25,8 @@
     "requested-modporter-ci-mordant-guava-runtime-metadata-c5789d1178ffd6de",
     "requested-modporter-ci-kotlin-jdk7-companion-1.9.10-031464fd4ff3df34",
     "requested-modporter-ci-checker-qual-3.43.0-metadata-2bb65d411145f195",
-    "requested-modporter-ci-pinned-junit-5.10.1-259d65c5e5037159"
+    "requested-modporter-ci-pinned-junit-5.10.1-259d65c5e5037159",
+    "requested-modporter-ci-gson-2.10.1-compile-f20979bc878d6027"
   ],
   "archives": [
     "gradle-8.14.4-bin.zip"
