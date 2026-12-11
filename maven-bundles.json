@@ -427,5 +427,10 @@
     "release": "requested-modporter-fabric-ferritecore-legacy-loader-01421-7a17d6f2bd2c6600",
     "file": "requested-modporter-fabric-ferritecore-legacy-loader-01421-7a17d6f2bd2c6600-maven.zip",
     "sha256": "0d955145c70d50adcfb3a0f6583967d848ba617416de955a190c0b8445c514ef"
+  },
+  "requested-modporter-backport-neo230-neoform-sdk-b023e975f6c49a2f": {
+    "release": "requested-modporter-backport-neo230-neoform-sdk-b023e975f6c49a2f",
+    "file": "requested-modporter-backport-neo230-neoform-sdk-b023e975f6c49a2f-maven.zip",
+    "sha256": "5a926f92a57d1dd0a571af621bb6b77b31a6906e095dc97ce49ea00f00ed1e6d"
   }
 }
