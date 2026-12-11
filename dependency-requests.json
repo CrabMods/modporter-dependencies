@@ -1,3 +1,67 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-fabric-ferritecore-historical-vanillagradle-direct",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Authentic original Gradle 7.5.1 starts Fabric Loom 1.0.18 and reaches :Common:classpath after Common-before-Fabric isolated evaluator. These direct dependencies are from the exact Sponge VanillaGradle 20231004 plugin. FART is a library used by VanillaGradle, not a Forge module/test. Gson already verified in existing modporter-ci bundle.",
+      "files": [
+        {
+          "coordinate": "gradle.plugin.org.jetbrains.gradle.plugin.idea-ext:gradle-idea-ext:1.1.7@pom",
+          "url": "https://plugins.gradle.org/m2/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.1.7/gradle-idea-ext-1.1.7.pom"
+        },
+        {
+          "coordinate": "gradle.plugin.org.jetbrains.gradle.plugin.idea-ext:gradle-idea-ext:1.1.7",
+          "url": "https://plugins.gradle.org/m2/gradle/plugin/org/jetbrains/gradle/plugin/idea-ext/gradle-idea-ext/1.1.7/gradle-idea-ext-1.1.7.jar"
+        },
+        {
+          "coordinate": "org.immutables:gson:2.9.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/immutables/gson/2.9.3/gson-2.9.3.pom"
+        },
+        {
+          "coordinate": "org.immutables:gson:2.9.3",
+          "url": "https://repo.maven.apache.org/maven2/org/immutables/gson/2.9.3/gson-2.9.3.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm:9.6@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm:9.6",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-commons:9.6@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-commons:9.6",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-util:9.6@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.6/asm-util-9.6.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-util:9.6",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.6/asm-util-9.6.jar"
+        },
+        {
+          "coordinate": "net.minecraftforge:ForgeAutoRenamingTool:1.0.5@pom",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/ForgeAutoRenamingTool/1.0.5/ForgeAutoRenamingTool-1.0.5.pom"
+        },
+        {
+          "coordinate": "net.minecraftforge:ForgeAutoRenamingTool:1.0.5",
+          "url": "https://maven.minecraftforge.net/net/minecraftforge/ForgeAutoRenamingTool/1.0.5/ForgeAutoRenamingTool-1.0.5.jar"
+        },
+        {
+          "coordinate": "org.apache.httpcomponents.client5:httpclient5:5.2.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.pom"
+        },
+        {
+          "coordinate": "org.apache.httpcomponents.client5:httpclient5:5.2.1",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar"
+        }
+      ]
+    }
+  ]
 }
