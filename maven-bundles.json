@@ -442,5 +442,25 @@
     "release": "requested-modporter-ci-fastutil-core-8-5-12-offline-runtime-8919d4d690dda6d7",
     "file": "requested-modporter-ci-fastutil-core-8-5-12-offline-runtime-8919d4d690dda6d7-maven.zip",
     "sha256": "311966852df4670b9925e95a0f3d461192604935d5cbcf4a9ccbc06cb2f1d97e"
+  },
+  "requested-modporter-fabric-common-vg022-central-direct-d85c8dfc04691c63": {
+    "release": "requested-modporter-fabric-common-vg022-central-direct-d85c8dfc04691c63",
+    "file": "requested-modporter-fabric-common-vg022-central-direct-d85c8dfc04691c63-maven.zip",
+    "sha256": "adc3fe856825a6490f45883d57d661c38c01c9a7431790b74ebcb7fcfbd01f11"
+  },
+  "requested-modporter-fabric-common-vg022-httpclient-67fa5a3618de2495": {
+    "release": "requested-modporter-fabric-common-vg022-httpclient-67fa5a3618de2495",
+    "file": "requested-modporter-fabric-common-vg022-httpclient-67fa5a3618de2495-maven.zip",
+    "sha256": "844b993880d705fdbb4cddfbf512432f61ab1a06c5725ecad389c942cbf636ec"
+  },
+  "requested-modporter-fabric-common-vg022-renamer-c8b1ab9aed2f1011": {
+    "release": "requested-modporter-fabric-common-vg022-renamer-c8b1ab9aed2f1011",
+    "file": "requested-modporter-fabric-common-vg022-renamer-c8b1ab9aed2f1011-maven.zip",
+    "sha256": "eec70ce2da84bfd66b37c3003cde866f0593d09c554fc14c6ab4763ebe048d8c"
+  },
+  "requested-modporter-fabric-common-vg022-idea-ext-d09d9aed3bee3383": {
+    "release": "requested-modporter-fabric-common-vg022-idea-ext-d09d9aed3bee3383",
+    "file": "requested-modporter-fabric-common-vg022-idea-ext-d09d9aed3bee3383-maven.zip",
+    "sha256": "b980898cb61222341e78100e198371399e9831c9b5360da50f4387d6418694ec"
   }
 }
