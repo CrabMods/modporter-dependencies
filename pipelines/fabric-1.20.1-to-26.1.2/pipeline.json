@@ -9,7 +9,8 @@
     "requested-modporter-fabric-loader-0192-mixin-e5b60a8a489feaa8",
     "requested-modporter-fabric-h1-typed-mapping-v2-100f39b47c661b00",
     "requested-modporter-fabric-appleskin-h1-pinned-jei-a9da568ce121bcad",
-    "requested-modporter-fabric-ferritecore-historical-loom-three-runtime-t-858cb55a7006a3de"
+    "requested-modporter-fabric-ferritecore-historical-loom-three-runtime-t-858cb55a7006a3de",
+    "requested-modporter-fabric-ferritecore-remaining-loom-classpath-c85b54ad6d0a5dae"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",
