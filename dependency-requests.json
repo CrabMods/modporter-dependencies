@@ -1,3 +1,15 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-fabric-error-prone-loom-ancestor",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Authentic isolated Gradle 7.5.1 resolved all 34 restored files from Action 48866111272; Sole next error is exact POM-only parent of Guava-reachable Error Prone annotations 2.11.0 at Fabric classpath.",
+      "files": [
+        {
+          "coordinate": "com.google.errorprone:error_prone_parent:2.11.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.11.0/error_prone_parent-2.11.0.pom"
+        }
+      ]
+    }
+  ]
 }
