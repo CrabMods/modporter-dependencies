@@ -1,3 +1,63 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-fabric-ferritecore-vanillagradle-jvm-closure",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Original FerriteCore Common classpath probe after Action 48872247962: exact ASM modules and Error Prone parent unresolved. HttpClient5-5.2.1 POM and parent from the published bundle explicitly require HttpCore5/H2 5.2 and SLF4J1.7.36; include runtime closure, no test dependencies. Apache parent 27 already staged by existing modporter-ci.",
+      "files": [
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.6@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.6/asm-tree-9.6.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-tree:9.6",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.6/asm-tree-9.6.jar"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-analysis:9.6@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.6/asm-analysis-9.6.pom"
+        },
+        {
+          "coordinate": "org.ow2.asm:asm-analysis:9.6",
+          "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.6/asm-analysis-9.6.jar"
+        },
+        {
+          "coordinate": "com.google.errorprone:error_prone_parent:2.3.4@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.3.4/error_prone_parent-2.3.4.pom"
+        },
+        {
+          "coordinate": "org.apache.httpcomponents.core5:httpcore5:5.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.pom"
+        },
+        {
+          "coordinate": "org.apache.httpcomponents.core5:httpcore5:5.2",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar"
+        },
+        {
+          "coordinate": "org.apache.httpcomponents.core5:httpcore5-h2:5.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.pom"
+        },
+        {
+          "coordinate": "org.apache.httpcomponents.core5:httpcore5-h2:5.2",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar"
+        },
+        {
+          "coordinate": "org.apache.httpcomponents.core5:httpcore5-parent:5.2@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-parent/5.2/httpcore5-parent-5.2.pom"
+        },
+        {
+          "coordinate": "org.slf4j:slf4j-api:1.7.36@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.pom"
+        },
+        {
+          "coordinate": "org.slf4j:slf4j-api:1.7.36",
+          "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar"
+        },
+        {
+          "coordinate": "org.slf4j:slf4j-parent:1.7.36@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.36/slf4j-parent-1.7.36.pom"
+        }
+      ]
+    }
+  ]
 }
