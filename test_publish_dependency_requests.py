@@ -49,6 +49,31 @@ class PublishDependencyRequestsTests(unittest.TestCase):
             publisher.source({"coordinate": "net.neoforged:other:26.1.2@pom",
                               "url": f"{base}net/neoforged/other/26.1.2/other-26.1.2.pom"})
 
+    def test_blamejared_ingress_requires_the_exact_jei_coordinate(self):
+        path = "mezz/jei/jei-1.20.1-fabric/15.20.0.129/jei-1.20.1-fabric-15.20.0.129.jar"
+        item = {"coordinate": "mezz.jei:jei-1.20.1-fabric:15.20.0.129",
+                "url": publisher.JEI_MAVEN + path, "sha256": self.digest}
+        self.assertEqual(publisher.source(item), ("maven/" + path, self.digest))
+        with self.assertRaisesRegex(ValueError, "configured upstream"):
+            publisher.source({**item, "url": item["url"].replace(".129", ".130")})
+        with self.assertRaisesRegex(ValueError, "configured upstream"):
+            publisher.source({**self.item, "url": publisher.JEI_MAVEN + "example/loader/1.0/loader-1.0.pom"})
+
+    def test_jei_bundle_includes_the_upstream_mit_notice(self):
+        path = "maven/mezz/jei/example/1.0/example-1.0.jar"
+        file = self.work / "example.jar"
+        file.write_bytes(b"example")
+        with patch.object(publisher, "receive", side_effect=self.download) as download:
+            _, assets, provenance = publisher.package({"id": "jei"},
+                                                       {path: (file, {"sha256": hashlib.sha256(b"example").hexdigest()})},
+                                                       self.work)
+        license_path = "licenses/JEI-LICENSE.txt"
+        download.assert_called_once_with(publisher.JEI_LICENSE, self.work / license_path, publisher.JEI_LICENSE_SHA256)
+        name, archive_path = next(iter(assets.items()))
+        with ZipFile(archive_path) as archive:
+            self.assertEqual(archive.read(license_path), self.content)
+        self.assertEqual(provenance[name]["components"][license_path]["sha256"], self.digest)
+
     def test_requires_an_upstream_checksum_or_a_pinned_sha256(self):
         with patch.object(publisher, "receive", side_effect=self.download):
             with self.assertRaisesRegex(ValueError, "no checksum sidecar"):

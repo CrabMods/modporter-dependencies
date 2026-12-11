@@ -20,6 +20,10 @@ from mirror_upstream import MAX_ASSET_BYTES, exact_version, receive
 from modporter_dependencies import ARCHIVES, MAVEN_BUNDLES_PATH, PIPELINES, ROOT, install_file, sha256
 from pack_maven_bundle import license_inventory
 
+JEI_MAVEN = "https://maven.blamejared.com/"
+JEI_LICENSE = "https://raw.githubusercontent.com/mezz/JustEnoughItems/ee04bd04840c94932077d8a1cea1f9f46d1d6745/LICENSE.txt"
+JEI_LICENSE_SHA256 = "108c93a97f3011c196b8226f5019a9c09ade318fe3a802be2f7f5ddb2c3a0d04"
+
 
 def json_bytes(value, *, sort_keys=True):
     return (json.dumps(value, indent=2, sort_keys=sort_keys) + "\n").encode()
@@ -40,6 +44,8 @@ def source(item):
         allowed = [base + relative for base in ORIGINS.values()]
         if relative.startswith("net/neoforged/minecraft-dependencies/") and relative.endswith((".module", ".pom")):
             allowed.append(MOJANG_META + relative)
+        if relative.startswith("mezz/jei/"):
+            allowed.append(JEI_MAVEN + relative)
         expected = item.get("sha256")
     else:
         member = item["asset"]
@@ -90,6 +96,7 @@ def package(request, files, work):
             raise ValueError("The Maven bundle exceeds the Release asset size limit")
         name = f"{tag}-maven.zip"
         archive = work / name
+        components = {path: proof for path, (_, proof) in maven.items()}
         with ZipFile(archive, "w") as target:
             for path, (file, _) in sorted(maven.items()):
                 with target.open(ZipInfo(path), "w", force_zip64=True) as output, file.open("rb") as stream:
@@ -97,9 +104,14 @@ def package(request, files, work):
             target.writestr(ZipInfo("SHA256SUMS.json"), json_bytes({path: proof["sha256"] for path, (_, proof) in maven.items()}))
             poms = {path: file.read_bytes() for path, (file, _) in maven.items() if path.endswith(".pom")}
             target.writestr(ZipInfo("licenses/component-licenses.json"), json_bytes(license_inventory(poms)))
+            if any(path.startswith("maven/mezz/jei/") for path in maven):
+                path = "licenses/JEI-LICENSE.txt"
+                notice = work / path
+                components[path] = receive(JEI_LICENSE, notice, JEI_LICENSE_SHA256)
+                target.writestr(ZipInfo(path), notice.read_bytes())
         assets[name] = archive
         provenance[name] = {"sha256": sha256(archive), "evidence": "generated-maven-bundle",
-                            "components": {path: proof for path, (_, proof) in maven.items()}}
+                            "components": components}
     return tag, assets, provenance
 
 
