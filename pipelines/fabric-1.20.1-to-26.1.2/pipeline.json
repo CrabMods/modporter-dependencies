@@ -17,7 +17,8 @@
     "requested-modporter-fabric-ferritecore-historical-vanillagradle-direct-56e4d8aaa444fd4f",
     "requested-modporter-fabric-ferritecore-vanillagradle-runtime-parents-ae2df0a1b0a964d6",
     "requested-modporter-fabric-ferritecore-vanillagradle-transitive-next-35a52b9b74514cbe",
-    "requested-modporter-fabric-ferritecore-vanillagradle-jvm-closure-83eaa5e69b1d73c4"
+    "requested-modporter-fabric-ferritecore-vanillagradle-jvm-closure-83eaa5e69b1d73c4",
+    "requested-modporter-fabric-vanillagradle-httpclient-authored-bom-0ae2eb1007c634d5"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",
