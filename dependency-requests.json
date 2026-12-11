@@ -16,6 +16,28 @@
           "sha256": "4b0f2f6f916d5de559471aaef8bad9d29d9cf9ff4756a53be2e13abacd65218b"
         }
       ]
+    },
+    {
+      "id": "modporter-ci-gson-2.10.1-compile",
+      "pipeline": "modporter-ci",
+      "note": "Actual exact main reverse CLI verification failed at :compileKotlin resolving gson 2.10.1; Central files and POM parent verified with official SHA-1 and measured SHA-256.",
+      "files": [
+        {
+          "coordinate": "com.google.code.gson:gson:2.10.1",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar",
+          "sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593"
+        },
+        {
+          "coordinate": "com.google.code.gson:gson:2.10.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom",
+          "sha256": "d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7"
+        },
+        {
+          "coordinate": "com.google.code.gson:gson-parent:2.10.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.10.1/gson-parent-2.10.1.pom",
+          "sha256": "4248e0882426c615182385d6086c3ef3262e769957189e29306280b85482b833"
+        }
+      ]
     }
   ]
 }
