@@ -412,5 +412,10 @@
     "release": "requested-modporter-fabric-ferritecore-vanillagradle-transitive-next-35a52b9b74514cbe",
     "file": "requested-modporter-fabric-ferritecore-vanillagradle-transitive-next-35a52b9b74514cbe-maven.zip",
     "sha256": "261f50c4dbfcde93de694e092b0416304a207be57199085117804770313440dd"
+  },
+  "requested-modporter-fabric-ferritecore-vanillagradle-jvm-closure-83eaa5e69b1d73c4": {
+    "release": "requested-modporter-fabric-ferritecore-vanillagradle-jvm-closure-83eaa5e69b1d73c4",
+    "file": "requested-modporter-fabric-ferritecore-vanillagradle-jvm-closure-83eaa5e69b1d73c4-maven.zip",
+    "sha256": "5226122b7be86d57d1987710ac02fe868e626f0a2a575ac518ff4b53945914fc"
   }
 }
