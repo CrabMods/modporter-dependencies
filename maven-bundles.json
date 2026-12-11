@@ -352,5 +352,10 @@
     "release": "requested-modporter-ci-checker-qual-3.43.0-metadata-2bb65d411145f195",
     "file": "requested-modporter-ci-checker-qual-3.43.0-metadata-2bb65d411145f195-maven.zip",
     "sha256": "8e825193be70e19fd48388b59dc23a6a2a761b1af7c70f2307444965554fc198"
+  },
+  "requested-modporter-ci-pinned-junit-5.10.1-259d65c5e5037159": {
+    "release": "requested-modporter-ci-pinned-junit-5.10.1-259d65c5e5037159",
+    "file": "requested-modporter-ci-pinned-junit-5.10.1-259d65c5e5037159-maven.zip",
+    "sha256": "e3ff7c3f1fb2dd2b47cefdf701da18c899bf648530ef061928144fbfe4a4fda5"
   }
 }
