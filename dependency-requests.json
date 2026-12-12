@@ -1,3 +1,23 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-fabric-1211-netty-common-linkage",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Observed missing exact 1.21.1 dependency during FerriteCore real author test linkage. Standard upstream netty-common and its POM parent; launcher JAR SHA-1 7cceacaf11df8dc63f23d0fb58e9d4640fc88404, 659930 bytes; compare after intake.",
+      "files": [
+        {
+          "coordinate": "io.netty:netty-common:4.1.97.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-common:4.1.97.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.pom"
+        },
+        {
+          "coordinate": "io.netty:netty-parent:4.1.97.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-parent/4.1.97.Final/netty-parent-4.1.97.Final.pom"
+        }
+      ]
+    }
+  ]
 }
