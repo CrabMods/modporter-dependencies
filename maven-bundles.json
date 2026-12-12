@@ -497,5 +497,15 @@
     "release": "requested-modporter-backport-1211-mixinextras-native-c24f2664496e500c",
     "file": "requested-modporter-backport-1211-mixinextras-native-c24f2664496e500c-maven.zip",
     "sha256": "7a8366b366b0cdf75a14b14ce02dfa9220e0e3915ec7afa08aeeca73a0c5285b"
+  },
+  "requested-modporter-fabric-yarn-lwjgl-3-3-1-java-api-e33b40375f3fb525": {
+    "release": "requested-modporter-fabric-yarn-lwjgl-3-3-1-java-api-e33b40375f3fb525",
+    "file": "requested-modporter-fabric-yarn-lwjgl-3-3-1-java-api-e33b40375f3fb525-maven.zip",
+    "sha256": "4e86a4811af800c293ad9c0a38c4a1aab51419c39b829e5756cd635cb8435ddb"
+  },
+  "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6": {
+    "release": "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6",
+    "file": "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6-maven.zip",
+    "sha256": "84ab78c56c34cfaa0737683c4ed514d78b7953a1396fefec667401efca786528"
   }
 }

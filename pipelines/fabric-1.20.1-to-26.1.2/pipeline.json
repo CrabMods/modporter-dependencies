@@ -26,7 +26,9 @@
     "requested-modporter-fabric-common-vg022-idea-ext-d09d9aed3bee3383",
     "requested-modporter-fabric-common-vg022-exact-parent-closure-6aa0f1c4cacebc95",
     "requested-modporter-fabric-common-vg022-mammoth-annotations-22f75e44efff0563",
-    "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096"
+    "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096",
+    "requested-modporter-fabric-yarn-lwjgl-3-3-1-java-api-e33b40375f3fb525",
+    "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",
