@@ -507,5 +507,10 @@
     "release": "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6",
     "file": "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6-maven.zip",
     "sha256": "84ab78c56c34cfaa0737683c4ed514d78b7953a1396fefec667401efca786528"
+  },
+  "requested-modporter-fabric-jei-15750-central-compile-inputs-886a5d00eee8656e": {
+    "release": "requested-modporter-fabric-jei-15750-central-compile-inputs-886a5d00eee8656e",
+    "file": "requested-modporter-fabric-jei-15750-central-compile-inputs-886a5d00eee8656e-maven.zip",
+    "sha256": "bca3c70825ff1f27b8d9600a15a8e226a72df3a108e5463451179c46ae20c4d3"
   }
 }

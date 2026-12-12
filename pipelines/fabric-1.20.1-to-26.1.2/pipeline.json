@@ -28,7 +28,8 @@
     "requested-modporter-fabric-common-vg022-mammoth-annotations-22f75e44efff0563",
     "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096",
     "requested-modporter-fabric-yarn-lwjgl-3-3-1-java-api-e33b40375f3fb525",
-    "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6"
+    "requested-modporter-fabric-yarn-lwjgl-3-3-3-java-api-f990a3a5457a7ea6",
+    "requested-modporter-fabric-jei-15750-central-compile-inputs-886a5d00eee8656e"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",
