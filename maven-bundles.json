@@ -472,5 +472,10 @@
     "release": "requested-modporter-fabric-common-vg022-mammoth-annotations-22f75e44efff0563",
     "file": "requested-modporter-fabric-common-vg022-mammoth-annotations-22f75e44efff0563-maven.zip",
     "sha256": "586f32e8268127f6ee66bb71df349a27a91367c7837a637a4b4a0bf0ac8c2b4d"
+  },
+  "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096": {
+    "release": "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096",
+    "file": "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096-maven.zip",
+    "sha256": "151dd23dea6470f1e7df984be539d7095b29ec2892100f3c737d34af5a9d3d3a"
   }
 }
