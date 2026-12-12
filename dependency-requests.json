@@ -45,6 +45,21 @@
           "url": "https://maven.blamejared.com/mezz/jei/jei-26.1.2-neoforge/29.53.0.115/jei-26.1.2-neoforge-29.53.0.115.pom"
         }
       ]
+    },
+    {
+      "id": "modporter-backport-1211-netty-codec-linkage",
+      "pipeline": "neoforge-26.1.2-to-forge-1.20.1",
+      "note": "Actual 1.21.1 native ItemOverride.Deserializer initialization requires DecoderException; exact version from original Java edition 1.21.1 release.",
+      "files": [
+        {
+          "coordinate": "io.netty:netty-codec:4.1.97.Final",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar"
+        },
+        {
+          "coordinate": "io.netty:netty-codec:4.1.97.Final@pom",
+          "url": "https://repo.maven.apache.org/maven2/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.pom"
+        }
+      ]
     }
   ]
 }
