@@ -1,3 +1,66 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-fabric-yarn-lwjgl-3-3-1-java-api",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Exact ordinary Java API dependencies for real AppleSkin Yarn source linkage; official Minecraft launcher pins JAR members. Not natives or runtime acceptance.",
+      "files": [
+        {
+          "coordinate": "org.lwjgl:lwjgl:3.3.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl:3.3.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-glfw:3.3.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-glfw:3.3.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-opengl:3.3.1",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-opengl:3.3.1@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.pom"
+        }
+      ]
+    },
+    {
+      "id": "modporter-fabric-yarn-lwjgl-3-3-3-java-api",
+      "pipeline": "fabric-1.20.1-to-26.1.2",
+      "note": "Exact ordinary Java API dependencies for real AppleSkin Yarn source linkage; official Minecraft launcher pins JAR members. Not natives or runtime acceptance.",
+      "files": [
+        {
+          "coordinate": "org.lwjgl:lwjgl:3.3.3",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl:3.3.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-glfw:3.3.3",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-glfw:3.3.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.pom"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-opengl:3.3.3",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar"
+        },
+        {
+          "coordinate": "org.lwjgl:lwjgl-opengl:3.3.3@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.pom"
+        }
+      ]
+    }
+  ]
 }
