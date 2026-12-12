@@ -24,7 +24,8 @@
     "requested-modporter-fabric-common-vg022-httpclient-67fa5a3618de2495",
     "requested-modporter-fabric-common-vg022-renamer-c8b1ab9aed2f1011",
     "requested-modporter-fabric-common-vg022-idea-ext-d09d9aed3bee3383",
-    "requested-modporter-fabric-common-vg022-exact-parent-closure-6aa0f1c4cacebc95"
+    "requested-modporter-fabric-common-vg022-exact-parent-closure-6aa0f1c4cacebc95",
+    "requested-modporter-fabric-common-vg022-mammoth-annotations-22f75e44efff0563"
   ],
   "archives": [
     "gradle-8.10.2-bin.zip",
