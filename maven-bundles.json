@@ -492,5 +492,10 @@
     "release": "requested-modporter-backport-1211-netty-codec-linkage-736385900c4aa06f",
     "file": "requested-modporter-backport-1211-netty-codec-linkage-736385900c4aa06f-maven.zip",
     "sha256": "ff149e6b8ec89816cd5749e22b95093f1112d675856d6a6a278c4999a7de1745"
+  },
+  "requested-modporter-backport-1211-mixinextras-native-c24f2664496e500c": {
+    "release": "requested-modporter-backport-1211-mixinextras-native-c24f2664496e500c",
+    "file": "requested-modporter-backport-1211-mixinextras-native-c24f2664496e500c-maven.zip",
+    "sha256": "7a8366b366b0cdf75a14b14ce02dfa9220e0e3915ec7afa08aeeca73a0c5285b"
   }
 }

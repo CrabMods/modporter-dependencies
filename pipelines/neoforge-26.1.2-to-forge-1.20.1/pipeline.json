@@ -13,7 +13,8 @@
     "requested-modporter-backport-neo230-neoform-sdk-tools-afeba851b2f266e5",
     "requested-modporter-backport-jei-1211-native-graph-716467f9fd460874",
     "requested-modporter-backport-jei-2612-native-graph-404370162fa209a0",
-    "requested-modporter-backport-1211-netty-codec-linkage-736385900c4aa06f"
+    "requested-modporter-backport-1211-netty-codec-linkage-736385900c4aa06f",
+    "requested-modporter-backport-1211-mixinextras-native-c24f2664496e500c"
   ],
   "archives": [
     "gradle-9.2.1-bin.zip",
