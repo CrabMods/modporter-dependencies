@@ -477,5 +477,20 @@
     "release": "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096",
     "file": "requested-modporter-fabric-1211-netty-common-linkage-012de69028a53096-maven.zip",
     "sha256": "151dd23dea6470f1e7df984be539d7095b29ec2892100f3c737d34af5a9d3d3a"
+  },
+  "requested-modporter-backport-jei-1211-native-graph-716467f9fd460874": {
+    "release": "requested-modporter-backport-jei-1211-native-graph-716467f9fd460874",
+    "file": "requested-modporter-backport-jei-1211-native-graph-716467f9fd460874-maven.zip",
+    "sha256": "d21d176b51d908974e2f17994973ecfdf40febb60b4fc961b7b3157b37851f1f"
+  },
+  "requested-modporter-backport-jei-2612-native-graph-404370162fa209a0": {
+    "release": "requested-modporter-backport-jei-2612-native-graph-404370162fa209a0",
+    "file": "requested-modporter-backport-jei-2612-native-graph-404370162fa209a0-maven.zip",
+    "sha256": "0179cc8f4ad8878fbb443b2df485008c133f8e607c829717efd9294257b66df4"
+  },
+  "requested-modporter-backport-1211-netty-codec-linkage-736385900c4aa06f": {
+    "release": "requested-modporter-backport-1211-netty-codec-linkage-736385900c4aa06f",
+    "file": "requested-modporter-backport-1211-netty-codec-linkage-736385900c4aa06f-maven.zip",
+    "sha256": "ff149e6b8ec89816cd5749e22b95093f1112d675856d6a6a278c4999a7de1745"
   }
 }
