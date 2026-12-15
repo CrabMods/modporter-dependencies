@@ -1,3 +1,27 @@
 {
-  "requests": []
+  "requests": [
+    {
+      "id": "modporter-ci-engine-kotlin-jdk-companions-1.8.0",
+      "pipeline": "modporter-ci",
+      "note": "Split :engine:compileKotlin requests kotlin-stdlib-jdk8:1.8.0 via kotlin-logging-jvm:3.0.5; the official JDK8 POM also requires JDK7:1.8.0. Keep original Maven paths and verify publisher checksums.",
+      "files": [
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0/kotlin-stdlib-jdk8-1.8.0.pom"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.8.0/kotlin-stdlib-jdk8-1.8.0.jar"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0@pom",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0/kotlin-stdlib-jdk7-1.8.0.pom"
+        },
+        {
+          "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0/kotlin-stdlib-jdk7-1.8.0.jar"
+        }
+      ]
+    }
+  ]
 }
